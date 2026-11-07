@@ -134,18 +134,40 @@ function firstLetters(text) {
 }
 
 /**
- * Deduplicate candidates by shabadId while preserving order.
+ * Remove duplicate hits without merging different verses. Only group by
+ * Shabad after every eligible verse has been scored.
  */
-function dedupe(arr) {
+function dedupe(arr, keyFor) {
   const seen = new Set();
   const out = [];
   for (const c of arr) {
-    const k = c.shabadId;
-    if (k == null || seen.has(k)) continue;
+    if (c?.shabadId == null || !String(c.shabadId).trim()) continue;
+    const k = keyFor(c);
+    if (seen.has(k)) continue;
     seen.add(k);
     out.push(c);
   }
   return out;
+}
+
+function compareText(a, b) {
+  const left = String(a ?? '');
+  const right = String(b ?? '');
+  return left < right ? -1 : left > right ? 1 : 0;
+}
+
+// Equal match strength must not let upstream row order pick a different
+// Shabad or verse. IDs/text break ties; metadata is a final fallback for
+// conflicting copies of the same hit. No score or duplicate-count bonus.
+function compareCandidates(a, b) {
+  return b.confidence - a.confidence ||
+    compareText(String(a.shabadId).trim(), String(b.shabadId).trim()) ||
+    compareText(a.verseId, b.verseId) ||
+    compareText(a.lineNo, b.lineNo) ||
+    compareText(a.pageNo, b.pageNo) ||
+    compareText(a.gurmukhi, b.gurmukhi) ||
+    compareText(a.transliteration, b.transliteration) ||
+    compareText(JSON.stringify(a), JSON.stringify(b));
 }
 
 /**
@@ -220,7 +242,9 @@ async function matchShabads(transcript, filters = {}) {
   for (const list of wordResults) candidates = candidates.concat(list);
   for (const list of flResults)   candidates = candidates.concat(list);
 
-  candidates = dedupe(candidates);
+  // Search variants often return identical rows. Remove only identical hits
+  // here: another verse in the same Shabad may be the actual best match.
+  candidates = dedupe(candidates, (c) => JSON.stringify(c));
   if (candidates.length === 0) return [];
 
   // 2b. Client-side safety filter — BaniDB occasionally ignores filter params
@@ -262,8 +286,11 @@ async function matchShabads(transcript, filters = {}) {
     return { ...c, confidence };
   });
 
-  scored.sort((a, b) => b.confidence - a.confidence);
-  return scored.slice(0, config.matching.maxSuggestions);
+  scored.sort(compareCandidates);
+  // The winning row preserves its verseId, canonical text, and metadata.
+  // Numeric/string representations of one Shabad ID share a single result.
+  return dedupe(scored, (c) => String(c.shabadId).trim())
+    .slice(0, config.matching.maxSuggestions);
 }
 
 /**
