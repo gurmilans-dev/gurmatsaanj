@@ -379,9 +379,7 @@ export default function SearchPage({ experience = 'kirtan' }) {
     if ((voice.transcript || '').trim()) {
       setLastVoiceTranscript(voice.transcript || '');
     }
-    if (liveMatching.suggestions?.length > 0) {
-      setLastVoiceSuggestions(liveMatching.suggestions);
-    }
+    setLastVoiceSuggestions(liveMatching.suggestions);
   }, [voice.isListening, voice.transcript, liveMatching.suggestions]);
 
   // Kick off the semantic load the FIRST time the user picks 'meaning' mode.

@@ -129,6 +129,23 @@
   color: var(--color-text-soft);
 }
 
+.suggestion-matched-phrase {
+  color: var(--color-text-soft);
+  font-size: var(--fs-xs);
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.suggestion-previous {
+  padding: 4px 8px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--r-pill);
+  color: var(--color-text-soft);
+  background: var(--color-surface);
+  font-size: var(--fs-xs);
+  white-space: nowrap;
+}
+
 .suggestion-meta {
   display: flex;
   flex-wrap: wrap;

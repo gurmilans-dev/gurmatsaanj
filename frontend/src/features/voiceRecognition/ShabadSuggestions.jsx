@@ -5,6 +5,7 @@ import Loader from '../../components/common/Loader/Loader';
 import { getMainVerse, trimToWords, matchedWordPositions, highlightSegments } from '../../utils/gurmukhi';
 import { useApp } from '../../context/AppContext';
 import { api } from '../../services/api';
+import { voiceSearchText } from '../../utils/voiceSearchQuery';
 import './ShabadSuggestions.css';
 
 /**
@@ -17,6 +18,11 @@ import './ShabadSuggestions.css';
  *   - top suggestion < 40%   → "Nearest possibilities"
  */
 const GURMUKHI_RE = /[਀-੿]/;
+
+function isPreviousPhrase(suggestion, transcript) {
+  return suggestion.stale || !suggestion.matchedTranscript ||
+    voiceSearchText(suggestion.matchedTranscript) !== voiceSearchText(transcript);
+}
 
 const QueueIcon = () => (
   <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true">
@@ -78,7 +84,7 @@ function HighlightedText({ text, query, alignAgainst }) {
 
 const SuggestionItem = memo(function SuggestionItem({
   s,
-  transcript,
+  previousPhrase,
   showTransliteration,
   showEnglish,
   isFavourite,
@@ -89,6 +95,7 @@ const SuggestionItem = memo(function SuggestionItem({
   const gurmukhiTrim    = trimToWords(s.gurmukhi, 14);
   const translitTrim    = s.transliteration ? trimToWords(s.transliteration, 14) : '';
   const translationTrim = s.translationEn   ? trimToWords(s.translationEn,   18) : '';
+  const matchedTranscript = s.matchedTranscript || '';
 
   return (
     <li className="suggestion-item card fade-up">
@@ -101,17 +108,22 @@ const SuggestionItem = memo(function SuggestionItem({
           <p className="suggestion-gurmukhi gurmukhi">
             <HighlightedText
               text={gurmukhiTrim}
-              query={transcript}
+              query={matchedTranscript}
               alignAgainst={translitTrim}
             />
           </p>
           {showTransliteration && translitTrim && (
             <p className="suggestion-translit translit">
-              <HighlightedText text={translitTrim} query={transcript} />
+              <HighlightedText text={translitTrim} query={matchedTranscript} />
             </p>
           )}
           {showEnglish && translationTrim && (
             <p className="suggestion-en translation-en">{translationTrim}</p>
+          )}
+          {previousPhrase && matchedTranscript && (
+            <p className="suggestion-matched-phrase">
+              Matched phrase: <span>{trimToWords(matchedTranscript, 18)}</span>
+            </p>
           )}
           <p className="suggestion-meta">
             {s.raag && <span className="meta-pill">{s.raag}</span>}
@@ -121,7 +133,9 @@ const SuggestionItem = memo(function SuggestionItem({
         </div>
 
         <div className="suggestion-confidence">
-          <ConfidenceBadge value={s.confidence} />
+          {previousPhrase
+            ? <span className="suggestion-previous">Previous phrase</span>
+            : <ConfidenceBadge value={s.confidence} />}
           <span className="suggestion-cta" aria-hidden="true">→</span>
         </div>
       </Link>
@@ -156,14 +170,18 @@ export default function ShabadSuggestions({ suggestions, loading, error, transcr
   const trimmedTranscript = (transcript || '').trim();
   const hasTranscript = trimmedTranscript.length > 0;
   const wordCount = hasTranscript ? trimmedTranscript.split(/\s+/).filter(Boolean).length : 0;
-  const top = suggestions[0]?.confidence ?? 0;
+  const currentSuggestions = suggestions.filter((s) => !isPreviousPhrase(s, transcript));
+  const top = currentSuggestions[0]?.confidence ?? 0;
 
   let heading = 'Suggested Shabads';
   let eyebrow = 'Live matches';
-  if (suggestions.length > 0 && top < 70 && top >= 40) {
+  if (suggestions.length > 0 && currentSuggestions.length === 0) {
+    heading = 'Earlier suggestions';
+    eyebrow = 'Previous phrase';
+  } else if (currentSuggestions.length > 0 && top < 70 && top >= 40) {
     heading = 'Closest matches';
     eyebrow = 'Best guesses';
-  } else if (suggestions.length > 0 && top < 40) {
+  } else if (currentSuggestions.length > 0 && top < 40) {
     heading = 'Nearest possibilities';
     eyebrow = 'Low confidence';
   }
@@ -213,7 +231,7 @@ export default function ShabadSuggestions({ suggestions, loading, error, transcr
           <SuggestionItem
             key={`${s.shabadId}-${s.verseId ?? s.lineNo ?? index}`}
             s={s}
-            transcript={transcript}
+            previousPhrase={isPreviousPhrase(s, transcript)}
             showTransliteration={display.showTransliteration}
             showEnglish={display.showEnglish}
             isFavourite={isShabadFavourite?.(s.shabadId)}

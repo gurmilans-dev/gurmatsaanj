@@ -100,8 +100,8 @@ export const api = {
   },
 
   // Voice / matching ------------------------------------------------------
-  suggestShabads(transcript, filters = {}) {
-    return http.post('/voice/suggest', { transcript, ...filters }).then((r) => r.data);
+  suggestShabads(transcript, filters = {}, { signal } = {}) {
+    return http.post('/voice/suggest', { transcript, ...filters }, { signal }).then((r) => r.data);
   },
   trackLine(shabadId, transcript, verses, currentLine = -1) {
     return http
