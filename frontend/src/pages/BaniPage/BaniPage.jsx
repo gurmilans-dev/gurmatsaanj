@@ -3,7 +3,6 @@ import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'reac
 import Loader from '../../components/common/Loader/Loader';
 import ConfidenceBadge from '../../components/common/ConfidenceBadge/ConfidenceBadge';
 import ProjectorControls from '../../features/projector/ProjectorControls';
-import ProjectorMiniPreview from '../../features/projector/ProjectorMiniPreview';
 import ShabadView from '../../features/shabadView/ShabadView';
 import VoiceDebugPanel from '../../features/voiceRecognition/VoiceDebugPanel';
 import CalendarTodayBanner from '../../features/calendar/CalendarTodayBanner';
@@ -818,7 +817,6 @@ export default function BaniPage() {
     remoteLineCommand,
     pushToast,
     openProjector,
-    focusProjector,
     projectorWindowOpen,
     setRemoteMicTargetGetter,
   } = useApp();
@@ -1288,11 +1286,7 @@ export default function BaniPage() {
   }, [bani, error, goNext, goPrev, loading, manualLine, pageVoice?.isSupported, pageVoice.isListening, pageVoice.reset, pageVoice.start, pageVoice.stop]);
 
   const openOrFocusProjector = () => {
-    if (projectorWindowOpen) {
-      focusProjector?.();
-      return;
-    }
-    openProjector?.();
+    if (!projectorWindowOpen) openProjector?.({ manual: true });
   };
   const startMic = () => {
     pageVoice.reset?.();
@@ -1590,8 +1584,8 @@ export default function BaniPage() {
                 <span>{Math.round(readerScale * 100)}%</span>
                 <button type="button" className="btn btn-secondary btn-sm" onClick={() => adjustReaderScale(0.05)} disabled={readerScale >= 1.35}>A+</button>
               </div>
-              <button type="button" className="btn btn-secondary btn-sm bani-projector-open" onClick={openOrFocusProjector}>
-                {projectorWindowOpen ? 'Focus projector' : 'Open projector'}
+              <button type="button" className="btn btn-secondary btn-sm bani-projector-open" onClick={openOrFocusProjector} disabled={projectorWindowOpen}>
+                {projectorWindowOpen ? 'Output open' : 'Open output'}
               </button>
             </section>
           </div>
@@ -1788,7 +1782,6 @@ export default function BaniPage() {
           onOpenChange={setVoiceDebugOpen}
         />
       )}
-      {!loading && !error && bani && <ProjectorMiniPreview />}
 
       {loading && (
         <div className="shabad-page-state">

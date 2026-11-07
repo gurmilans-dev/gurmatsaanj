@@ -46,30 +46,31 @@ function ProjectorEscapeButton() {
 }
 
 export default function ProjectorPage() {
+  const preview = new URLSearchParams(typeof window === 'undefined' ? '' : window.location?.search || '').get('preview') === '1';
   const [state, setState] = useState(() => projectorReadLatest() || { mode: 'idle' });
   const pendingPublicationRef = useRef(null);
 
   // The projector is a live display for the whole diwan — never let it sleep.
-  useWakeLock(true);
+  useWakeLock(!preview);
 
   useEffect(() => {
     const off = projectorSubscribe((msg) => {
       if (msg?.type === 'state') {
         pendingPublicationRef.current = msg;
-        projectorAcknowledge(msg, 'received', msg.payload);
+        if (!preview) projectorAcknowledge(msg, 'received', msg.payload);
         setState(msg.payload || { mode: 'idle' });
       }
     });
     // Ask the main window to push the freshest state on open
     projectorPost({ type: 'request-state' });
     return off;
-  }, []);
+  }, [preview]);
 
   useEffect(() => {
-    if (!pendingPublicationRef.current) return;
+    if (preview || !pendingPublicationRef.current) return;
     projectorAcknowledge(pendingPublicationRef.current, 'committed', state);
     pendingPublicationRef.current = null;
-  }, [state]);
+  }, [state, preview]);
 
   // Apply the projector theme to the document
   useEffect(() => {
@@ -112,8 +113,34 @@ export default function ProjectorPage() {
         url={state.sangatShareUrl}
         fullscreen={Boolean(state.sangatQrFullscreen)}
       />
-      <ProjectorEscapeButton />
+      {!preview && <ProjectorOutputControls />}
+      {!preview && <ProjectorEscapeButton />}
     </>
+  );
+}
+
+function ProjectorOutputControls() {
+  const [fullscreen, setFullscreen] = useState(Boolean(document.fullscreenElement));
+  const [hint, setHint] = useState('');
+  useEffect(() => {
+    const changed = () => setFullscreen(Boolean(document.fullscreenElement));
+    document.addEventListener?.('fullscreenchange', changed);
+    return () => document.removeEventListener?.('fullscreenchange', changed);
+  }, []);
+  if (fullscreen) return null;
+  const enterFullscreen = async () => {
+    try {
+      if (!document.documentElement?.requestFullscreen) throw new Error('unsupported');
+      await document.documentElement.requestFullscreen({ navigationUI: 'hide' });
+      try { window.opener?.focus?.(); } catch { /* browser may require an operator click */ }
+    } catch { setHint('Press F11 to make this output window full screen.'); }
+  };
+  return (
+    <div className="projector-window-tools" aria-label="Projector window controls">
+      <button type="button" onClick={enterFullscreen}>Full screen</button>
+      {window.opener && <button type="button" onClick={() => window.opener?.focus?.()}>Return to laptop</button>}
+      {hint && <span role="status">{hint}</span>}
+    </div>
   );
 }
 

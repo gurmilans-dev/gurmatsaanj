@@ -2,7 +2,6 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import ShabadView from '../../features/shabadView/ShabadView';
 import ProjectorControls from '../../features/projector/ProjectorControls';
-import ProjectorMiniPreview from '../../features/projector/ProjectorMiniPreview';
 import VoiceDebugPanel from '../../features/voiceRecognition/VoiceDebugPanel';
 import Loader from '../../components/common/Loader/Loader';
 import ConfidenceBadge from '../../components/common/ConfidenceBadge/ConfidenceBadge';
@@ -70,7 +69,6 @@ export default function AngPage() {
     pushToast,
     pushShabadHistory,
     openProjector,
-    focusProjector,
     projectorWindowOpen,
     projectorDisplay,
     setProjectorDisplay,
@@ -387,11 +385,7 @@ export default function AngPage() {
   };
 
   const openOrFocusProjector = () => {
-    if (projectorWindowOpen) {
-      focusProjector?.();
-      return;
-    }
-    openProjector?.();
+    if (!projectorWindowOpen) openProjector?.({ manual: true });
   };
 
   const updateProjectorFont = (value) => {
@@ -508,8 +502,8 @@ export default function AngPage() {
                 Punjabi
               </button>
             </div>
-              <button type="button" className="btn btn-secondary btn-sm" onClick={openOrFocusProjector}>
-                {projectorWindowOpen ? 'Focus projector' : 'Open projector'}
+              <button type="button" className="btn btn-secondary btn-sm" onClick={openOrFocusProjector} disabled={projectorWindowOpen}>
+                {projectorWindowOpen ? 'Output open' : 'Open output'}
               </button>
               <label className="shabad-font-control">
                 <span>Font</span>
@@ -625,7 +619,6 @@ export default function AngPage() {
         />
       )}
 
-      {!loading && !error && page && <ProjectorMiniPreview />}
 
       {loading && (
         <div className="shabad-page-state">

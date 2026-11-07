@@ -9,6 +9,7 @@ import { useNavigate } from 'react-router-dom';
 import useVoiceRecognition from '../hooks/useVoiceRecognition';
 import { api } from '../services/api';
 import { projectorPost, projectorPersist, projectorSubscribe } from '../services/projector';
+import useProjectorWindow from '../hooks/useProjectorWindow';
 import { shabadIdsForBaniSet } from '../data/baniSets';
 import { displayLineForEntry, getMainVerse, isLikelyIntroLine } from '../utils/gurmukhi';
 
@@ -703,102 +704,15 @@ export function AppProvider({ children }) {
     }));
   }, []);
 
-  // Centralised projector window opener. Lives here so any component (e.g.
-  // a "Start session" button on Home, or the inline Projector card) can
-  // open / focus the projector window from within its own click handler —
-  // browser popup blockers require the call to trace synchronously through
-  // a user gesture, which a context callback invoked from onClick satisfies.
-  const projectorWinRef = useRef(null);
-  const [projectorWindowOpen, setProjectorWindowOpen] = useState(false);
-
-  const restoreMainWindowFocus = () => {
-    // Browser/OS window managers may still foreground a newly opened popup,
-    // especially on Windows. Repeatedly ask focus to return to the operator
-    // window without pulling the projector forward.
-    try { window.focus(); } catch { /* noop */ }
-    try { document.body?.focus?.({ preventScroll: true }); } catch { /* noop */ }
-    requestAnimationFrame(() => {
-      try { window.focus(); } catch { /* noop */ }
-    });
-    [60, 180, 420].forEach((ms) => {
-      setTimeout(() => {
-        try { window.focus(); } catch { /* noop */ }
-      }, ms);
-    });
-  };
-
-  // Mobile + iOS-standalone-PWA guard. The projector is a separate browser
-  // window — that concept only works on desktop. On iOS PWAs in standalone
-  // mode, window.open() doesn't open a new window; it navigates the current
-  // PWA view to /projector and the user gets stuck there with no way back.
-  // On Android Chrome PWAs the popup is silently blocked. Either way, the
-  // right behavior on a phone is to NOT auto-open it.
-  const isProjectorIncompatibleDevice = () => {
-    if (typeof window === 'undefined') return false;
-    try {
-      if (window.matchMedia?.('(display-mode: standalone)').matches) return true;
-      if (window.navigator?.standalone === true) return true; // iOS Safari standalone
-      const touch = ('ontouchstart' in window) || (window.navigator?.maxTouchPoints || 0) > 0;
-      const narrow = (window.innerWidth || 0) <= 768;
-      if (touch && narrow) return true;
-    } catch { /* fall through, assume desktop */ }
-    return false;
-  };
-
-  const openProjector = useCallback(() => {
-    // On phones / iOS PWAs the projector window concept doesn't exist —
-    // window.open() either gets blocked (Android) or navigates the current
-    // PWA view (iOS standalone), trapping the user on /projector. So we
-    // simply no-op here. Desktop users still get the new-window flow.
-    if (isProjectorIncompatibleDevice()) return null;
-    const existing = projectorWinRef.current;
-    if (existing && !existing.closed) {
-      // Already open — DON'T pull it to the foreground, the user is working
-      // in the main window. Just return the handle.
-      return existing;
-    }
-    // Open the projector at a generous size — capped by the user's screen so
-    // it never spawns off-display. Most modern monitors fit 1600×900 easily;
-    // smaller laptops fall back to ~85% of available pixels.
-    const availW = (typeof screen !== 'undefined' && screen.availWidth)  ? screen.availWidth  : 1600;
-    const availH = (typeof screen !== 'undefined' && screen.availHeight) ? screen.availHeight : 900;
-    const winW = Math.min(1600, Math.round(availW * 0.92));
-    const winH = Math.min(900,  Math.round(availH * 0.92));
-    const left = Math.max(0, Math.round((availW - winW) / 2));
-    const top  = Math.max(0, Math.round((availH - winH) / 2));
-    const win = window.open(
-      '/projector',
-      'saanj-kirtan-projector',
-      `width=${winW},height=${winH},left=${left},top=${top},menubar=no,toolbar=no,location=no`
-    );
-    if (!win) return null;
-    projectorWinRef.current = win;
-    setProjectorWindowOpen(true);
-
-    // Open the projector window as quietly as browsers allow. A web app
-    // cannot fully force a popup to stay behind the operator window, but
-    // blurring the child and repeatedly restoring main-window focus avoids
-    // most focus stealing on Chrome/Edge.
-    try { win.blur(); } catch { /* noop */ }
-    restoreMainWindowFocus();
-
-    const interval = setInterval(() => {
-      if (win.closed) {
-        setProjectorWindowOpen(false);
-        clearInterval(interval);
-      }
-    }, 1000);
-    return win;
-  }, []);
-
-  // Explicit "bring projector to front" action. Only call from a click
-  // handler (browsers ignore programmatic focus outside a user gesture).
-  const focusProjector = useCallback(() => {
-    const win = projectorWinRef.current;
-    if (!win || win.closed) return null;
-    try { win.focus(); } catch { /* noop */ }
-    return win;
-  }, []);
+  const {
+    state: projectorWindowState,
+    open: openProjector,
+    focus: focusProjector,
+    findDisplays: findProjectorDisplays,
+    selectDisplay: selectProjectorDisplay,
+    stop: stopProjector,
+  } = useProjectorWindow();
+  const projectorWindowOpen = projectorWindowState.windowOpen;
 
   // Search state — kept in context so navigating Search → Shabad → Back
   // restores the user's query, mode, and last results without a fresh fetch.
@@ -2177,6 +2091,7 @@ export function AppProvider({ children }) {
       projectorDisplay, setProjectorDisplay,
       projectorPreset, applyProjectorPreset,
       openProjector, focusProjector, projectorWindowOpen,
+      projectorWindowState, findProjectorDisplays, selectProjectorDisplay, stopProjector,
       kathaStayInCurrent, setKathaStayInCurrent,
       searchState, updateSearchState,
       kathaSearchState, updateKathaSearchState,
@@ -2199,6 +2114,7 @@ export function AppProvider({ children }) {
      toasts, pushToast, dismissToast,
      selectedShabad, activeLine, remoteLineCommand, remotePairing, resetRemotePairing, approveRemoteControlRequest, kickRemoteClient, sangatQrFullscreen, setSangatQrFullscreen, kathaBoundary, observeProjectorTranscript, projectorViewMode, projectorEmergency, setProjectorEmergencyMode, clearProjectorEmergency, projectorImage, projectorBackground, projectorDisplay, projectorPreset, applyProjectorPreset,
      openProjector, focusProjector, projectorWindowOpen,
+      projectorWindowState, findProjectorDisplays, selectProjectorDisplay, stopProjector,
      kathaStayInCurrent, setKathaStayInCurrent,
      searchState, updateSearchState, kathaSearchState, updateKathaSearchState,
      shabadQueue, addToQueue, removeFromQueue, clearQueue, moveQueueItem, reorderQueueItem, updateQueueItemSession,

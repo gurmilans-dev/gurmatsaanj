@@ -1,4 +1,31 @@
 /* Projector view — fullscreen, high-contrast, no app chrome */
+.projector-window-tools {
+  position: fixed;
+  left: 16px;
+  bottom: 16px;
+  z-index: 2100;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  max-width: calc(100vw - 32px);
+  color: #fceac4;
+  font: 13px/1.5 sans-serif;
+}
+.projector-window-tools button {
+  min-height: 44px;
+  padding: 8px 16px;
+  color: #fceac4;
+  background: #21190fee;
+  border: 1px solid #c9a878;
+  border-radius: 8px;
+  font: inherit;
+  cursor: pointer;
+}
+.projector-window-tools button:focus-visible {
+  outline: 3px solid #e89b2c;
+  outline-offset: 3px;
+}
 .projector-body {
   margin: 0;
   background: #0F0B08;

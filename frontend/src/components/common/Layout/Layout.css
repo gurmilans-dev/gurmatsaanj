@@ -8,3 +8,8 @@
 @media (max-width: 720px) {
   .site-main { padding: calc(var(--header-h) + var(--sp-5)) 0 var(--sp-8); }
 }
+
+/* Reserve space beside the full reader instead of covering its Pangtis. */
+@media (min-width: 1180px) {
+  .site-main-presenter { padding-right: 320px; }
+}

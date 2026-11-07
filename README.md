@@ -166,6 +166,19 @@ PWA assets:
 node scripts/generate-pwa-assets.mjs
 ```
 
+## One Laptop and a Projector
+
+Keep the full Shabad/Katha reader on the laptop and send only the separate output window to the projector:
+
+1. Connect the projector. On Windows press **Windows + P → Extend** so each display can show different content.
+2. Keep Gurmat Saanj on the laptop. In **Projector preview → Displays & setup**, click **Find displays** and allow display access if the browser asks.
+3. Select the projector display and click **Open on projector**.
+4. In the output window click **Full screen**. Continue searching, reading, and selecting Pangtis on the laptop; its small preview follows the output.
+
+If automatic placement is unavailable, choose **Open output manually**, drag that separate window onto the projector, and click **Full screen** there (or use F11). Minimize the preview to reclaim laptop space; **Close output** closes the audience window without changing your reader.
+
+Opening a Shabad or Ang no longer launches a popup over the laptop. Start the output explicitly once, then reuse it across readers. See [presenter-view behavior and verification](docs/projector-presenter-view-2026-11-07.md).
+
 ## Main Routes
 
 Frontend routes:

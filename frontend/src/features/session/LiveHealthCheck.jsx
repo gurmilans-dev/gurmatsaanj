@@ -127,7 +127,6 @@ export default function LiveHealthCheck() {
     setPreparingAll(true);
     try {
       await checkBackend(false);
-      if (!projectorWindowOpen) openProjector?.();
       if (sessionQueue.length > 0) {
         await preloadQueueSession?.(activeSessionId);
       }
@@ -136,7 +135,7 @@ export default function LiveHealthCheck() {
       pushToast?.({
         kind: 'success',
         title: 'Live preparation complete',
-        message: 'Backend checked, projector handled, queue/offline pack prepared.',
+        message: 'Backend, queue and offline pack prepared. Check the projector output in Live Readiness.',
         timeoutMs: 3200,
       });
     } catch (err) {
@@ -197,7 +196,12 @@ export default function LiveHealthCheck() {
         status: projectorWindowOpen ? 'ok' : 'warn',
         message: projectorWindowOpen ? 'Projector window is open.' : 'Projector is not open yet.',
         actionLabel: projectorWindowOpen ? 'Focus' : 'Open',
-        action: () => (projectorWindowOpen ? focusProjector?.() : openProjector?.()),
+        action: () => {
+          if (projectorWindowOpen) { focusProjector?.(); return; }
+          if (!/^\/(kirtan|katha|shabad|ang|bani)(\/|$)/.test(location.pathname)) navigate('/kirtan');
+          setOpen(false);
+          openProjector?.({ manual: true });
+        },
       },
       {
         id: 'remote',
@@ -245,6 +249,8 @@ export default function LiveHealthCheck() {
     checkBackend,
     checkingBackend,
     focusProjector,
+    location.pathname,
+    navigate,
     offlinePackStatus,
     offlineReady,
     openProjector,

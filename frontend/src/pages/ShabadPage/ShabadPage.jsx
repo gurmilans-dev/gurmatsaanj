@@ -4,7 +4,6 @@ import ShabadView, { renderGurmukhiLine } from '../../features/shabadView/Shabad
 import ShabadProse from '../../features/hukam/ShabadProse';
 import ShabadViewToggle from '../../features/hukam/ShabadViewToggle';
 import ProjectorControls from '../../features/projector/ProjectorControls';
-import ProjectorMiniPreview from '../../features/projector/ProjectorMiniPreview';
 import VoiceDebugPanel from '../../features/voiceRecognition/VoiceDebugPanel';
 import Loader from '../../components/common/Loader/Loader';
 import ConfidenceBadge from '../../components/common/ConfidenceBadge/ConfidenceBadge';
@@ -164,7 +163,6 @@ export default function ShabadPage() {
     setKathaBoundary,
     observeProjectorTranscript,
     openProjector,
-    focusProjector,
     projectorWindowOpen,
     projectorDisplay,
     setProjectorDisplay,
@@ -727,11 +725,7 @@ export default function ShabadPage() {
   };
 
   const openOrFocusProjector = () => {
-    if (projectorWindowOpen) {
-      focusProjector?.();
-      return;
-    }
-    openProjector?.();
+    if (!projectorWindowOpen) openProjector?.({ manual: true });
   };
 
   const updateProjectorFont = (value) => {
@@ -1034,8 +1028,8 @@ export default function ShabadPage() {
                   </button>
                 </div>
               )}
-              <button type="button" className="btn btn-secondary btn-sm" onClick={openOrFocusProjector}>
-                <span lang={lang}>{projectorWindowOpen ? tLang('Focus projector', 'ਪ੍ਰੋਜੈਕਟਰ ਫੋਕਸ') : tLang('Open projector', 'ਪ੍ਰੋਜੈਕਟਰ ਖੋਲ੍ਹੋ')}</span>
+              <button type="button" className="btn btn-secondary btn-sm" onClick={openOrFocusProjector} disabled={projectorWindowOpen}>
+                <span lang={lang}>{projectorWindowOpen ? tLang('Output open', 'ਪ੍ਰੋਜੈਕਟਰ ਚੱਲ ਰਿਹਾ ਹੈ') : tLang('Open output', 'ਪ੍ਰੋਜੈਕਟਰ ਖੋਲ੍ਹੋ')}</span>
               </button>
               <label className="shabad-font-control">
                 <span>Font</span>
@@ -1236,7 +1230,6 @@ export default function ShabadPage() {
         </section>
       )}
 
-      {!loading && !error && shabad && <ProjectorMiniPreview />}
 
       {loading && (
         <div className="shabad-page-state">

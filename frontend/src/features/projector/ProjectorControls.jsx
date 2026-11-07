@@ -4,6 +4,7 @@ import { useNavigate } from 'react-router-dom';
 import { PROJECTOR_EMERGENCY_ITEMS, PROJECTOR_PRESETS, useApp } from '../../context/AppContext';
 import { api } from '../../services/api';
 import { createQrMatrix, qrPath, QR_SIZE } from '../../utils/qrCode';
+import ProjectorDisplaySetup from './ProjectorDisplaySetup';
 import './ProjectorControls.css';
 
 const ProjectorIcon = () => (
@@ -94,7 +95,6 @@ export default function ProjectorControls({ compact = false, showPreview = false
     projectorPreset,
     applyProjectorPreset,
     openProjector: contextOpenProjector,
-    focusProjector,
     projectorWindowOpen,
     remotePairing,
     sangatQrFullscreen,
@@ -145,21 +145,7 @@ export default function ProjectorControls({ compact = false, showPreview = false
   const shareUrlUsesLocalhost = /^https?:\/\/(localhost|127\.0\.0\.1)(:|\/)/i.test(shareUrl);
 
   const openOrFocusProjector = () => {
-    // If the window is already open, the explicit button click means the
-    // user wants to bring it forward — call focusProjector. Otherwise open
-    // a new one (silently in the background, per the auto-open flow).
-    if (windowOpen) {
-      focusProjector?.();
-      return;
-    }
-    const win = contextOpenProjector?.();
-    if (!win) {
-      pushToast({
-        kind: 'error',
-        title: 'Projector blocked',
-        message: 'Allow popups for this site to open the projector.',
-      });
-    }
+    if (!windowOpen) contextOpenProjector?.({ manual: true });
   };
 
   const copyShareUrl = async () => {
@@ -413,7 +399,7 @@ export default function ProjectorControls({ compact = false, showPreview = false
       className={`projector-controls${embedded ? ' projector-controls-embedded' : ' card'}${compact ? ' projector-controls-compact' : ''}`}
       aria-label="Projector"
     >
-      {/* Row 1: title + open/focus button --------------------------------- */}
+      {/* Title and output-window status. */}
       <header className="projector-controls-head">
         <div className="projector-controls-title-wrap">
           <p className="section-eyebrow">Projector</p>
@@ -423,9 +409,10 @@ export default function ProjectorControls({ compact = false, showPreview = false
           type="button"
           className={`btn btn-sm ${windowOpen ? 'btn-secondary' : 'btn-primary'} projector-open-btn`}
           onClick={openOrFocusProjector}
+          disabled={windowOpen}
         >
           <ProjectorIcon />
-          {windowOpen ? 'Focus projector' : 'Open projector'}
+          {windowOpen ? 'Output open' : 'Open output'}
         </button>
         <button
           type="button"
@@ -438,6 +425,11 @@ export default function ProjectorControls({ compact = false, showPreview = false
           Share
         </button>
       </header>
+
+      <details className="projector-display-disclosure" open={!windowOpen}>
+        <summary>Laptop + projector setup</summary>
+        <ProjectorDisplaySetup />
+      </details>
 
       {shareOpen && typeof document !== 'undefined' && createPortal(
         // Portalled to <body> so the modal can never be trapped inside the
@@ -655,7 +647,7 @@ export default function ProjectorControls({ compact = false, showPreview = false
         </label>
       </div>
 
-      {(!compact || showPreview) && (
+      {showPreview && (
         <div className={`projector-preview projector-preview-${mode}`} aria-label="Projector preview">
           {mode === 'image' && projectorImage.dataUrl ? (
             <img src={projectorImage.dataUrl} alt={projectorImage.name || 'Projector preview'} />

@@ -1,161 +1,74 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useApp } from '../../context/AppContext';
-import { trimToWords } from '../../utils/gurmukhi';
+import ProjectorDisplaySetup from './ProjectorDisplaySetup';
 import './ProjectorMiniPreview.css';
 
-// On phones / standalone PWAs the mini-preview occupies a big chunk of the
-// reading area when expanded. The user asked for it to start as the small
-// collapsed bubble and only inflate when they tap to open it. Desktop keeps
-// the existing expanded default since there's plenty of screen there.
-function isCompactDevice() {
-  if (typeof window === 'undefined') return false;
-  try {
-    if (window.matchMedia?.('(display-mode: standalone)').matches) return true;
-    if (window.navigator?.standalone === true) return true;
-    const touch = ('ontouchstart' in window) || (window.navigator?.maxTouchPoints || 0) > 0;
-    const narrow = (window.innerWidth || 0) <= 768;
-    if (touch && narrow) return true;
-  } catch { /* assume desktop */ }
-  return false;
-}
-
-/**
- * Tiny fixed-position preview of what the projector window is showing right
- * now. Stays visible while the user scrolls through the Shabad/Ang page so
- * they always know which line the sangat is seeing on the screen.
- *
- * Click to open or focus the projector window. Has a collapse / expand toggle
- * so the user can hide it without disabling the projector.
- */
-export default function ProjectorMiniPreview() {
-  const {
-    selectedShabad,
-    activeLine,
-    projectorViewMode,
-    projectorEmergency,
-    projectorImage,
-    projectorWindowOpen,
-    openProjector,
-    focusProjector,
-  } = useApp();
-  // Phones get the collapsed bubble by default — tap it to expand.
-  const [collapsed, setCollapsed] = useState(() => isCompactDevice());
-
-  // Don't render if there's no Shabad context — the floating widget is only
-  // useful when there's something for the projector to display.
-  if (!selectedShabad && !projectorEmergency && !projectorImage?.dataUrl) return null;
-
-  const mode = projectorEmergency?.id === 'blank'
-    ? 'blank'
-    : projectorEmergency
-      ? 'emergency'
-      : projectorImage?.dataUrl
-        ? 'image'
-        : projectorViewMode === 'waheguru'
-          ? 'waheguru'
-          : 'shabad';
-
-  const verses = selectedShabad?.verses || [];
-  const idx = activeLine?.index >= 0 ? activeLine.index : 0;
-  const verse = verses[idx];
-  const text = mode === 'image'
-    ? (projectorImage?.name || 'Custom image')
-    : mode === 'blank'
-      ? 'Blank screen'
-      : mode === 'emergency'
-        ? projectorEmergency?.gurmukhi || projectorEmergency?.title || 'Projector notice'
-    : mode === 'waheguru'
-      ? 'ੴ ਵਾਹਿਗੁਰੂ'
-      : trimToWords(verse?.gurmukhi || verses[0]?.gurmukhi || 'Shabad selected', 10);
-
-  const status = mode === 'waheguru'
-    ? 'Waheguru'
-    : mode === 'blank'
-      ? 'Blank'
-      : mode === 'emergency'
-        ? projectorEmergency?.label || 'Quick'
-    : mode === 'image'
-      ? 'Image'
-      : (activeLine?.tracked ? 'Tracking' : 'Live');
-
-  const handleClick = () => {
-    if (projectorWindowOpen) focusProjector?.();
-    else openProjector?.();
-  };
-
-  if (collapsed) {
-    return (
-      <button
-        type="button"
-        className="proj-mini-bubble"
-        onClick={() => setCollapsed(false)}
-        title="Show projector preview"
-        aria-label="Show projector preview"
-      >
-        <ProjectorGlyph />
-        {projectorWindowOpen && <span className="proj-mini-bubble-dot" aria-hidden="true" />}
-      </button>
-    );
-  }
-
+export function ProjectorPreviewFrame({ viewport = { width: 1280, height: 720 } }) {
+  const ref = useRef(null);
+  const [width, setWidth] = useState(292);
+  useEffect(() => {
+    const element = ref.current;
+    if (!element) return undefined;
+    const measure = () => {
+      const next = element.getBoundingClientRect().width;
+      if (next > 0) setWidth(next);
+    };
+    measure();
+    if (typeof ResizeObserver === 'undefined') return undefined;
+    const observer = new ResizeObserver(measure);
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, []);
   return (
-    <div
-      className={`proj-mini proj-mini-${mode}`}
-      role="region"
-      aria-label="Projector live preview"
-    >
-      <div className="proj-mini-head">
-        <span className="proj-mini-status">
-          <span className={`proj-mini-pulse${projectorWindowOpen ? ' proj-mini-pulse-on' : ''}`} aria-hidden="true" />
-          <span className="proj-mini-status-text">{status}</span>
-        </span>
-        <button
-          type="button"
-          className="proj-mini-collapse"
-          onClick={() => setCollapsed(true)}
-          aria-label="Hide preview"
-          title="Hide preview"
-        >
-          <svg viewBox="0 0 16 16" width="11" height="11" aria-hidden="true">
-            <path d="M3 8h10" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
-          </svg>
-        </button>
-      </div>
-
-      <button
-        type="button"
-        className="proj-mini-stage"
-        onClick={handleClick}
-        aria-label={projectorWindowOpen ? 'Focus projector window' : 'Open projector window'}
-        title={projectorWindowOpen ? 'Click to focus the projector' : 'Click to open the projector'}
-      >
-        {mode === 'image' && projectorImage?.dataUrl ? (
-          <img className="proj-mini-img" src={projectorImage.dataUrl} alt="" />
-        ) : (
-          <span className="proj-mini-text gurmukhi">{text}</span>
-        )}
-      </button>
-
-      <div className="proj-mini-foot">
-        <span className="proj-mini-line">
-          {mode === 'shabad' && verses.length > 0
-            ? `Line ${idx + 1} / ${verses.length}`
-            : 'Now showing'}
-        </span>
-        <ProjectorGlyph />
-      </div>
+    <div className="proj-mini-frame" ref={ref} style={{ aspectRatio: `${viewport.width} / ${viewport.height}` }}>
+      <iframe src="/projector?preview=1" title="Projector output preview" tabIndex={-1}
+        style={{ width: viewport.width, height: viewport.height, transform: `scale(${width / viewport.width})` }} />
     </div>
   );
 }
 
-function ProjectorGlyph() {
-  return (
-    <svg viewBox="0 0 22 16" width="14" height="11" aria-hidden="true" className="proj-mini-glyph">
-      <rect x="0.8" y="0.8" width="20.4" height="11.4" rx="2" fill="none" stroke="currentColor" strokeWidth="1.4" />
-      <circle cx="14.5" cy="6.5" r="2.4" fill="none" stroke="currentColor" strokeWidth="1.4" />
-      <circle cx="14.5" cy="6.5" r="0.9" fill="currentColor" />
-      <path d="M3.5 4.5h6M3.5 8.5h5" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" />
-      <path d="M5.5 12.2v2.6M16.5 12.2v2.6" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" />
-    </svg>
+function startsCollapsed() {
+  return typeof window !== 'undefined' && (window.innerWidth || 1200) < 769;
+}
+
+// One passive preview survives reader/search navigation in Layout. It renders
+// the actual output route at the output window's viewport, including images,
+// QR, themes and blank/emergency states. Clicking it never steals focus.
+export default function ProjectorMiniPreview({ docked = false, onExpandedChange }) {
+  const { projectorWindowState, projectorWindowOpen, openProjector, stopProjector, selectedShabad, activeLine } = useApp();
+  const [collapsed, setCollapsed] = useState(startsCollapsed);
+  const [setupOpen, setSetupOpen] = useState(false);
+  useEffect(() => { onExpandedChange?.(!collapsed); }, [collapsed, onExpandedChange]);
+  useEffect(() => { if (projectorWindowState?.phase === 'setup') { setCollapsed(false); setSetupOpen(true); } }, [projectorWindowState?.phase]);
+  if (collapsed) return (
+    <button type="button" className="proj-mini-bubble" onClick={() => setCollapsed(false)} aria-label="Show projector preview" title="Show projector preview">
+      <ProjectorGlyph />
+      {projectorWindowOpen && <span className="proj-mini-bubble-dot" aria-hidden="true" />}
+    </button>
   );
+  const count = selectedShabad?.verses?.length || 0;
+  return (
+    <aside className={`proj-mini${docked ? ' proj-mini-docked' : ''}`} aria-label="Projector preview and output controls">
+      <header className="proj-mini-head">
+        <span><ProjectorGlyph /> <strong>Projector preview</strong></span>
+        <button type="button" className="proj-mini-collapse" onClick={() => setCollapsed(true)} aria-label="Minimize projector preview" title="Minimize preview">−</button>
+      </header>
+      <ProjectorPreviewFrame viewport={projectorWindowState?.viewport} />
+      <div className="proj-mini-foot">
+        <span>{projectorWindowOpen ? (projectorWindowState?.placement === 'manual' ? 'Move output to projector' : 'Output window open') : 'Preview · output closed'}</span>
+        {count > 0 && <span>Line {Math.max(0, activeLine?.index ?? 0) + 1} / {count}</span>}
+      </div>
+      <div className="proj-mini-actions">
+        <button type="button" className="btn btn-secondary btn-sm" aria-expanded={setupOpen} onClick={() => setSetupOpen(value => !value)}>Displays &amp; setup</button>
+        <button type="button" className="btn btn-secondary btn-sm" onClick={() => projectorWindowOpen ? stopProjector?.() : openProjector?.({ manual: true })}>
+          {projectorWindowOpen ? 'Close output' : 'Open output'}
+        </button>
+      </div>
+      {setupOpen && <div className="proj-mini-setup"><ProjectorDisplaySetup /></div>}
+    </aside>
+  );
+}
+
+function ProjectorGlyph() {
+  return <svg viewBox="0 0 22 16" width="16" height="12" aria-hidden="true"><rect x="1" y="1" width="20" height="11" rx="2" fill="none" stroke="currentColor" strokeWidth="1.5" /><circle cx="15" cy="6" r="2.5" fill="none" stroke="currentColor" strokeWidth="1.5" /><path d="M5 15h12M7 12v3m8-3v3" fill="none" stroke="currentColor" strokeWidth="1.5" /></svg>;
 }
