@@ -22,6 +22,9 @@ const config = require('../config');
 const MIN_QUERY_TOKENS = 2;
 const TRACKED_LINE_MIN = Math.min(45, config.matching.minLineConfidence);
 const LIVE_SEARCH_TIMEOUT_MS = 3500;
+// BaniDB defaults to 20 rows. Short initials can match more than one page;
+// a valid Dasam Bani hit must not be lost behind earlier SGGS search rows.
+const LIVE_INITIALS_RESULT_LIMIT = 100;
 
 function withTimeout(promise, ms) {
   let timer = null;
@@ -236,8 +239,8 @@ async function matchShabads(transcript, filters = {}) {
   );
   const flPromises = [];
   for (const fl of flQueries) {
-    flPromises.push(settle(banidb.rawSearch(fl, { ...filters, searchType: 0 })));
-    flPromises.push(settle(banidb.rawSearch(fl, { ...filters, searchType: 7 })));
+    flPromises.push(settle(banidb.rawSearch(fl, { ...filters, searchType: 0, results: LIVE_INITIALS_RESULT_LIMIT })));
+    flPromises.push(settle(banidb.rawSearch(fl, { ...filters, searchType: 7, results: LIVE_INITIALS_RESULT_LIMIT })));
   }
 
   const [wordResults, flResults] = await Promise.all([

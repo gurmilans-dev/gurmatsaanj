@@ -400,6 +400,8 @@ function detectSearchType(query) {
 // --- Public methods -------------------------------------------------------
 async function rawSearch(query, opts = {}) {
   const params = { q: query };
+  const results = Number(opts.results);
+  if (Number.isInteger(results) && results > 0) params.results = Math.min(results, 100);
   if (opts.source) params.source = opts.source;
   if (opts.writer) params.writer = opts.writer;
   if (opts.raag)   params.raag   = opts.raag;

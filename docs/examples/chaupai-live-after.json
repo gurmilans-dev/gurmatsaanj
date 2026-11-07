@@ -1,0 +1,220 @@
+{
+  "kind": "live-banidb-search-probe",
+  "createdAt": "2026-11-07T21:35:56.538Z",
+  "transcript": "ਸੁਖੀ ਬਸ ਮੋਰੇ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ ਸਭੇ ਕਰਤਾਰਾ",
+  "limitations": "One live text-query reproduction, not microphone/browser verification or a general recall/latency estimate.",
+  "revision": "cc5d00d4db911f5a6098d9a054f01db46301c15b",
+  "matchingSourceSha256": "c18c0e6576cc0c0aa4e3729de7d2bca6aedab9ac16dcca85ed50a71b1a256755",
+  "banidbSourceSha256": "ad9a03d2700550147cbe565a42cb9746c6a91e2ad9da38722c9187bd2c9482c4",
+  "targetRank": 1,
+  "targetVerseId": 140042,
+  "targetScore": 79,
+  "suggestions": [
+    {
+      "shabadId": 12794,
+      "verseId": 140042,
+      "gurmukhi": "ਸੇਵਕ ਸਿੱਖ ਸਭੈ ਕਰਤਾਰਾ ॥੩੭੮॥",
+      "sourceId": "D",
+      "confidence": 79
+    },
+    {
+      "shabadId": 1644,
+      "verseId": 19909,
+      "gurmukhi": "ਸਾਧ ਸਭਾ ਸੰਤਾ ਕੀ ਸੰਗਤਿ ਨਦਰਿ ਪ੍ਰਭੂ ਸੁਖੁ ਪਾਇਆ ॥",
+      "sourceId": "G",
+      "confidence": 57
+    },
+    {
+      "shabadId": 3624,
+      "verseId": 41809,
+      "gurmukhi": "ਸੁਖ ਸਾਗਰ ਕਰਿ ਪਰਮ ਗਤਿ ਮੋਰੀ ॥੧॥ ਰਹਾਉ ॥",
+      "sourceId": "G",
+      "confidence": 57
+    },
+    {
+      "shabadId": 1636,
+      "verseId": 19667,
+      "gurmukhi": "ਸਾਂਤਿ ਸਹਜ ਸੁਖ ਕੇ ਸਭਿ ਹਾਟ ॥",
+      "sourceId": "G",
+      "confidence": 55
+    },
+    {
+      "shabadId": 2279,
+      "verseId": 26072,
+      "gurmukhi": "ਸੇਵਕ ਸੇਵ ਕਰਹਿ ਸਭਿ ਤੇਰੀ ਜਿਨ ਸਬਦੈ ਸਾਦੁ ਆਇਆ ॥",
+      "sourceId": "G",
+      "confidence": 54
+    },
+    {
+      "shabadId": 1025,
+      "verseId": 12931,
+      "gurmukhi": "ਸਤਿਗੁਰੁ ਸਿਖ ਕੀ ਕਰੈ ਪ੍ਰਤਿਪਾਲ ॥",
+      "sourceId": "G",
+      "confidence": 53
+    },
+    {
+      "shabadId": 1157,
+      "verseId": 13959,
+      "gurmukhi": "ਸਚੁ ਸਾਹਿਬੁ ਸਤਿਗੁਰੂ ਕੈ ਵਲਿ ਹੈ ਤਾਂ ਝਖਿ ਝਖਿ ਮਰੈ ਸਭ ਲੋੁਕਾਈ ॥",
+      "sourceId": "G",
+      "confidence": 53
+    },
+    {
+      "shabadId": 1552,
+      "verseId": 18302,
+      "gurmukhi": "ਸਖੀ ਸਹੇਰੀ ਸੰਗ ਕੀ ਸੁਮਤਿ ਦ੍ਰਿੜਾਵਉ ॥",
+      "sourceId": "G",
+      "confidence": 53
+    },
+    {
+      "shabadId": 2388,
+      "verseId": 27346,
+      "gurmukhi": "ਸਰਬ ਸੁਖਾ ਕਾ ਦਾਤਾ ਸਤਿਗੁਰੁ ਤਾ ਕੀ ਸਰਨੀ ਪਾਈਐ ॥",
+      "sourceId": "G",
+      "confidence": 51
+    },
+    {
+      "shabadId": 2230,
+      "verseId": 25713,
+      "gurmukhi": "ਸੋ ਸਤਿਗੁਰੁ ਸਭਨਾ ਕਾ ਮਿਤੁ ਹੈ ਸਭ ਤਿਸਹਿ ਪਿਆਰੀ ॥",
+      "sourceId": "G",
+      "confidence": 50
+    }
+  ],
+  "requests": [
+    {
+      "query": "ਮੋਰੇ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ ਸਭੇ ਕਰਤਾਰਾ",
+      "searchType": 2,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਸੇਵਕ ਸਿਖ ਸਭੇ ਕਰਤਾਰਾ",
+      "searchType": 2,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਸਿਖ ਸਭੇ ਕਰਤਾਰਾ",
+      "searchType": 2,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਸਭੇ ਕਰਤਾਰਾ",
+      "searchType": 2,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਸੁਖੀ ਬਸ ਮੋਰੇ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ",
+      "searchType": 2,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਬਸ ਮੋਰੇ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ",
+      "searchType": 2,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਸੁਖੀ ਮੋਰੇ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ",
+      "searchType": 2,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਸੁਖੀ ਬਸ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ",
+      "searchType": 2,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਬਮਪਸਸਸਕ",
+      "searchType": 0,
+      "results": 100,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਬਮਪਸਸਸਕ",
+      "searchType": 7,
+      "results": 100,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਮਪਸਸਸਕ",
+      "searchType": 0,
+      "results": 100,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਮਪਸਸਸਕ",
+      "searchType": 7,
+      "results": 100,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਪਸਸਸਕ",
+      "searchType": 0,
+      "results": 100,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਪਸਸਸਕ",
+      "searchType": 7,
+      "results": 100,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਸਸਸਕ",
+      "searchType": 0,
+      "results": 100,
+      "returned": 53,
+      "targetVerses": [
+        140042
+      ]
+    },
+    {
+      "query": "ਸਸਸਕ",
+      "searchType": 7,
+      "results": 100,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਸਸਕ",
+      "searchType": 0,
+      "results": 100,
+      "returned": 100,
+      "targetVerses": []
+    },
+    {
+      "query": "ਸਸਕ",
+      "searchType": 7,
+      "results": 100,
+      "returned": 0,
+      "targetVerses": []
+    }
+  ],
+  "freshApiVerification": {
+    "checkedAt": "2026-11-07T21:40:30.148Z",
+    "status": 200,
+    "responseKeys": [
+      "suggestions",
+      "transcript"
+    ],
+    "transcript": "ਸੁਖੀ ਬਸ ਮੋਰੇ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ ਸਭੇ ਕਰਤਾਰਾ",
+    "targetRank": 1,
+    "targetVerseId": 140042,
+    "targetScore": 79,
+    "gurmukhi": "ਸੇਵਕ ਸਿੱਖ ਸਭੈ ਕਰਤਾਰਾ ॥੩੭੮॥",
+    "note": "Fresh API process on a loopback ephemeral port; existing port 5000 process was not restarted."
+  }
+}

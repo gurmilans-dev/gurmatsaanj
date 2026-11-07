@@ -1,0 +1,370 @@
+{
+  "kind": "recorded-banidb-search-replay",
+  "transcript": "ਸੁਖੀ ਬਸ ਮੋਰੇ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ ਸਭੇ ਕਰਤਾਰਾ",
+  "filters": {},
+  "limitations": "Recorded upstream responses with controlled pagination; not microphone, browser, live recall, or latency verification.",
+  "createdAt": "2026-11-07T21:35:19.870Z",
+  "fixtureSha256": "d6105624d60a5735b1320d82d6323f0165f9ea2810fe3d72c95f159538bb7e75",
+  "matchingSourceSha256": "c18c0e6576cc0c0aa4e3729de7d2bca6aedab9ac16dcca85ed50a71b1a256755",
+  "banidbSourceSha256": "ad9a03d2700550147cbe565a42cb9746c6a91e2ad9da38722c9187bd2c9482c4",
+  "targetRank": 1,
+  "targetScore": 79,
+  "targetVerseId": 140042,
+  "requests": [
+    {
+      "query": "ਮੋਰੇ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ ਸਭੇ ਕਰਤਾਰਾ",
+      "searchType": 2,
+      "params": {
+        "q": "ਮੋਰੇ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ ਸਭੇ ਕਰਤਾਰਾ",
+        "searchtype": "2"
+      },
+      "returned": 0
+    },
+    {
+      "query": "ਸੇਵਕ ਸਿਖ ਸਭੇ ਕਰਤਾਰਾ",
+      "searchType": 2,
+      "params": {
+        "q": "ਸੇਵਕ ਸਿਖ ਸਭੇ ਕਰਤਾਰਾ",
+        "searchtype": "2"
+      },
+      "returned": 0
+    },
+    {
+      "query": "ਸਿਖ ਸਭੇ ਕਰਤਾਰਾ",
+      "searchType": 2,
+      "params": {
+        "q": "ਸਿਖ ਸਭੇ ਕਰਤਾਰਾ",
+        "searchtype": "2"
+      },
+      "returned": 0
+    },
+    {
+      "query": "ਸਭੇ ਕਰਤਾਰਾ",
+      "searchType": 2,
+      "params": {
+        "q": "ਸਭੇ ਕਰਤਾਰਾ",
+        "searchtype": "2"
+      },
+      "returned": 0
+    },
+    {
+      "query": "ਸੁਖੀ ਬਸ ਮੋਰੇ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ",
+      "searchType": 2,
+      "params": {
+        "q": "ਸੁਖੀ ਬਸ ਮੋਰੇ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ",
+        "searchtype": "2"
+      },
+      "returned": 0
+    },
+    {
+      "query": "ਬਸ ਮੋਰੇ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ",
+      "searchType": 2,
+      "params": {
+        "q": "ਬਸ ਮੋਰੇ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ",
+        "searchtype": "2"
+      },
+      "returned": 0
+    },
+    {
+      "query": "ਸੁਖੀ ਮੋਰੇ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ",
+      "searchType": 2,
+      "params": {
+        "q": "ਸੁਖੀ ਮੋਰੇ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ",
+        "searchtype": "2"
+      },
+      "returned": 0
+    },
+    {
+      "query": "ਸੁਖੀ ਬਸ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ",
+      "searchType": 2,
+      "params": {
+        "q": "ਸੁਖੀ ਬਸ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ",
+        "searchtype": "2"
+      },
+      "returned": 0
+    },
+    {
+      "query": "ਬਮਪਸਸਸਕ",
+      "searchType": 0,
+      "params": {
+        "q": "ਬਮਪਸਸਸਕ",
+        "results": "100",
+        "searchtype": "0"
+      },
+      "returned": 0
+    },
+    {
+      "query": "ਬਮਪਸਸਸਕ",
+      "searchType": 7,
+      "params": {
+        "q": "ਬਮਪਸਸਸਕ",
+        "results": "100",
+        "searchtype": "7"
+      },
+      "returned": 0
+    },
+    {
+      "query": "ਮਪਸਸਸਕ",
+      "searchType": 0,
+      "params": {
+        "q": "ਮਪਸਸਸਕ",
+        "results": "100",
+        "searchtype": "0"
+      },
+      "returned": 0
+    },
+    {
+      "query": "ਮਪਸਸਸਕ",
+      "searchType": 7,
+      "params": {
+        "q": "ਮਪਸਸਸਕ",
+        "results": "100",
+        "searchtype": "7"
+      },
+      "returned": 0
+    },
+    {
+      "query": "ਪਸਸਸਕ",
+      "searchType": 0,
+      "params": {
+        "q": "ਪਸਸਸਕ",
+        "results": "100",
+        "searchtype": "0"
+      },
+      "returned": 0
+    },
+    {
+      "query": "ਪਸਸਸਕ",
+      "searchType": 7,
+      "params": {
+        "q": "ਪਸਸਸਕ",
+        "results": "100",
+        "searchtype": "7"
+      },
+      "returned": 0
+    },
+    {
+      "query": "ਸਸਸਕ",
+      "searchType": 0,
+      "params": {
+        "q": "ਸਸਸਕ",
+        "results": "100",
+        "searchtype": "0"
+      },
+      "returned": 53
+    },
+    {
+      "query": "ਸਸਸਕ",
+      "searchType": 7,
+      "params": {
+        "q": "ਸਸਸਕ",
+        "results": "100",
+        "searchtype": "7"
+      },
+      "returned": 0
+    },
+    {
+      "query": "ਸਸਕ",
+      "searchType": 0,
+      "params": {
+        "q": "ਸਸਕ",
+        "results": "100",
+        "searchtype": "0"
+      },
+      "returned": 100
+    },
+    {
+      "query": "ਸਸਕ",
+      "searchType": 7,
+      "params": {
+        "q": "ਸਸਕ",
+        "results": "100",
+        "searchtype": "7"
+      },
+      "returned": 0
+    }
+  ],
+  "unknownRequests": [],
+  "suggestions": [
+    {
+      "shabadId": 12794,
+      "verseId": 140042,
+      "lineNo": 140042,
+      "pageNo": 1386,
+      "gurmukhi": "ਸੇਵਕ ਸਿੱਖ ਸਭੈ ਕਰਤਾਰਾ ॥੩੭੮॥",
+      "vishraams": [],
+      "transliteration": "sevak si'kh sabhai karataaraa ||378||",
+      "translationEn": "",
+      "translationPa": "",
+      "raag": null,
+      "writer": "Guru Gobind Singh Ji",
+      "source": "ਦਸਮ ਬਾਣੀ",
+      "sourceId": "D",
+      "writerId": 47,
+      "raagId": 64,
+      "confidence": 79
+    },
+    {
+      "shabadId": 1644,
+      "verseId": 19909,
+      "lineNo": 18,
+      "pageNo": 437,
+      "gurmukhi": "ਸਾਧ ਸਭਾ ਸੰਤਾ ਕੀ ਸੰਗਤਿ ਨਦਰਿ ਪ੍ਰਭੂ ਸੁਖੁ ਪਾਇਆ ॥",
+      "vishraams": [],
+      "transliteration": "saadh sabhaa sa(n)taa kee sa(n)gat nadhar prabhoo sukh paiaa ||",
+      "translationEn": "",
+      "translationPa": "",
+      "raag": "ਰਾਗੁ ਆਸਾ",
+      "writer": "Guru Nanak Dev Ji",
+      "source": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+      "sourceId": "G",
+      "writerId": 1,
+      "raagId": 8,
+      "confidence": 57
+    },
+    {
+      "shabadId": 3624,
+      "verseId": 41809,
+      "lineNo": 10,
+      "pageNo": 979,
+      "gurmukhi": "ਸੁਖ ਸਾਗਰ ਕਰਿ ਪਰਮ ਗਤਿ ਮੋਰੀ ॥੧॥ ਰਹਾਉ ॥",
+      "vishraams": [],
+      "transliteration": "sukh saagar kar param gat moree ||1|| rahaau ||",
+      "translationEn": "",
+      "translationPa": "",
+      "raag": "ਰਾਗੁ ਨਟ ਨਾਰਾਇਨ",
+      "writer": "Guru Arjan Dev Ji",
+      "source": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+      "sourceId": "G",
+      "writerId": 5,
+      "raagId": 23,
+      "confidence": 57
+    },
+    {
+      "shabadId": 1636,
+      "verseId": 19667,
+      "lineNo": 16,
+      "pageNo": 430,
+      "gurmukhi": "ਸਾਂਤਿ ਸਹਜ ਸੁਖ ਕੇ ਸਭਿ ਹਾਟ ॥",
+      "vishraams": [],
+      "transliteration": "saa(n)t sahaj sukh ke sabh haaT ||",
+      "translationEn": "",
+      "translationPa": "",
+      "raag": "ਰਾਗੁ ਆਸਾ",
+      "writer": "Guru Arjan Dev Ji",
+      "source": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+      "sourceId": "G",
+      "writerId": 5,
+      "raagId": 8,
+      "confidence": 55
+    },
+    {
+      "shabadId": 2279,
+      "verseId": 26072,
+      "lineNo": 15,
+      "pageNo": 599,
+      "gurmukhi": "ਸੇਵਕ ਸੇਵ ਕਰਹਿ ਸਭਿ ਤੇਰੀ ਜਿਨ ਸਬਦੈ ਸਾਦੁ ਆਇਆ ॥",
+      "vishraams": [],
+      "transliteration": "sevak sev kareh sabh teree jin sabadhai saadh aaiaa ||",
+      "translationEn": "",
+      "translationPa": "",
+      "raag": "ਰਾਗੁ ਸੋਰਠਿ",
+      "writer": "Guru Amar Daas Ji",
+      "source": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+      "sourceId": "G",
+      "writerId": 3,
+      "raagId": 13,
+      "confidence": 54
+    },
+    {
+      "shabadId": 1025,
+      "verseId": 12931,
+      "lineNo": 14,
+      "pageNo": 286,
+      "gurmukhi": "ਸਤਿਗੁਰੁ ਸਿਖ ਕੀ ਕਰੈ ਪ੍ਰਤਿਪਾਲ ॥",
+      "vishraams": [],
+      "transliteration": "satigur sikh kee karai pratipaal ||",
+      "translationEn": "",
+      "translationPa": "",
+      "raag": "ਰਾਗੁ ਗਉੜੀ",
+      "writer": "Guru Arjan Dev Ji",
+      "source": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+      "sourceId": "G",
+      "writerId": 5,
+      "raagId": 7,
+      "confidence": 53
+    },
+    {
+      "shabadId": 1157,
+      "verseId": 13959,
+      "lineNo": 2,
+      "pageNo": 307,
+      "gurmukhi": "ਸਚੁ ਸਾਹਿਬੁ ਸਤਿਗੁਰੂ ਕੈ ਵਲਿ ਹੈ ਤਾਂ ਝਖਿ ਝਖਿ ਮਰੈ ਸਭ ਲੋੁਕਾਈ ॥",
+      "vishraams": [],
+      "transliteration": "sach saahib satiguroo kai val hai taa(n) jhakh jhakh marai sabh luokaiee ||",
+      "translationEn": "",
+      "translationPa": "",
+      "raag": "ਰਾਗੁ ਗਉੜੀ",
+      "writer": "Guru Raam Daas Ji",
+      "source": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+      "sourceId": "G",
+      "writerId": 4,
+      "raagId": 7,
+      "confidence": 53
+    },
+    {
+      "shabadId": 1552,
+      "verseId": 18302,
+      "lineNo": 6,
+      "pageNo": 400,
+      "gurmukhi": "ਸਖੀ ਸਹੇਰੀ ਸੰਗ ਕੀ ਸੁਮਤਿ ਦ੍ਰਿੜਾਵਉ ॥",
+      "vishraams": [],
+      "transliteration": "sakhee saheree sa(n)g kee sumat dhiraRaavau ||",
+      "translationEn": "",
+      "translationPa": "",
+      "raag": "ਰਾਗੁ ਆਸਾ",
+      "writer": "Guru Arjan Dev Ji",
+      "source": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+      "sourceId": "G",
+      "writerId": 5,
+      "raagId": 8,
+      "confidence": 53
+    },
+    {
+      "shabadId": 2388,
+      "verseId": 27346,
+      "lineNo": 5,
+      "pageNo": 630,
+      "gurmukhi": "ਸਰਬ ਸੁਖਾ ਕਾ ਦਾਤਾ ਸਤਿਗੁਰੁ ਤਾ ਕੀ ਸਰਨੀ ਪਾਈਐ ॥",
+      "vishraams": [],
+      "transliteration": "sarab sukhaa kaa dhaataa satigur taa kee saranee paieeaai ||",
+      "translationEn": "",
+      "translationPa": "",
+      "raag": "ਰਾਗੁ ਸੋਰਠਿ",
+      "writer": "Guru Arjan Dev Ji",
+      "source": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+      "sourceId": "G",
+      "writerId": 5,
+      "raagId": 13,
+      "confidence": 51
+    },
+    {
+      "shabadId": 2230,
+      "verseId": 25713,
+      "lineNo": 17,
+      "pageNo": 589,
+      "gurmukhi": "ਸੋ ਸਤਿਗੁਰੁ ਸਭਨਾ ਕਾ ਮਿਤੁ ਹੈ ਸਭ ਤਿਸਹਿ ਪਿਆਰੀ ॥",
+      "vishraams": [],
+      "transliteration": "so satigur sabhanaa kaa mit hai sabh tiseh piaaree ||",
+      "translationEn": "",
+      "translationPa": "",
+      "raag": "ਰਾਗੁ ਵਡਹੰਸੁ",
+      "writer": "Guru Amar Daas Ji",
+      "source": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+      "sourceId": "G",
+      "writerId": 3,
+      "raagId": 12,
+      "confidence": 50
+    }
+  ]
+}

@@ -1,0 +1,5024 @@
+{
+  "description": "Recorded BaniDB responses for the screenshot transcript. Unmatched requests are not silently accepted. No microphone recording.",
+  "transcript": "ਸੁਖੀ ਬਸ ਮੋਰੇ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ ਸਭੇ ਕਰਤਾਰਾ",
+  "expected": {
+    "shabadId": 12794,
+    "verseId": 140042,
+    "position": 47
+  },
+  "retrievedAt": "2026-11-07T21:31:33.544Z",
+  "provenance": [
+    "https://api.banidb.com/v2/search/%E0%A8%B8%E0%A8%B8%E0%A8%B8%E0%A8%95?searchtype=0&results=100",
+    "https://api.banidb.com/v2/search/%E0%A8%B8%E0%A8%B8%E0%A8%95?searchtype=0&results=100",
+    "https://api.banidb.com/v2/shabads/12794"
+  ],
+  "defaultResults": 20,
+  "responses": [
+    {
+      "query": "ਮੋਰੇ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ ਸਭੇ ਕਰਤਾਰਾ",
+      "searchType": 2,
+      "totalResults": 0,
+      "verses": []
+    },
+    {
+      "query": "ਸੇਵਕ ਸਿਖ ਸਭੇ ਕਰਤਾਰਾ",
+      "searchType": 2,
+      "totalResults": 0,
+      "verses": []
+    },
+    {
+      "query": "ਸਿਖ ਸਭੇ ਕਰਤਾਰਾ",
+      "searchType": 2,
+      "totalResults": 0,
+      "verses": []
+    },
+    {
+      "query": "ਸਭੇ ਕਰਤਾਰਾ",
+      "searchType": 2,
+      "totalResults": 0,
+      "verses": []
+    },
+    {
+      "query": "ਸੁਖੀ ਬਸ ਮੋਰੇ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ",
+      "searchType": 2,
+      "totalResults": 0,
+      "verses": []
+    },
+    {
+      "query": "ਬਸ ਮੋਰੇ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ",
+      "searchType": 2,
+      "totalResults": 0,
+      "verses": []
+    },
+    {
+      "query": "ਸੁਖੀ ਮੋਰੇ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ",
+      "searchType": 2,
+      "totalResults": 0,
+      "verses": []
+    },
+    {
+      "query": "ਸੁਖੀ ਬਸ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ",
+      "searchType": 2,
+      "totalResults": 0,
+      "verses": []
+    },
+    {
+      "query": "ਬਮਪਸਸਸਕ",
+      "searchType": 0,
+      "totalResults": 0,
+      "verses": []
+    },
+    {
+      "query": "ਬਮਪਸਸਸਕ",
+      "searchType": 7,
+      "totalResults": 0,
+      "verses": []
+    },
+    {
+      "query": "ਮਪਸਸਸਕ",
+      "searchType": 0,
+      "totalResults": 0,
+      "verses": []
+    },
+    {
+      "query": "ਮਪਸਸਸਕ",
+      "searchType": 7,
+      "totalResults": 0,
+      "verses": []
+    },
+    {
+      "query": "ਪਸਸਸਕ",
+      "searchType": 0,
+      "totalResults": 0,
+      "verses": []
+    },
+    {
+      "query": "ਪਸਸਸਕ",
+      "searchType": 7,
+      "totalResults": 0,
+      "verses": []
+    },
+    {
+      "query": "ਸਸਸਕ",
+      "searchType": 0,
+      "totalResults": 53,
+      "verses": [
+        {
+          "shabadId": 332,
+          "verseId": 4716,
+          "verse": {
+            "unicode": "ਸਚਾ ਸੇਵਹਿ ਸਚੁ ਕਮਾਵਹਿ ਸਚੋ ਸਚੁ ਕਮਾਵਣਿਆ ॥੧॥"
+          },
+          "transliteration": {
+            "english": "sachaa seveh sach kamaaveh sacho sach kamaavaniaa ||1||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 116
+          },
+          "writer": {
+            "writerId": 3,
+            "gurmukhi": "mÚ 3",
+            "unicode": null,
+            "english": "Guru Amar Daas Ji"
+          },
+          "raag": {
+            "raagId": 6,
+            "gurmukhi": "rwgu mwJ",
+            "unicode": "ਰਾਗੁ ਮਾਝ",
+            "english": "Raag Maajh",
+            "raagWithPage": "Maajh (94-150)"
+          },
+          "pageNo": 116,
+          "lineNo": 16
+        },
+        {
+          "shabadId": 449,
+          "verseId": 6227,
+          "verse": {
+            "unicode": "ਸਚੀ ਸਿਫਤਿ ਸਾਲਾਹ ਕਪੜਾ ਪਾਇਆ ॥"
+          },
+          "transliteration": {
+            "english": "sachee sifat saalaeh kapaRaa paiaa ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 150
+          },
+          "writer": {
+            "writerId": 1,
+            "gurmukhi": "mÚ 1",
+            "unicode": null,
+            "english": "Guru Nanak Dev Ji"
+          },
+          "raag": {
+            "raagId": 6,
+            "gurmukhi": "rwgu mwJ",
+            "unicode": "ਰਾਗੁ ਮਾਝ",
+            "english": "Raag Maajh",
+            "raagWithPage": "Maajh (94-150)"
+          },
+          "pageNo": 150,
+          "lineNo": 17
+        },
+        {
+          "shabadId": 652,
+          "verseId": 8927,
+          "verse": {
+            "unicode": "ਸਹਜ ਸੂਖ ਸੋ ਕੀਨੀ ਭੁਗਤਾ ਜੋ ਠਾਕੁਰਿ ਮਸਤਕਿ ਲੇਖਿਆ ॥੩॥"
+          },
+          "transliteration": {
+            "english": "sahaj sookh so keenee bhugataa jo Thaakur masatak lekhiaa ||3||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 208
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 208,
+          "lineNo": 5
+        },
+        {
+          "shabadId": 1157,
+          "verseId": 13959,
+          "verse": {
+            "unicode": "ਸਚੁ ਸਾਹਿਬੁ ਸਤਿਗੁਰੂ ਕੈ ਵਲਿ ਹੈ ਤਾਂ ਝਖਿ ਝਖਿ ਮਰੈ ਸਭ ਲੋੁਕਾਈ ॥"
+          },
+          "transliteration": {
+            "english": "sach saahib satiguroo kai val hai taa(n) jhakh jhakh marai sabh luokaiee ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 307
+          },
+          "writer": {
+            "writerId": 4,
+            "gurmukhi": "mÚ 4",
+            "unicode": null,
+            "english": "Guru Raam Daas Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 307,
+          "lineNo": 2
+        },
+        {
+          "shabadId": 1204,
+          "verseId": 14276,
+          "verse": {
+            "unicode": "ਸੇਵਕ ਸਚੇ ਸਾਹ ਕੇ ਸੇਈ ਪਰਵਾਣੁ ॥"
+          },
+          "transliteration": {
+            "english": "sevak sache saeh ke seiee paravaan ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 315
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 315,
+          "lineNo": 5
+        },
+        {
+          "shabadId": 1552,
+          "verseId": 18302,
+          "verse": {
+            "unicode": "ਸਖੀ ਸਹੇਰੀ ਸੰਗ ਕੀ ਸੁਮਤਿ ਦ੍ਰਿੜਾਵਉ ॥"
+          },
+          "transliteration": {
+            "english": "sakhee saheree sa(n)g kee sumat dhiraRaavau ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 400
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 8,
+            "gurmukhi": "rwgu Awsw",
+            "unicode": "ਰਾਗੁ ਆਸਾ",
+            "english": "Raag Aasaa",
+            "raagWithPage": "Aasaa (347-488)"
+          },
+          "pageNo": 400,
+          "lineNo": 6
+        },
+        {
+          "shabadId": 1636,
+          "verseId": 19667,
+          "verse": {
+            "unicode": "ਸਾਂਤਿ ਸਹਜ ਸੁਖ ਕੇ ਸਭਿ ਹਾਟ ॥"
+          },
+          "transliteration": {
+            "english": "saa(n)t sahaj sukh ke sabh haaT ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 430
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 8,
+            "gurmukhi": "rwgu Awsw",
+            "unicode": "ਰਾਗੁ ਆਸਾ",
+            "english": "Raag Aasaa",
+            "raagWithPage": "Aasaa (347-488)"
+          },
+          "pageNo": 430,
+          "lineNo": 16
+        },
+        {
+          "shabadId": 1644,
+          "verseId": 19909,
+          "verse": {
+            "unicode": "ਸਾਧ ਸਭਾ ਸੰਤਾ ਕੀ ਸੰਗਤਿ ਨਦਰਿ ਪ੍ਰਭੂ ਸੁਖੁ ਪਾਇਆ ॥"
+          },
+          "transliteration": {
+            "english": "saadh sabhaa sa(n)taa kee sa(n)gat nadhar prabhoo sukh paiaa ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 437
+          },
+          "writer": {
+            "writerId": 1,
+            "gurmukhi": "mÚ 1",
+            "unicode": null,
+            "english": "Guru Nanak Dev Ji"
+          },
+          "raag": {
+            "raagId": 8,
+            "gurmukhi": "rwgu Awsw",
+            "unicode": "ਰਾਗੁ ਆਸਾ",
+            "english": "Raag Aasaa",
+            "raagWithPage": "Aasaa (347-488)"
+          },
+          "pageNo": 437,
+          "lineNo": 18
+        },
+        {
+          "shabadId": 1736,
+          "verseId": 21196,
+          "verse": {
+            "unicode": "ਸੋ ਸੇਵਕੁ ਸੇਵਾ ਕਰੇ ਜਿਸ ਨੋ ਹੁਕਮੁ ਮਨਾਇਸੀ ॥"
+          },
+          "transliteration": {
+            "english": "so sevak sevaa kare jis no hukam manaisee ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 471
+          },
+          "writer": {
+            "writerId": 1,
+            "gurmukhi": "mÚ 1",
+            "unicode": null,
+            "english": "Guru Nanak Dev Ji"
+          },
+          "raag": {
+            "raagId": 8,
+            "gurmukhi": "rwgu Awsw",
+            "unicode": "ਰਾਗੁ ਆਸਾ",
+            "english": "Raag Aasaa",
+            "raagWithPage": "Aasaa (347-488)"
+          },
+          "pageNo": 471,
+          "lineNo": 12
+        },
+        {
+          "shabadId": 1787,
+          "verseId": 21628,
+          "verse": {
+            "unicode": "ਸਾਕਤੁ ਸੁਆਨੁ ਸਭੁ ਕਰੇ ਕਰਾਇਆ ॥"
+          },
+          "transliteration": {
+            "english": "saakat suaan sabh kare karaiaa ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 481
+          },
+          "writer": {
+            "writerId": 12,
+            "gurmukhi": "Bgq kbIr jI",
+            "unicode": null,
+            "english": "Bhagat Kabeer Ji"
+          },
+          "raag": {
+            "raagId": 8,
+            "gurmukhi": "rwgu Awsw",
+            "unicode": "ਰਾਗੁ ਆਸਾ",
+            "english": "Raag Aasaa",
+            "raagWithPage": "Aasaa (347-488)"
+          },
+          "pageNo": 481,
+          "lineNo": 5
+        },
+        {
+          "shabadId": 2075,
+          "verseId": 23997,
+          "verse": {
+            "unicode": "ਸੁਖ ਸਹਜਿ ਸੋਵਹਿ ਕਿਲਬਿਖ ਖੋਵਹਿ ਨਾਮ ਰਸਿ ਰੰਗਿ ਜਾਗੀਆ ॥"
+          },
+          "transliteration": {
+            "english": "sukh sahaj soveh kilabikh khoveh naam ras ra(n)g jaageeaa ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 544
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 11,
+            "gurmukhi": "rwgu ibhwgVw",
+            "unicode": "ਰਾਗੁ ਬਿਹਾਗੜਾ",
+            "english": "Raag Bihaagraa",
+            "raagWithPage": "Bihaagraa (537-556)</"
+          },
+          "pageNo": 544,
+          "lineNo": 13
+        },
+        {
+          "shabadId": 2230,
+          "verseId": 25713,
+          "verse": {
+            "unicode": "ਸੋ ਸਤਿਗੁਰੁ ਸਭਨਾ ਕਾ ਮਿਤੁ ਹੈ ਸਭ ਤਿਸਹਿ ਪਿਆਰੀ ॥"
+          },
+          "transliteration": {
+            "english": "so satigur sabhanaa kaa mit hai sabh tiseh piaaree ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 589
+          },
+          "writer": {
+            "writerId": 3,
+            "gurmukhi": "mÚ 3",
+            "unicode": null,
+            "english": "Guru Amar Daas Ji"
+          },
+          "raag": {
+            "raagId": 12,
+            "gurmukhi": "rwgu vfhMsu",
+            "unicode": "ਰਾਗੁ ਵਡਹੰਸੁ",
+            "english": "Raag Vadhans",
+            "raagWithPage": "Vadhans (557-594)"
+          },
+          "pageNo": 589,
+          "lineNo": 17
+        },
+        {
+          "shabadId": 2474,
+          "verseId": 28109,
+          "verse": {
+            "unicode": "ਸਾ ਸਿਧਿ ਸਾ ਕਰਮਾਤਿ ਹੈ ਅਚਿੰਤੁ ਕਰੇ ਜਿਸੁ ਦਾਤਿ ॥"
+          },
+          "transliteration": {
+            "english": "saa sidh saa karamaat hai achi(n)t kare jis dhaat ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 650
+          },
+          "writer": {
+            "writerId": 3,
+            "gurmukhi": "mÚ 3",
+            "unicode": null,
+            "english": "Guru Amar Daas Ji"
+          },
+          "raag": {
+            "raagId": 13,
+            "gurmukhi": "rwgu soriT",
+            "unicode": "ਰਾਗੁ ਸੋਰਠਿ",
+            "english": "Raag Sorath",
+            "raagWithPage": "Sorath (595-659)"
+          },
+          "pageNo": 650,
+          "lineNo": 7
+        },
+        {
+          "shabadId": 2885,
+          "verseId": 32624,
+          "verse": {
+            "unicode": "ਸਿਧ ਸਾਧਿਕ ਸਿਆਣੇ ਕੇਤੇ ਤੁਝ ਬਿਨੁ ਕਵਣੁ ਕਹਾਏ ॥"
+          },
+          "transliteration": {
+            "english": "sidh saadhik siaane kete tujh bin kavan kahaae ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 764
+          },
+          "writer": {
+            "writerId": 1,
+            "gurmukhi": "mÚ 1",
+            "unicode": null,
+            "english": "Guru Nanak Dev Ji"
+          },
+          "raag": {
+            "raagId": 19,
+            "gurmukhi": "rwgu sUhI",
+            "unicode": "ਰਾਗੁ ਸੂਹੀ",
+            "english": "Raag Soohee",
+            "raagWithPage": "Soohee (728-794)"
+          },
+          "pageNo": 764,
+          "lineNo": 15
+        },
+        {
+          "shabadId": 3646,
+          "verseId": 42108,
+          "verse": {
+            "unicode": "ਸਦਾ ਸਦਾ ਸੇਵਹੁ ਕਿਰਪਾਲ ॥੨॥"
+          },
+          "transliteration": {
+            "english": "sadhaa sadhaa sevahu kirapaal ||2||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 987
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 24,
+            "gurmukhi": "rwgu mwlI gauVw",
+            "unicode": "ਰਾਗੁ ਮਾਲੀ ਗਉੜਾ",
+            "english": "Raag Maalee Gauraa",
+            "raagWithPage": "Maalee Gauraa (984-988)"
+          },
+          "pageNo": 987,
+          "lineNo": 14
+        },
+        {
+          "shabadId": 3764,
+          "verseId": 44811,
+          "verse": {
+            "unicode": "ਸਾਚੈ ਸਬਦੇ ਸਾਚੁ ਕਮਾਏ ॥"
+          },
+          "transliteration": {
+            "english": "saachai sabadhe saach kamaae ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 1051
+          },
+          "writer": {
+            "writerId": 3,
+            "gurmukhi": "mÚ 3",
+            "unicode": null,
+            "english": "Guru Amar Daas Ji"
+          },
+          "raag": {
+            "raagId": 25,
+            "gurmukhi": "rwgu mwrU",
+            "unicode": "ਰਾਗੁ ਮਾਰੂ",
+            "english": "Raag Maaroo",
+            "raagWithPage": "Maaroo (989-1106)"
+          },
+          "pageNo": 1051,
+          "lineNo": 4
+        },
+        {
+          "shabadId": 3767,
+          "verseId": 44918,
+          "verse": {
+            "unicode": "ਸਾਚੋ ਸੇਵਹਿ ਸਾਚੁ ਕਮਾਵਹਿ ਨਾਮੇ ਸਚਿ ਸਮਾਹਾ ਹੇ ॥੨॥"
+          },
+          "transliteration": {
+            "english": "saacho seveh saach kamaaveh naame sach samaahaa he ||2||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 1053
+          },
+          "writer": {
+            "writerId": 3,
+            "gurmukhi": "mÚ 3",
+            "unicode": null,
+            "english": "Guru Amar Daas Ji"
+          },
+          "raag": {
+            "raagId": 25,
+            "gurmukhi": "rwgu mwrU",
+            "unicode": "ਰਾਗੁ ਮਾਰੂ",
+            "english": "Raag Maaroo",
+            "raagWithPage": "Maaroo (989-1106)"
+          },
+          "pageNo": 1053,
+          "lineNo": 9
+        },
+        {
+          "shabadId": 4324,
+          "verseId": 52152,
+          "verse": {
+            "unicode": "ਸਾਧਿਕ ਸਿਧ ਸਗਲ ਕੀ ਪਿਆਰੀ ਤੁਟੈ ਨ ਕਾਹੂ ਤੋਰੀ ॥੧॥ ਰਹਾਉ ॥"
+          },
+          "transliteration": {
+            "english": "saadhik sidh sagal kee piaaree tuTai na kaahoo toree ||1|| rahaau ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 1216
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 30,
+            "gurmukhi": "rwgu swrMg",
+            "unicode": "ਰਾਗੁ ਸਾਰੰਗ",
+            "english": "Raag Saarang",
+            "raagWithPage": "Saarang (1197-1253)"
+          },
+          "pageNo": 1216,
+          "lineNo": 3
+        },
+        {
+          "shabadId": 4400,
+          "verseId": 52707,
+          "verse": {
+            "unicode": "ਸਾਧੂ ਸੰਤਨ ਸੇਵਿ ਕੈ ਪ੍ਰਿਉ ਹੀਅਰੈ ਧਿਆਇਓ ॥"
+          },
+          "transliteration": {
+            "english": "saadhoo sa(n)tan sev kai priau heearai dhiaaio ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 1230
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 30,
+            "gurmukhi": "rwgu swrMg",
+            "unicode": "ਰਾਗੁ ਸਾਰੰਗ",
+            "english": "Raag Saarang",
+            "raagWithPage": "Saarang (1197-1253)"
+          },
+          "pageNo": 1230,
+          "lineNo": 15
+        },
+        {
+          "shabadId": 4878,
+          "verseId": 57129,
+          "verse": {
+            "unicode": "ਸਚੈ ਸਬਦਿ ਸਚੁ ਕਮਾਵੈ ॥"
+          },
+          "transliteration": {
+            "english": "sachai sabadh sach kamaavai ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 1342
+          },
+          "writer": {
+            "writerId": 1,
+            "gurmukhi": "mÚ 1",
+            "unicode": null,
+            "english": "Guru Nanak Dev Ji"
+          },
+          "raag": {
+            "raagId": 34,
+            "gurmukhi": "rwgu pRBwqI",
+            "unicode": "ਰਾਗੁ ਪ੍ਰਭਾਤੀ",
+            "english": "Raag Prabhaatee",
+            "raagWithPage": "Prabhatee (1327-1351)"
+          },
+          "pageNo": 1342,
+          "lineNo": 8
+        },
+        {
+          "shabadId": 5418,
+          "verseId": 59322,
+          "verse": {
+            "unicode": "ਸ੍ਰੀ ਸਤਿਗੁਰ ਸੁਪ੍ਰਸੰਨ ਕਲਜੁਗ ਹੋਇ ਰਾਖਹੁ ਦਾਸ ਭਾਟ ਕੀ ਲਾਜ ॥੮॥੧੨॥"
+          },
+          "transliteration": {
+            "english": "sree satigur suprasa(n)n kalajug hoi raakhahu dhaas bhaaT kee laaj ||8||12||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 1400
+          },
+          "writer": {
+            "writerId": 44,
+            "gurmukhi": "nl´",
+            "unicode": null,
+            "english": "Bhatt Nal"
+          },
+          "raag": {
+            "raagId": 42,
+            "gurmukhi": "svXy sRI muK bwk mhlw 5",
+            "unicode": "ਸਵਯੇ ਸ੍ਰੀ ਮੁਖ ਬਾਕ ਮਹਲਾ ੫",
+            "english": "Svaiyay Mehl 5",
+            "raagWithPage": "Svaiyay Mehl 5 (1385-1410)"
+          },
+          "pageNo": 1400,
+          "lineNo": 11
+        },
+        {
+          "shabadId": 7426,
+          "verseId": 75134,
+          "verse": {
+            "unicode": "ਸਾਹਿਬੁ ਸ੍ਰੀ ਸਭ ਕੋ ਸਿਰਨਾਇਕ ਜਾਚਕ ਅਨੇਕ ਸੁ ਏਕ ਦਿਵੱਯਾ ॥੬॥੨੬॥"
+          },
+          "transliteration": {
+            "english": "saahib sree sabh ko siranaik jaachak anek su ek dhiva'yaa ||6||26||"
+          },
+          "source": {
+            "sourceId": "D",
+            "gurmukhi": "dsm bwxI",
+            "unicode": "ਦਸਮ ਬਾਣੀ",
+            "english": "Dasam Bani",
+            "pageNo": 13
+          },
+          "writer": {
+            "writerId": 47,
+            "gurmukhi": "gurU goibMd isMG jI",
+            "unicode": null,
+            "english": "Guru Gobind Singh Ji"
+          },
+          "raag": {
+            "raagId": 49,
+            "gurmukhi": null,
+            "unicode": null,
+            "english": null,
+            "raagWithPage": null
+          },
+          "pageNo": 13,
+          "lineNo": 75134
+        },
+        {
+          "shabadId": 7482,
+          "verseId": 76900,
+          "verse": {
+            "unicode": "ਸਿਧਏ ਸੂਰ ਸੂਰਿ ਕੇ ਧਾਮਾ ॥"
+          },
+          "transliteration": {
+            "english": "sidhe soor soor ke dhaamaa ||"
+          },
+          "source": {
+            "sourceId": "D",
+            "gurmukhi": "dsm bwxI",
+            "unicode": "ਦਸਮ ਬਾਣੀ",
+            "english": "Dasam Bani",
+            "pageNo": 53
+          },
+          "writer": {
+            "writerId": 47,
+            "gurmukhi": "gurU goibMd isMG jI",
+            "unicode": null,
+            "english": "Guru Gobind Singh Ji"
+          },
+          "raag": {
+            "raagId": 50,
+            "gurmukhi": null,
+            "unicode": "",
+            "english": "Amrit Keertan",
+            "raagWithPage": null
+          },
+          "pageNo": 53,
+          "lineNo": 76900
+        },
+        {
+          "shabadId": 7532,
+          "verseId": 77570,
+          "verse": {
+            "unicode": "ਸੋਰੁ ਸੁਨਾ ਸਰਤਾ ਕੈ ਪਾਰਾ ॥੪॥"
+          },
+          "transliteration": {
+            "english": "sor sunaa sarataa kai paaraa ||4||"
+          },
+          "source": {
+            "sourceId": "D",
+            "gurmukhi": "dsm bwxI",
+            "unicode": "ਦਸਮ ਬਾਣੀ",
+            "english": "Dasam Bani",
+            "pageNo": 65
+          },
+          "writer": {
+            "writerId": 47,
+            "gurmukhi": "gurU goibMd isMG jI",
+            "unicode": null,
+            "english": "Guru Gobind Singh Ji"
+          },
+          "raag": {
+            "raagId": 50,
+            "gurmukhi": null,
+            "unicode": "",
+            "english": "Amrit Keertan",
+            "raagWithPage": null
+          },
+          "pageNo": 65,
+          "lineNo": 77570
+        },
+        {
+          "shabadId": 7656,
+          "verseId": 78810,
+          "verse": {
+            "unicode": "ਸਾਰ ਸੋ ਸਾਰ ਕੀ ਮਾਰ ਮਚੀ ਤਬ ਕਾਇਰ ਛਾਡ ਕੈ ਖੇਤ ਪਰਾਏ ॥"
+          },
+          "transliteration": {
+            "english": "saar so saar kee maar machee tab kair chhaadd kai khet paraae ||"
+          },
+          "source": {
+            "sourceId": "D",
+            "gurmukhi": "dsm bwxI",
+            "unicode": "ਦਸਮ ਬਾਣੀ",
+            "english": "Dasam Bani",
+            "pageNo": 97
+          },
+          "writer": {
+            "writerId": 47,
+            "gurmukhi": "gurU goibMd isMG jI",
+            "unicode": null,
+            "english": "Guru Gobind Singh Ji"
+          },
+          "raag": {
+            "raagId": 51,
+            "gurmukhi": null,
+            "unicode": null,
+            "english": null,
+            "raagWithPage": null
+          },
+          "pageNo": 97,
+          "lineNo": 78810
+        },
+        {
+          "shabadId": 7662,
+          "verseId": 78884,
+          "verse": {
+            "unicode": "ਸਾਰ ਸੋ ਸਾਰ ਕੀ ਸਾਰ ਬਜੀ ਝਨਕਾਰ ਉਠੀ ਤਿਹ ਤੇ ਚਿਨਗਾਰੀ ॥"
+          },
+          "transliteration": {
+            "english": "saar so saar kee saar bajee jhanakaar uThee teh te chinagaaree ||"
+          },
+          "source": {
+            "sourceId": "D",
+            "gurmukhi": "dsm bwxI",
+            "unicode": "ਦਸਮ ਬਾਣੀ",
+            "english": "Dasam Bani",
+            "pageNo": 99
+          },
+          "writer": {
+            "writerId": 47,
+            "gurmukhi": "gurU goibMd isMG jI",
+            "unicode": null,
+            "english": "Guru Gobind Singh Ji"
+          },
+          "raag": {
+            "raagId": 51,
+            "gurmukhi": null,
+            "unicode": null,
+            "english": null,
+            "raagWithPage": null
+          },
+          "pageNo": 99,
+          "lineNo": 78884
+        },
+        {
+          "shabadId": 7715,
+          "verseId": 79618,
+          "verse": {
+            "unicode": "ਸਜਿਯੋ ਸੈਨ ਸੁਭੰ ਕੀਯੋ ਨਾਦ ਉਚੰ ॥"
+          },
+          "transliteration": {
+            "english": "sajiyo sain subha(n) keeyo naadh ucha(n) ||"
+          },
+          "source": {
+            "sourceId": "D",
+            "gurmukhi": "dsm bwxI",
+            "unicode": "ਦਸਮ ਬਾਣੀ",
+            "english": "Dasam Bani",
+            "pageNo": 112
+          },
+          "writer": {
+            "writerId": 47,
+            "gurmukhi": "gurU goibMd isMG jI",
+            "unicode": null,
+            "english": "Guru Gobind Singh Ji"
+          },
+          "raag": {
+            "raagId": 52,
+            "gurmukhi": null,
+            "unicode": null,
+            "english": null,
+            "raagWithPage": null
+          },
+          "pageNo": 112,
+          "lineNo": 79618
+        },
+        {
+          "shabadId": 7755,
+          "verseId": 80627,
+          "verse": {
+            "unicode": "ਸਾਲਿਸ ਸਹਿੰਦਾ ਸਿਧਤਾਈ ਕੋ ਸਧਿੰਦਾ ਅੰਗ ਅੰਗ ਮੈ ਅਵਿੰਦਾ ਏਕੁ ਏਕੋ ਨਾਥ ਜਾਨੀਐ ॥"
+          },
+          "transliteration": {
+            "english": "saalis sahi(n)dhaa sidhataiee ko sadhi(n)dhaa a(n)g a(n)g mai avi(n)dhaa ek eko naath jaaneeaai ||"
+          },
+          "source": {
+            "sourceId": "D",
+            "gurmukhi": "dsm bwxI",
+            "unicode": "ਦਸਮ ਬਾਣੀ",
+            "english": "Dasam Bani",
+            "pageNo": 132
+          },
+          "writer": {
+            "writerId": 47,
+            "gurmukhi": "gurU goibMd isMG jI",
+            "unicode": null,
+            "english": "Guru Gobind Singh Ji"
+          },
+          "raag": {
+            "raagId": 54,
+            "gurmukhi": null,
+            "unicode": null,
+            "english": null,
+            "raagWithPage": null
+          },
+          "pageNo": 132,
+          "lineNo": 80627
+        },
+        {
+          "shabadId": 7868,
+          "verseId": 83276,
+          "verse": {
+            "unicode": "ਸੋਵਤ ਸੈਨ ਸਰਪ ਕੀ ਜਹਾ ॥੨॥"
+          },
+          "transliteration": {
+            "english": "sovat sain sarap kee jahaa ||2||"
+          },
+          "source": {
+            "sourceId": "D",
+            "gurmukhi": "dsm bwxI",
+            "unicode": "ਦਸਮ ਬਾਣੀ",
+            "english": "Dasam Bani",
+            "pageNo": 191
+          },
+          "writer": {
+            "writerId": 47,
+            "gurmukhi": "gurU goibMd isMG jI",
+            "unicode": null,
+            "english": "Guru Gobind Singh Ji"
+          },
+          "raag": {
+            "raagId": 55,
+            "gurmukhi": null,
+            "unicode": null,
+            "english": null,
+            "raagWithPage": null
+          },
+          "pageNo": 191,
+          "lineNo": 83276
+        },
+        {
+          "shabadId": 8336,
+          "verseId": 89864,
+          "verse": {
+            "unicode": "ਸਾਜ ਸਭੈ ਸਜ ਕੈ ਸੁਭ ਸੁੰਦਰ ਭਾਲ ਬਿਖੈ ਬਿੰਦੂਆ ਇਕ ਦੀਨੋ ॥"
+          },
+          "transliteration": {
+            "english": "saaj sabhai saj kai subh su(n)dhar bhaal bikhai bi(n)dhooaa ik dheeno ||"
+          },
+          "source": {
+            "sourceId": "D",
+            "gurmukhi": "dsm bwxI",
+            "unicode": "ਦਸਮ ਬਾਣੀ",
+            "english": "Dasam Bani",
+            "pageNo": 352
+          },
+          "writer": {
+            "writerId": 47,
+            "gurmukhi": "gurU goibMd isMG jI",
+            "unicode": null,
+            "english": "Guru Gobind Singh Ji"
+          },
+          "raag": {
+            "raagId": 55,
+            "gurmukhi": null,
+            "unicode": null,
+            "english": null,
+            "raagWithPage": null
+          },
+          "pageNo": 352,
+          "lineNo": 89864
+        },
+        {
+          "shabadId": 8459,
+          "verseId": 91664,
+          "verse": {
+            "unicode": "ਸੰਤ ਸਹਾਰਤ ਸ੍ਯਾਮ ਕੇ ਪਾਇ ਮਹਾ ਬਿਗਸਿਯੋ ਮਨ ਭੀਤਰ ਸੋਊ ॥"
+          },
+          "transliteration": {
+            "english": "sa(n)t sahaarat sayaam ke pai mahaa bigasiyo man bheetar souoo ||"
+          },
+          "source": {
+            "sourceId": "D",
+            "gurmukhi": "dsm bwxI",
+            "unicode": "ਦਸਮ ਬਾਣੀ",
+            "english": "Dasam Bani",
+            "pageNo": 396
+          },
+          "writer": {
+            "writerId": 47,
+            "gurmukhi": "gurU goibMd isMG jI",
+            "unicode": null,
+            "english": "Guru Gobind Singh Ji"
+          },
+          "raag": {
+            "raagId": 55,
+            "gurmukhi": null,
+            "unicode": null,
+            "english": null,
+            "raagWithPage": null
+          },
+          "pageNo": 396,
+          "lineNo": 91664
+        },
+        {
+          "shabadId": 8699,
+          "verseId": 93787,
+          "verse": {
+            "unicode": "ਸੋ ਸਰ ਸੋ ਕਬਿ ਸ੍ਯਾਮ ਕਹੈ ਤਿਹ ਬਾਹਨ ਕਉ ਪ੍ਰਤਿਅੰਗ ਪ੍ਰਹਾਰਿਓ ॥"
+          },
+          "transliteration": {
+            "english": "so sar so kab sayaam kahai teh baahan kau pratia(n)g prahaario ||"
+          },
+          "source": {
+            "sourceId": "D",
+            "gurmukhi": "dsm bwxI",
+            "unicode": "ਦਸਮ ਬਾਣੀ",
+            "english": "Dasam Bani",
+            "pageNo": 448
+          },
+          "writer": {
+            "writerId": 47,
+            "gurmukhi": "gurU goibMd isMG jI",
+            "unicode": null,
+            "english": "Guru Gobind Singh Ji"
+          },
+          "raag": {
+            "raagId": 55,
+            "gurmukhi": null,
+            "unicode": null,
+            "english": null,
+            "raagWithPage": null
+          },
+          "pageNo": 448,
+          "lineNo": 93787
+        },
+        {
+          "shabadId": 8776,
+          "verseId": 94422,
+          "verse": {
+            "unicode": "ਸਸਤ੍ਰ ਸੰਭਾਰਿ ਸੋਊ ਕਰ ਮੈ ਖੜਗੇਸ ਕੇ ਮਾਰਨ ਹੇਤ ਸਿਧਾਰਓ ॥੧੬੬੩॥"
+          },
+          "transliteration": {
+            "english": "sasatr sa(n)bhaar souoo kar mai khaRages ke maaran het sidhaaro ||1663||"
+          },
+          "source": {
+            "sourceId": "D",
+            "gurmukhi": "dsm bwxI",
+            "unicode": "ਦਸਮ ਬਾਣੀ",
+            "english": "Dasam Bani",
+            "pageNo": 463
+          },
+          "writer": {
+            "writerId": 47,
+            "gurmukhi": "gurU goibMd isMG jI",
+            "unicode": null,
+            "english": "Guru Gobind Singh Ji"
+          },
+          "raag": {
+            "raagId": 55,
+            "gurmukhi": null,
+            "unicode": null,
+            "english": null,
+            "raagWithPage": null
+          },
+          "pageNo": 463,
+          "lineNo": 94422
+        },
+        {
+          "shabadId": 8849,
+          "verseId": 95053,
+          "verse": {
+            "unicode": "ਸਸਤ੍ਰ ਸੰਭਾਰਿ ਸਬੈ ਕਰ ਮੈ ਤਨ ਸਉਹੇ ਕਰੈ ਨਹਿ ਪ੍ਰਾਨ ਪਿਆਰੇ ॥"
+          },
+          "transliteration": {
+            "english": "sasatr sa(n)bhaar sabai kar mai tan sauhe karai neh praan piaare ||"
+          },
+          "source": {
+            "sourceId": "D",
+            "gurmukhi": "dsm bwxI",
+            "unicode": "ਦਸਮ ਬਾਣੀ",
+            "english": "Dasam Bani",
+            "pageNo": 479
+          },
+          "writer": {
+            "writerId": 47,
+            "gurmukhi": "gurU goibMd isMG jI",
+            "unicode": null,
+            "english": "Guru Gobind Singh Ji"
+          },
+          "raag": {
+            "raagId": 55,
+            "gurmukhi": null,
+            "unicode": null,
+            "english": null,
+            "raagWithPage": null
+          },
+          "pageNo": 479,
+          "lineNo": 95053
+        },
+        {
+          "shabadId": 9267,
+          "verseId": 100162,
+          "verse": {
+            "unicode": "ਸਥੋਈ ਸਰਬ ਸਾਥ ਕੈ ॥੫੨੫॥"
+          },
+          "transliteration": {
+            "english": "sathoiee sarab saath kai ||525||"
+          },
+          "source": {
+            "sourceId": "D",
+            "gurmukhi": "dsm bwxI",
+            "unicode": "ਦਸਮ ਬਾਣੀ",
+            "english": "Dasam Bani",
+            "pageNo": 603
+          },
+          "writer": {
+            "writerId": 47,
+            "gurmukhi": "gurU goibMd isMG jI",
+            "unicode": null,
+            "english": "Guru Gobind Singh Ji"
+          },
+          "raag": {
+            "raagId": 55,
+            "gurmukhi": null,
+            "unicode": null,
+            "english": null,
+            "raagWithPage": null
+          },
+          "pageNo": 603,
+          "lineNo": 100162
+        },
+        {
+          "shabadId": 9334,
+          "verseId": 102390,
+          "verse": {
+            "unicode": "ਸਿੰਧੁ ਸੀਲ ਸੁਬ੍ਰਿਤ ਕੋ ਨਦ ਗ੍ਯਾਨ ਕੋ ਜਨੁ ਕੂਪ ॥"
+          },
+          "transliteration": {
+            "english": "si(n)dh seel subirat ko nadh gayaan ko jan koop ||"
+          },
+          "source": {
+            "sourceId": "D",
+            "gurmukhi": "dsm bwxI",
+            "unicode": "ਦਸਮ ਬਾਣੀ",
+            "english": "Dasam Bani",
+            "pageNo": 643
+          },
+          "writer": {
+            "writerId": 47,
+            "gurmukhi": "gurU goibMd isMG jI",
+            "unicode": null,
+            "english": "Guru Gobind Singh Ji"
+          },
+          "raag": {
+            "raagId": 57,
+            "gurmukhi": null,
+            "unicode": null,
+            "english": null,
+            "raagWithPage": null
+          },
+          "pageNo": 643,
+          "lineNo": 102390
+        },
+        {
+          "shabadId": 9373,
+          "verseId": 103893,
+          "verse": {
+            "unicode": "ਸਸਜਿ ਸਾਇਕੰ ਸਿਤੰ ਕਪੰਤ ਕਾਮਣੋ ਕਲੰ ॥"
+          },
+          "transliteration": {
+            "english": "sasaj saika(n) sita(n) kapa(n)t kaamano kala(n) ||"
+          },
+          "source": {
+            "sourceId": "D",
+            "gurmukhi": "dsm bwxI",
+            "unicode": "ਦਸਮ ਬਾਣੀ",
+            "english": "Dasam Bani",
+            "pageNo": 672
+          },
+          "writer": {
+            "writerId": 47,
+            "gurmukhi": "gurU goibMd isMG jI",
+            "unicode": null,
+            "english": "Guru Gobind Singh Ji"
+          },
+          "raag": {
+            "raagId": 57,
+            "gurmukhi": null,
+            "unicode": null,
+            "english": null,
+            "raagWithPage": null
+          },
+          "pageNo": 672,
+          "lineNo": 103893
+        },
+        {
+          "shabadId": 9380,
+          "verseId": 104077,
+          "verse": {
+            "unicode": "ਸਾਧਨ ਸਰਬ ਸਿਧਿ ਕਰ ਜਾਨਾ ॥"
+          },
+          "transliteration": {
+            "english": "saadhan sarab sidh kar jaanaa ||"
+          },
+          "source": {
+            "sourceId": "D",
+            "gurmukhi": "dsm bwxI",
+            "unicode": "ਦਸਮ ਬਾਣੀ",
+            "english": "Dasam Bani",
+            "pageNo": 676
+          },
+          "writer": {
+            "writerId": 47,
+            "gurmukhi": "gurU goibMd isMG jI",
+            "unicode": null,
+            "english": "Guru Gobind Singh Ji"
+          },
+          "raag": {
+            "raagId": 58,
+            "gurmukhi": null,
+            "unicode": null,
+            "english": null,
+            "raagWithPage": null
+          },
+          "pageNo": 676,
+          "lineNo": 104077
+        },
+        {
+          "shabadId": 9446,
+          "verseId": 105585,
+          "verse": {
+            "unicode": "ਸਰੰ ਸਉਕ ਸਿਛਿਆ ਕੇ ਅੰਗਿ ਮਾਰੇ ॥੩੧੦॥"
+          },
+          "transliteration": {
+            "english": "sara(n) sauk sichhiaa ke a(n)g maare ||310||"
+          },
+          "source": {
+            "sourceId": "D",
+            "gurmukhi": "dsm bwxI",
+            "unicode": "ਦਸਮ ਬਾਣੀ",
+            "english": "Dasam Bani",
+            "pageNo": 705
+          },
+          "writer": {
+            "writerId": 47,
+            "gurmukhi": "gurU goibMd isMG jI",
+            "unicode": null,
+            "english": "Guru Gobind Singh Ji"
+          },
+          "raag": {
+            "raagId": 58,
+            "gurmukhi": null,
+            "unicode": null,
+            "english": null,
+            "raagWithPage": null
+          },
+          "pageNo": 705,
+          "lineNo": 105585
+        },
+        {
+          "shabadId": 9448,
+          "verseId": 105593,
+          "verse": {
+            "unicode": "ਸਰੰ ਸਪਤ ਸੋ ਕ੍ਰੋਧ ਕੋ ਦੇਹੁ ਤਾਰ੍ਯੋ ॥੩੧੨॥"
+          },
+          "transliteration": {
+            "english": "sara(n) sapat so krodh ko dheh taarayo ||312||"
+          },
+          "source": {
+            "sourceId": "D",
+            "gurmukhi": "dsm bwxI",
+            "unicode": "ਦਸਮ ਬਾਣੀ",
+            "english": "Dasam Bani",
+            "pageNo": 705
+          },
+          "writer": {
+            "writerId": 47,
+            "gurmukhi": "gurU goibMd isMG jI",
+            "unicode": null,
+            "english": "Guru Gobind Singh Ji"
+          },
+          "raag": {
+            "raagId": 58,
+            "gurmukhi": null,
+            "unicode": null,
+            "english": null,
+            "raagWithPage": null
+          },
+          "pageNo": 705,
+          "lineNo": 105593
+        },
+        {
+          "shabadId": 9472,
+          "verseId": 105867,
+          "verse": {
+            "unicode": "ਸਿਧ ਸਮਾਧਿ ਸਾਧ ਕਰ ਹਾਰੇ ਕ੍ਯੋਹੂੰ ਨ ਦੇਖਨ ਪਾਏ ॥੧॥ ਰਹਾਉ ॥"
+          },
+          "transliteration": {
+            "english": "sidh samaadh saadh kar haare kayohoo(n) na dhekhan paae ||1|| rahaau ||"
+          },
+          "source": {
+            "sourceId": "D",
+            "gurmukhi": "dsm bwxI",
+            "unicode": "ਦਸਮ ਬਾਣੀ",
+            "english": "Dasam Bani",
+            "pageNo": 711
+          },
+          "writer": {
+            "writerId": 47,
+            "gurmukhi": "gurU goibMd isMG jI",
+            "unicode": null,
+            "english": "Guru Gobind Singh Ji"
+          },
+          "raag": {
+            "raagId": 59,
+            "gurmukhi": null,
+            "unicode": null,
+            "english": null,
+            "raagWithPage": null
+          },
+          "pageNo": 711,
+          "lineNo": 105867
+        },
+        {
+          "shabadId": 10449,
+          "verseId": 115249,
+          "verse": {
+            "unicode": "ਸੁਨੁ ਸਾਚੁ ਸਪੂਤ ਕਹੋ ਮੁਖ ਤੇ ਤੁਹਿ ਕੈਸੇ ਕੈ ਦੇਉ ਬਿਦਾ ਬਨ ਕੌ ॥੭੫॥"
+          },
+          "transliteration": {
+            "english": "sun saach sapoot kaho mukh te tuh kaise kai dheau bidhaa ban kau ||75||"
+          },
+          "source": {
+            "sourceId": "D",
+            "gurmukhi": "dsm bwxI",
+            "unicode": "ਦਸਮ ਬਾਣੀ",
+            "english": "Dasam Bani",
+            "pageNo": 908
+          },
+          "writer": {
+            "writerId": 47,
+            "gurmukhi": "gurU goibMd isMG jI",
+            "unicode": null,
+            "english": "Guru Gobind Singh Ji"
+          },
+          "raag": {
+            "raagId": 63,
+            "gurmukhi": null,
+            "unicode": null,
+            "english": null,
+            "raagWithPage": null
+          },
+          "pageNo": 908,
+          "lineNo": 115249
+        },
+        {
+          "shabadId": 11018,
+          "verseId": 119563,
+          "verse": {
+            "unicode": "ਸੂਲਨ ਸਾਗਨ ਸੈਥਿਨ ਕੇ ਸੰਗ ਬਾਨਨ ਸੌ ਕਈ ਕੋਟਿ ਬਿਦਾਰੇ ॥"
+          },
+          "transliteration": {
+            "english": "soolan saagan saithin ke sa(n)g baanan sau kiee koT bidhaare ||"
+          },
+          "source": {
+            "sourceId": "D",
+            "gurmukhi": "dsm bwxI",
+            "unicode": "ਦਸਮ ਬਾਣੀ",
+            "english": "Dasam Bani",
+            "pageNo": 991
+          },
+          "writer": {
+            "writerId": 47,
+            "gurmukhi": "gurU goibMd isMG jI",
+            "unicode": null,
+            "english": "Guru Gobind Singh Ji"
+          },
+          "raag": {
+            "raagId": 63,
+            "gurmukhi": null,
+            "unicode": null,
+            "english": null,
+            "raagWithPage": null
+          },
+          "pageNo": 991,
+          "lineNo": 119563
+        },
+        {
+          "shabadId": 11642,
+          "verseId": 124656,
+          "verse": {
+            "unicode": "ਸਾਖੀ ਸਾਤ ਸੰਗ ਕੇ ਲਹਿ ਹੈ ॥"
+          },
+          "transliteration": {
+            "english": "saakhee saat sa(n)g ke leh hai ||"
+          },
+          "source": {
+            "sourceId": "D",
+            "gurmukhi": "dsm bwxI",
+            "unicode": "ਦਸਮ ਬਾਣੀ",
+            "english": "Dasam Bani",
+            "pageNo": 1089
+          },
+          "writer": {
+            "writerId": 47,
+            "gurmukhi": "gurU goibMd isMG jI",
+            "unicode": null,
+            "english": "Guru Gobind Singh Ji"
+          },
+          "raag": {
+            "raagId": 63,
+            "gurmukhi": null,
+            "unicode": null,
+            "english": null,
+            "raagWithPage": null
+          },
+          "pageNo": 1089,
+          "lineNo": 124656
+        },
+        {
+          "shabadId": 12456,
+          "verseId": 131416,
+          "verse": {
+            "unicode": "ਸਾਹ ਸੁਤਾ ਸੋ ਕੀਨਾ ਸੰਗਾ ॥"
+          },
+          "transliteration": {
+            "english": "saeh sutaa so keenaa sa(n)gaa ||"
+          },
+          "source": {
+            "sourceId": "D",
+            "gurmukhi": "dsm bwxI",
+            "unicode": "ਦਸਮ ਬਾਣੀ",
+            "english": "Dasam Bani",
+            "pageNo": 1220
+          },
+          "writer": {
+            "writerId": 47,
+            "gurmukhi": "gurU goibMd isMG jI",
+            "unicode": null,
+            "english": "Guru Gobind Singh Ji"
+          },
+          "raag": {
+            "raagId": 63,
+            "gurmukhi": null,
+            "unicode": null,
+            "english": null,
+            "raagWithPage": null
+          },
+          "pageNo": 1220,
+          "lineNo": 131416
+        },
+        {
+          "shabadId": 12777,
+          "verseId": 138894,
+          "verse": {
+            "unicode": "ਸਨਕ ਸਨੰਦ ਸਨਾਤਨ ਕਹਈ ॥੯੪॥"
+          },
+          "transliteration": {
+            "english": "sanak sana(n)dh sanaatan kahiee ||94||"
+          },
+          "source": {
+            "sourceId": "D",
+            "gurmukhi": "dsm bwxI",
+            "unicode": "ਦਸਮ ਬਾਣੀ",
+            "english": "Dasam Bani",
+            "pageNo": 1364
+          },
+          "writer": {
+            "writerId": 47,
+            "gurmukhi": "gurU goibMd isMG jI",
+            "unicode": null,
+            "english": "Guru Gobind Singh Ji"
+          },
+          "raag": {
+            "raagId": 63,
+            "gurmukhi": null,
+            "unicode": null,
+            "english": null,
+            "raagWithPage": null
+          },
+          "pageNo": 1364,
+          "lineNo": 138894
+        },
+        {
+          "shabadId": 12794,
+          "verseId": 140042,
+          "verse": {
+            "unicode": "ਸੇਵਕ ਸਿੱਖ ਸਭੈ ਕਰਤਾਰਾ ॥੩੭੮॥"
+          },
+          "transliteration": {
+            "english": "sevak si'kh sabhai karataaraa ||378||"
+          },
+          "source": {
+            "sourceId": "D",
+            "gurmukhi": "dsm bwxI",
+            "unicode": "ਦਸਮ ਬਾਣੀ",
+            "english": "Dasam Bani",
+            "pageNo": 1386
+          },
+          "writer": {
+            "writerId": 47,
+            "gurmukhi": "gurU goibMd isMG jI",
+            "unicode": null,
+            "english": "Guru Gobind Singh Ji"
+          },
+          "raag": {
+            "raagId": 64,
+            "gurmukhi": null,
+            "unicode": null,
+            "english": null,
+            "raagWithPage": null
+          },
+          "pageNo": 1386,
+          "lineNo": 140042
+        },
+        {
+          "shabadId": 40086,
+          "verseId": 200746,
+          "verse": {
+            "unicode": "ਸੇਵਕ ਸਿਵ ਸਨਕਾਦਿ ਕ੍ਰਿਪਾ ਕਰੰਜਨੋ।"
+          },
+          "transliteration": {
+            "english": "sevak siv sanakaadh kirapaa kara(n)jano|"
+          },
+          "source": {
+            "sourceId": "B",
+            "gurmukhi": "BweI gurdws jI vwrW",
+            "unicode": "ਭਾਈ ਗੁਰਦਾਸ ਜੀ ਵਾਰਾਂ",
+            "english": "Bhai Gurdas Ji Vaaran",
+            "pageNo": 3
+          },
+          "writer": {
+            "writerId": 22,
+            "gurmukhi": "BweI gurdws",
+            "unicode": null,
+            "english": "Bhai Gurdaas Ji"
+          },
+          "raag": {
+            "raagId": 0,
+            "gurmukhi": " -",
+            "unicode": " -",
+            "english": "No Raag",
+            "raagWithPage": "No Raag (1-1430)"
+          },
+          "pageNo": 3,
+          "lineNo": 17
+        },
+        {
+          "shabadId": 40158,
+          "verseId": 201348,
+          "verse": {
+            "unicode": "ਸਤੇ ਸੀਵਾਂ ਸਾਧਿ ਕੈ ਸਤੀਂ ਸੀਵੀਂ ਸੁਫਲਿਓ ਫਲਿਆ।"
+          },
+          "transliteration": {
+            "english": "sate seevaa(n) saadh kai satee(n) seevee(n) sufalio faliaa|"
+          },
+          "source": {
+            "sourceId": "B",
+            "gurmukhi": "BweI gurdws jI vwrW",
+            "unicode": "ਭਾਈ ਗੁਰਦਾਸ ਜੀ ਵਾਰਾਂ",
+            "english": "Bhai Gurdas Ji Vaaran",
+            "pageNo": 7
+          },
+          "writer": {
+            "writerId": 22,
+            "gurmukhi": "BweI gurdws",
+            "unicode": null,
+            "english": "Bhai Gurdaas Ji"
+          },
+          "raag": {
+            "raagId": 0,
+            "gurmukhi": " -",
+            "unicode": " -",
+            "english": "No Raag",
+            "raagWithPage": "No Raag (1-1430)"
+          },
+          "pageNo": 7,
+          "lineNo": 7
+        },
+        {
+          "shabadId": 40165,
+          "verseId": 201405,
+          "verse": {
+            "unicode": "ਸੋਲਹ ਸਾਰ ਸੰਘਾਰੁ ਕਰਿ ਜੋੜਾ ਜੁੜਿਆ ਨਿਰਭਉ ਜਾਣੀ।"
+          },
+          "transliteration": {
+            "english": "soleh saar sa(n)ghaar kar joRaa juRiaa nirabhau jaanee|"
+          },
+          "source": {
+            "sourceId": "B",
+            "gurmukhi": "BweI gurdws jI vwrW",
+            "unicode": "ਭਾਈ ਗੁਰਦਾਸ ਜੀ ਵਾਰਾਂ",
+            "english": "Bhai Gurdas Ji Vaaran",
+            "pageNo": 7
+          },
+          "writer": {
+            "writerId": 22,
+            "gurmukhi": "BweI gurdws",
+            "unicode": null,
+            "english": "Bhai Gurdaas Ji"
+          },
+          "raag": {
+            "raagId": 0,
+            "gurmukhi": " -",
+            "unicode": " -",
+            "english": "No Raag",
+            "raagWithPage": "No Raag (1-1430)"
+          },
+          "pageNo": 7,
+          "lineNo": 14
+        },
+        {
+          "shabadId": 40679,
+          "verseId": 205519,
+          "verse": {
+            "unicode": "ਸਚੁ ਸਤਾਣਾ ਸਾਰਦੂਲੁ ਕੂੜੁ ਜਿਵੈ ਹੀਣਾ ਹਰਣੋਟਾ।"
+          },
+          "transliteration": {
+            "english": "sach sataanaa saaradhool kooR jivai heenaa haranoTaa|"
+          },
+          "source": {
+            "sourceId": "B",
+            "gurmukhi": "BweI gurdws jI vwrW",
+            "unicode": "ਭਾਈ ਗੁਰਦਾਸ ਜੀ ਵਾਰਾਂ",
+            "english": "Bhai Gurdas Ji Vaaran",
+            "pageNo": 30
+          },
+          "writer": {
+            "writerId": 22,
+            "gurmukhi": "BweI gurdws",
+            "unicode": null,
+            "english": "Bhai Gurdaas Ji"
+          },
+          "raag": {
+            "raagId": 0,
+            "gurmukhi": " -",
+            "unicode": " -",
+            "english": "No Raag",
+            "raagWithPage": "No Raag (1-1430)"
+          },
+          "pageNo": 30,
+          "lineNo": 7
+        },
+        {
+          "shabadId": 40763,
+          "verseId": 206187,
+          "verse": {
+            "unicode": "ਸਤਿਗੁਰੁ ਸਾਗਰੁ ਸੇਵਿ ਕੈ ਨਿਧਿ ਸਭਨਾ ਪਾਈ।"
+          },
+          "transliteration": {
+            "english": "satigur saagar sev kai nidh sabhanaa paiee|"
+          },
+          "source": {
+            "sourceId": "B",
+            "gurmukhi": "BweI gurdws jI vwrW",
+            "unicode": "ਭਾਈ ਗੁਰਦਾਸ ਜੀ ਵਾਰਾਂ",
+            "english": "Bhai Gurdas Ji Vaaran",
+            "pageNo": 34
+          },
+          "writer": {
+            "writerId": 22,
+            "gurmukhi": "BweI gurdws",
+            "unicode": null,
+            "english": "Bhai Gurdaas Ji"
+          },
+          "raag": {
+            "raagId": 0,
+            "gurmukhi": " -",
+            "unicode": " -",
+            "english": "No Raag",
+            "raagWithPage": "No Raag (1-1430)"
+          },
+          "pageNo": 34,
+          "lineNo": 9
+        },
+        {
+          "shabadId": 41180,
+          "verseId": 208370,
+          "verse": {
+            "unicode": "ਸਤਿਗੁਰ ਸਤਿ ਸਤਿਗਰੁ ਕੋ ਸਬਦੁ ਸਤਿ ॥ ਸਤਿ ਸਾਧ ਸੰਗਤਿ ਹੈ ਗੁਰਮੁਖਿ ਜਾਨੀਐ ॥"
+          },
+          "transliteration": {
+            "english": "satigur sat satigar ko sabadh sat || sat saadh sa(n)gat hai gurmukh jaaneeaai ||"
+          },
+          "source": {
+            "sourceId": "B",
+            "gurmukhi": "BweI gurdws jI vwrW",
+            "unicode": "ਭਾਈ ਗੁਰਦਾਸ ਜੀ ਵਾਰਾਂ",
+            "english": "Bhai Gurdas Ji Vaaran",
+            "pageNo": null
+          },
+          "writer": {
+            "writerId": 22,
+            "gurmukhi": "BweI gurdws",
+            "unicode": null,
+            "english": "Bhai Gurdaas Ji"
+          },
+          "raag": {
+            "raagId": 47,
+            "gurmukhi": "vwr",
+            "unicode": "ਵਾਰ",
+            "english": "Vaaran",
+            "raagWithPage": null
+          },
+          "pageNo": null,
+          "lineNo": 153
+        }
+      ]
+    },
+    {
+      "query": "ਸਸਸਕ",
+      "searchType": 7,
+      "totalResults": 0,
+      "verses": []
+    },
+    {
+      "query": "ਸਸਕ",
+      "searchType": 0,
+      "totalResults": 590,
+      "verses": [
+        {
+          "shabadId": 88,
+          "verseId": 1108,
+          "verse": {
+            "unicode": "ਸਚੁ ਸੰਜਮੁ ਕਰਣੀ ਸੋ ਕਰੇ ਗੁਰਮੁਖਿ ਹੋਇ ਪਰਗਾਸੁ ॥੧॥ ਰਹਾਉ ॥"
+          },
+          "transliteration": {
+            "english": "sach sa(n)jam karanee so kare gurmukh hoi paragaas ||1|| rahaau ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 26
+          },
+          "writer": {
+            "writerId": 3,
+            "gurmukhi": "mÚ 3",
+            "unicode": null,
+            "english": "Guru Amar Daas Ji"
+          },
+          "raag": {
+            "raagId": 5,
+            "gurmukhi": "isrI rwgu",
+            "unicode": "ਸਿਰੀ ਰਾਗੁ",
+            "english": "Siree Raag",
+            "raagWithPage": "Siree Raag (14-93)"
+          },
+          "pageNo": 26,
+          "lineNo": 15
+        },
+        {
+          "shabadId": 97,
+          "verseId": 1258,
+          "verse": {
+            "unicode": "ਸਾਚੋ ਸਾਚੁ ਕਮਾਵਣਾ ਸਾਚੈ ਸਬਦਿ ਮਿਲਾਉ ॥੧॥ ਰਹਾਉ ॥"
+          },
+          "transliteration": {
+            "english": "saacho saach kamaavanaa saachai sabadh milaau ||1|| rahaau ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 30
+          },
+          "writer": {
+            "writerId": 3,
+            "gurmukhi": "mÚ 3",
+            "unicode": null,
+            "english": "Guru Amar Daas Ji"
+          },
+          "raag": {
+            "raagId": 5,
+            "gurmukhi": "isrI rwgu",
+            "unicode": "ਸਿਰੀ ਰਾਗੁ",
+            "english": "Siree Raag",
+            "raagWithPage": "Siree Raag (14-93)"
+          },
+          "pageNo": 30,
+          "lineNo": 15
+        },
+        {
+          "shabadId": 114,
+          "verseId": 1540,
+          "verse": {
+            "unicode": "ਸੁਣਿ ਸੁਣਿ ਕਾਮ ਗਹੇਲੀਏ ਕਿਆ ਚਲਹਿ ਬਾਹ ਲੁਡਾਇ ॥"
+          },
+          "transliteration": {
+            "english": "sun sun kaam gahele'ee kiaa chaleh baeh luddai ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 37
+          },
+          "writer": {
+            "writerId": 3,
+            "gurmukhi": "mÚ 3",
+            "unicode": null,
+            "english": "Guru Amar Daas Ji"
+          },
+          "raag": {
+            "raagId": 5,
+            "gurmukhi": "isrI rwgu",
+            "unicode": "ਸਿਰੀ ਰਾਗੁ",
+            "english": "Siree Raag",
+            "raagWithPage": "Siree Raag (14-93)"
+          },
+          "pageNo": 37,
+          "lineNo": 18
+        },
+        {
+          "shabadId": 118,
+          "verseId": 1621,
+          "verse": {
+            "unicode": "ਸਹਸ ਸਿਆਣਪ ਕਰਿ ਰਹੇ ਮਨਿ ਕੋਰੈ ਰੰਗੁ ਨ ਹੋਇ ॥"
+          },
+          "transliteration": {
+            "english": "sahas siaanap kar rahe man korai ra(n)g na hoi ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 40
+          },
+          "writer": {
+            "writerId": 4,
+            "gurmukhi": "mÚ 4",
+            "unicode": null,
+            "english": "Guru Raam Daas Ji"
+          },
+          "raag": {
+            "raagId": 5,
+            "gurmukhi": "isrI rwgu",
+            "unicode": "ਸਿਰੀ ਰਾਗੁ",
+            "english": "Siree Raag",
+            "raagWithPage": "Siree Raag (14-93)"
+          },
+          "pageNo": 40,
+          "lineNo": 1
+        },
+        {
+          "shabadId": 130,
+          "verseId": 1803,
+          "verse": {
+            "unicode": "ਸਦਾ ਸਦਾ ਕਰਿ ਚਾਕਰੀ ਪ੍ਰਭੁ ਸਾਹਿਬੁ ਸਚਾ ਸੋਇ ॥੨॥"
+          },
+          "transliteration": {
+            "english": "sadhaa sadhaa kar chaakaree prabh saahib sachaa soi ||2||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 44
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 5,
+            "gurmukhi": "isrI rwgu",
+            "unicode": "ਸਿਰੀ ਰਾਗੁ",
+            "english": "Siree Raag",
+            "raagWithPage": "Siree Raag (14-93)"
+          },
+          "pageNo": 44,
+          "lineNo": 15
+        },
+        {
+          "shabadId": 210,
+          "verseId": 3340,
+          "verse": {
+            "unicode": "ਸਰੈ ਸਰੀਅਤਿ ਕਰਹਿ ਬੀਚਾਰੁ ॥"
+          },
+          "transliteration": {
+            "english": "sarai sareeat kareh beechaar ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 84
+          },
+          "writer": {
+            "writerId": 1,
+            "gurmukhi": "mÚ 1",
+            "unicode": null,
+            "english": "Guru Nanak Dev Ji"
+          },
+          "raag": {
+            "raagId": 5,
+            "gurmukhi": "isrI rwgu",
+            "unicode": "ਸਿਰੀ ਰਾਗੁ",
+            "english": "Siree Raag",
+            "raagWithPage": "Siree Raag (14-93)"
+          },
+          "pageNo": 84,
+          "lineNo": 1
+        },
+        {
+          "shabadId": 213,
+          "verseId": 3355,
+          "verse": {
+            "unicode": "ਸਦਾ ਸਾਹਿਬ ਕੈ ਰੰਗਿ ਰਹੈ ਕਬਹੂੰ ਨ ਤੂਟਸਿ ਨੇਹੁ ॥"
+          },
+          "transliteration": {
+            "english": "sadhaa saahib kai ra(n)g rahai kabahoo(n) na tooTas neh ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 84
+          },
+          "writer": {
+            "writerId": 3,
+            "gurmukhi": "mÚ 3",
+            "unicode": null,
+            "english": "Guru Amar Daas Ji"
+          },
+          "raag": {
+            "raagId": 5,
+            "gurmukhi": "isrI rwgu",
+            "unicode": "ਸਿਰੀ ਰਾਗੁ",
+            "english": "Siree Raag",
+            "raagWithPage": "Siree Raag (14-93)"
+          },
+          "pageNo": 84,
+          "lineNo": 7
+        },
+        {
+          "shabadId": 226,
+          "verseId": 3429,
+          "verse": {
+            "unicode": "ਸਚੋ ਸਚੁ ਕਮਾਵਣਾ ਵਡਿਆਈ ਵਡੇ ਪਾਸਿ ॥"
+          },
+          "transliteration": {
+            "english": "sacho sach kamaavanaa vaddiaaiee vadde paas ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 86
+          },
+          "writer": {
+            "writerId": 3,
+            "gurmukhi": "mÚ 3",
+            "unicode": null,
+            "english": "Guru Amar Daas Ji"
+          },
+          "raag": {
+            "raagId": 5,
+            "gurmukhi": "isrI rwgu",
+            "unicode": "ਸਿਰੀ ਰਾਗੁ",
+            "english": "Siree Raag",
+            "raagWithPage": "Siree Raag (14-93)"
+          },
+          "pageNo": 86,
+          "lineNo": 1
+        },
+        {
+          "shabadId": 259,
+          "verseId": 3640,
+          "verse": {
+            "unicode": "ਸਚੁ ਸੰਜਮੁ ਕਰਣੀ ਕਾਰਾਂ ਨਾਵਣੁ ਨਾਉ ਜਪੇਹੀ ॥"
+          },
+          "transliteration": {
+            "english": "sach sa(n)jam karanee kaaraa(n) naavan naau japehee ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 91
+          },
+          "writer": {
+            "writerId": 1,
+            "gurmukhi": "mÚ 1",
+            "unicode": null,
+            "english": "Guru Nanak Dev Ji"
+          },
+          "raag": {
+            "raagId": 5,
+            "gurmukhi": "isrI rwgu",
+            "unicode": "ਸਿਰੀ ਰਾਗੁ",
+            "english": "Siree Raag",
+            "raagWithPage": "Siree Raag (14-93)"
+          },
+          "pageNo": 91,
+          "lineNo": 4
+        },
+        {
+          "shabadId": 334,
+          "verseId": 4783,
+          "verse": {
+            "unicode": "ਸਦਾ ਸਮਾਲੇ ਕੋ ਨਾਹੀ ਖਾਲੀ ॥"
+          },
+          "transliteration": {
+            "english": "sadhaa samaale ko naahee khaalee ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 118
+          },
+          "writer": {
+            "writerId": 3,
+            "gurmukhi": "mÚ 3",
+            "unicode": null,
+            "english": "Guru Amar Daas Ji"
+          },
+          "raag": {
+            "raagId": 6,
+            "gurmukhi": "rwgu mwJ",
+            "unicode": "ਰਾਗੁ ਮਾਝ",
+            "english": "Raag Maajh",
+            "raagWithPage": "Maajh (94-150)"
+          },
+          "pageNo": 118,
+          "lineNo": 7
+        },
+        {
+          "shabadId": 358,
+          "verseId": 5470,
+          "verse": {
+            "unicode": "ਸਾਵਣਿ ਸਰਸੀ ਕਾਮਣੀ ਚਰਨ ਕਮਲ ਸਿਉ ਪਿਆਰੁ ॥"
+          },
+          "transliteration": {
+            "english": "saavan sarasee kaamanee charan kamal siau piaar ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 134
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 6,
+            "gurmukhi": "rwgu mwJ",
+            "unicode": "ਰਾਗੁ ਮਾਝ",
+            "english": "Raag Maajh",
+            "raagWithPage": "Maajh (94-150)"
+          },
+          "pageNo": 134,
+          "lineNo": 10
+        },
+        {
+          "shabadId": 361,
+          "verseId": 5601,
+          "verse": {
+            "unicode": "ਸਤਵੈ ਸੰਜਿ ਕੀਆ ਘਰ ਵਾਸੁ ॥"
+          },
+          "transliteration": {
+            "english": "satavai sa(n)j keeaa ghar vaas ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 137
+          },
+          "writer": {
+            "writerId": 1,
+            "gurmukhi": "mÚ 1",
+            "unicode": null,
+            "english": "Guru Nanak Dev Ji"
+          },
+          "raag": {
+            "raagId": 6,
+            "gurmukhi": "rwgu mwJ",
+            "unicode": "ਰਾਗੁ ਮਾਝ",
+            "english": "Raag Maajh",
+            "raagWithPage": "Maajh (94-150)"
+          },
+          "pageNo": 137,
+          "lineNo": 18
+        },
+        {
+          "shabadId": 452,
+          "verseId": 6275,
+          "verse": {
+            "unicode": "ਸਚੁ ਸੰਤਤਿ ਕਹੁ ਨਾਨਕ ਜੋਗੁ ॥੩॥੩॥"
+          },
+          "transliteration": {
+            "english": "sach sa(n)tat kahu naanak jog ||3||3||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 152
+          },
+          "writer": {
+            "writerId": 1,
+            "gurmukhi": "mÚ 1",
+            "unicode": null,
+            "english": "Guru Nanak Dev Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 152,
+          "lineNo": 2
+        },
+        {
+          "shabadId": 541,
+          "verseId": 7668,
+          "verse": {
+            "unicode": "ਸੰਤ ਸਭਾ ਕਉ ਸਦਾ ਜੈਕਾਰੁ ॥"
+          },
+          "transliteration": {
+            "english": "sa(n)t sabhaa kau sadhaa jaikaar ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 183
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 183,
+          "lineNo": 1
+        },
+        {
+          "shabadId": 593,
+          "verseId": 8286,
+          "verse": {
+            "unicode": "ਸਿਮਰਤ ਸੁਆਮੀ ਕਿਲਵਿਖ ਨਾਸੇ ॥"
+          },
+          "transliteration": {
+            "english": "simarat suaamee kilavikh naase ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 194
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 194,
+          "lineNo": 9
+        },
+        {
+          "shabadId": 604,
+          "verseId": 8412,
+          "verse": {
+            "unicode": "ਸਾਧੂ ਸੰਗੁ ਕਰਹੁ ਸਭੁ ਕੋਇ ॥"
+          },
+          "transliteration": {
+            "english": "saadhoo sa(n)g karahu sabh koi ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 196
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 196,
+          "lineNo": 16
+        },
+        {
+          "shabadId": 605,
+          "verseId": 8424,
+          "verse": {
+            "unicode": "ਸਾਚੇ ਸਾਹ ਕੀ ਮਨ ਮਹਿ ਟੇਕ ॥੩॥"
+          },
+          "transliteration": {
+            "english": "saache saeh kee man meh Tek ||3||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 197
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 197,
+          "lineNo": 1
+        },
+        {
+          "shabadId": 615,
+          "verseId": 8533,
+          "verse": {
+            "unicode": "ਸਿਮਰਹਿ ਸਾਧ ਕਰਹਿ ਆਨੰਦੁ ॥"
+          },
+          "transliteration": {
+            "english": "simareh saadh kareh aana(n)dh ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 199
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 199,
+          "lineNo": 1
+        },
+        {
+          "shabadId": 634,
+          "verseId": 8743,
+          "verse": {
+            "unicode": "ਸੋ ਸੋ ਕਰਤਾ ਆਪਿ ਕਰਾਈ ॥੧॥"
+          },
+          "transliteration": {
+            "english": "so so karataa aap karaiee ||1||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 202
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 202,
+          "lineNo": 19
+        },
+        {
+          "shabadId": 649,
+          "verseId": 8894,
+          "verse": {
+            "unicode": "ਸਿਵ ਸਿਵ ਕਰਤ ਸਗਲ ਕਰ ਜੋਰਹਿ ਸਰਬ ਮਇਆ ਠਾਕੁਰ ਤੇਰੀ ਦੋਹੀ ॥੧॥"
+          },
+          "transliteration": {
+            "english": "siv siv karat sagal kar joreh sarab miaa Thaakur teree dhohee ||1||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 207
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 207,
+          "lineNo": 6
+        },
+        {
+          "shabadId": 741,
+          "verseId": 10482,
+          "verse": {
+            "unicode": "ਸਿਮਰਿ ਸਿਮਰਿ ਕਾਟੇ ਸਭਿ ਰੋਗ ॥"
+          },
+          "transliteration": {
+            "english": "simar simar kaaTe sabh rog ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 240
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 240,
+          "lineNo": 14
+        },
+        {
+          "shabadId": 882,
+          "verseId": 11598,
+          "verse": {
+            "unicode": "ਸਗਲ ਸ੍ਰਿਸਟਿ ਕੋ ਰਾਜਾ ਦੁਖੀਆ ॥"
+          },
+          "transliteration": {
+            "english": "sagal sirasaT ko raajaa dhukheeaa ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 264
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 264,
+          "lineNo": 4
+        },
+        {
+          "shabadId": 990,
+          "verseId": 12611,
+          "verse": {
+            "unicode": "ਸਦਾ ਸੁਹੇਲਾ ਕਰਿ ਲੇਹਿ ਜੀਉ ॥"
+          },
+          "transliteration": {
+            "english": "sadhaa suhelaa kar leh jeeau ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 281
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 281,
+          "lineNo": 7
+        },
+        {
+          "shabadId": 993,
+          "verseId": 12641,
+          "verse": {
+            "unicode": "ਸੋ ਸੇਵਕੁ ਕਹੁ ਕਿਸ ਤੇ ਡਰੈ ॥"
+          },
+          "transliteration": {
+            "english": "so sevak kahu kis te ddarai ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 281
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 281,
+          "lineNo": 16
+        },
+        {
+          "shabadId": 1025,
+          "verseId": 12931,
+          "verse": {
+            "unicode": "ਸਤਿਗੁਰੁ ਸਿਖ ਕੀ ਕਰੈ ਪ੍ਰਤਿਪਾਲ ॥"
+          },
+          "transliteration": {
+            "english": "satigur sikh kee karai pratipaal ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 286
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 286,
+          "lineNo": 14
+        },
+        {
+          "shabadId": 1025,
+          "verseId": 12937,
+          "verse": {
+            "unicode": "ਸਤਿਗੁਰੁ ਸਿਖ ਕਉ ਨਾਮ ਧਨੁ ਦੇਇ ॥"
+          },
+          "transliteration": {
+            "english": "satigur sikh kau naam dhan dhei ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 286
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 286,
+          "lineNo": 15
+        },
+        {
+          "shabadId": 1025,
+          "verseId": 12939,
+          "verse": {
+            "unicode": "ਸਤਿਗੁਰੁ ਸਿਖ ਕਾ ਹਲਤੁ ਪਲਤੁ ਸਵਾਰੈ ॥"
+          },
+          "transliteration": {
+            "english": "satigur sikh kaa halat palat savaarai ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 286
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 286,
+          "lineNo": 16
+        },
+        {
+          "shabadId": 1025,
+          "verseId": 12935,
+          "verse": {
+            "unicode": "ਸਤਿਗੁਰੁ ਸਿਖ ਕੇ ਬੰਧਨ ਕਾਟੈ ॥"
+          },
+          "transliteration": {
+            "english": "satigur sikh ke ba(n)dhan kaaTai ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 286
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 286,
+          "lineNo": 15
+        },
+        {
+          "shabadId": 1047,
+          "verseId": 13137,
+          "verse": {
+            "unicode": "ਸਾਜਨ ਸੰਤ ਕਰਹੁ ਇਹੁ ਕਾਮੁ ॥"
+          },
+          "transliteration": {
+            "english": "saajan sa(n)t karahu ih kaam ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 290
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 290,
+          "lineNo": 3
+        },
+        {
+          "shabadId": 1120,
+          "verseId": 13718,
+          "verse": {
+            "unicode": "ਸੋ ਸੂਰਾ ਕੁਲਵੰਤੁ ਸੋਇ ਜਿਨਿ ਭਜਿਆ ਭਗਵੰਤੁ ॥"
+          },
+          "transliteration": {
+            "english": "so sooraa kulava(n)t soi jin bhajiaa bhagava(n)t ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 300
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 300,
+          "lineNo": 12
+        },
+        {
+          "shabadId": 1182,
+          "verseId": 14147,
+          "verse": {
+            "unicode": "ਸਚੁ ਸਚੇ ਕੀ ਸਿਫਤਿ ਸਲਾਹ ਹੈ ਸੋ ਕਰੇ ਜਿਸੁ ਅੰਦਰੁ ਭਿਜੈ ॥"
+          },
+          "transliteration": {
+            "english": "sach sache kee sifat salaeh hai so kare jis a(n)dhar bhijai ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 312
+          },
+          "writer": {
+            "writerId": 3,
+            "gurmukhi": "mÚ 3",
+            "unicode": null,
+            "english": "Guru Amar Daas Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 312,
+          "lineNo": 5
+        },
+        {
+          "shabadId": 1188,
+          "verseId": 14188,
+          "verse": {
+            "unicode": "ਸਚੁ ਸਚੇ ਕੇ ਜਨ ਭਗਤ ਹਹਿ ਸਚੁ ਸਚਾ ਜਿਨੀ ਅਰਾਧਿਆ ॥"
+          },
+          "transliteration": {
+            "english": "sach sache ke jan bhagat heh sach sachaa jinee araadhiaa ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 313
+          },
+          "writer": {
+            "writerId": 4,
+            "gurmukhi": "mÚ 4",
+            "unicode": null,
+            "english": "Guru Raam Daas Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 313,
+          "lineNo": 6
+        },
+        {
+          "shabadId": 1191,
+          "verseId": 14204,
+          "verse": {
+            "unicode": "ਸਚੁ ਸਚਾ ਕੁਦਰਤਿ ਜਾਣੀਐ ਦਿਨੁ ਰਾਤੀ ਜਿਨਿ ਬਣਾਈਆ ॥"
+          },
+          "transliteration": {
+            "english": "sach sachaa kudharat jaaneeaai dhin raatee jin banaieeaa ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 313
+          },
+          "writer": {
+            "writerId": 4,
+            "gurmukhi": "mÚ 4",
+            "unicode": null,
+            "english": "Guru Raam Daas Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 313,
+          "lineNo": 13
+        },
+        {
+          "shabadId": 1197,
+          "verseId": 14236,
+          "verse": {
+            "unicode": "ਸਾ ਸੇਵਾ ਕੀਤੀ ਸਫਲ ਹੈ ਜਿਤੁ ਸਤਿਗੁਰ ਕਾ ਮਨੁ ਮੰਨੇ ॥"
+          },
+          "transliteration": {
+            "english": "saa sevaa keetee safal hai jit satigur kaa man ma(n)ne ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 314
+          },
+          "writer": {
+            "writerId": 3,
+            "gurmukhi": "mÚ 3",
+            "unicode": null,
+            "english": "Guru Amar Daas Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 314,
+          "lineNo": 8
+        },
+        {
+          "shabadId": 1307,
+          "verseId": 14926,
+          "verse": {
+            "unicode": "ਸੋਈ ਸੁਹਾਗਨਿ ਕਹੈ ਕਬੀਰੁ ॥੩॥੨੩॥"
+          },
+          "transliteration": {
+            "english": "soiee suhaagan kahai kabeer ||3||23||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 328
+          },
+          "writer": {
+            "writerId": 12,
+            "gurmukhi": "Bgq kbIr jI",
+            "unicode": null,
+            "english": "Bhagat Kabeer Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 328,
+          "lineNo": 6
+        },
+        {
+          "shabadId": 1307,
+          "verseId": 14923,
+          "verse": {
+            "unicode": "ਸਾਹਨਿ ਸਤੁ ਕਰੈ ਜੀਅ ਅਪਨੈ ॥"
+          },
+          "transliteration": {
+            "english": "saahan sat karai jeea apanai ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 328
+          },
+          "writer": {
+            "writerId": 12,
+            "gurmukhi": "Bgq kbIr jI",
+            "unicode": null,
+            "english": "Bhagat Kabeer Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 328,
+          "lineNo": 5
+        },
+        {
+          "shabadId": 1333,
+          "verseId": 15181,
+          "verse": {
+            "unicode": "ਸਗਲ ਸੰਸਾਰੁ ਕੀਓ ਬਨਜਾਰਾ ॥੧॥ ਰਹਾਉ ॥"
+          },
+          "transliteration": {
+            "english": "sagal sa(n)saar keeo banajaaraa ||1|| rahaau ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 333
+          },
+          "writer": {
+            "writerId": 12,
+            "gurmukhi": "Bgq kbIr jI",
+            "unicode": null,
+            "english": "Bhagat Kabeer Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 333,
+          "lineNo": 14
+        },
+        {
+          "shabadId": 1361,
+          "verseId": 15669,
+          "verse": {
+            "unicode": "ਸਤ ਸੰਤੋਖ ਕਾ ਧਰਹੁ ਧਿਆਨ ॥"
+          },
+          "transliteration": {
+            "english": "sat sa(n)tokh kaa dharahu dhiaan ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 344
+          },
+          "writer": {
+            "writerId": 12,
+            "gurmukhi": "Bgq kbIr jI",
+            "unicode": null,
+            "english": "Bhagat Kabeer Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 344,
+          "lineNo": 7
+        },
+        {
+          "shabadId": 1361,
+          "verseId": 15639,
+          "verse": {
+            "unicode": "ਸਾਤੈਂ ਸਤਿ ਕਰਿ ਬਾਚਾ ਜਾਣਿ ॥"
+          },
+          "transliteration": {
+            "english": "saatai(n) sat kar baachaa jaan ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 343
+          },
+          "writer": {
+            "writerId": 12,
+            "gurmukhi": "Bgq kbIr jI",
+            "unicode": null,
+            "english": "Bhagat Kabeer Ji"
+          },
+          "raag": {
+            "raagId": 7,
+            "gurmukhi": "rwgu gauVI",
+            "unicode": "ਰਾਗੁ ਗਉੜੀ",
+            "english": "Raag Gauree",
+            "raagWithPage": "Gauree (151-346)"
+          },
+          "pageNo": 343,
+          "lineNo": 15
+        },
+        {
+          "shabadId": 1391,
+          "verseId": 16200,
+          "verse": {
+            "unicode": "ਸਖੀ ਸਾਜਨੀ ਕੇ ਹਉ ਚਰਨ ਸਰੇਵਉ ਹਰਿ ਗੁਰ ਕਿਰਪਾ ਤੇ ਨਦਰਿ ਧਰੀ ॥੨॥"
+          },
+          "transliteration": {
+            "english": "sakhee saajanee ke hau charan sarevau har gur kirapaa te nadhar dharee ||2||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 355
+          },
+          "writer": {
+            "writerId": 1,
+            "gurmukhi": "mÚ 1",
+            "unicode": null,
+            "english": "Guru Nanak Dev Ji"
+          },
+          "raag": {
+            "raagId": 8,
+            "gurmukhi": "rwgu Awsw",
+            "unicode": "ਰਾਗੁ ਆਸਾ",
+            "english": "Raag Aasaa",
+            "raagWithPage": "Aasaa (347-488)"
+          },
+          "pageNo": 355,
+          "lineNo": 19
+        },
+        {
+          "shabadId": 1440,
+          "verseId": 16893,
+          "verse": {
+            "unicode": "ਸੀਲ ਸੰਜਮ ਕੈ ਨਿਕਟਿ ਖਲੋਈ ॥"
+          },
+          "transliteration": {
+            "english": "seel sa(n)jam kai nikaT khaloiee ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 371
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 8,
+            "gurmukhi": "rwgu Awsw",
+            "unicode": "ਰਾਗੁ ਆਸਾ",
+            "english": "Raag Aasaa",
+            "raagWithPage": "Aasaa (347-488)"
+          },
+          "pageNo": 371,
+          "lineNo": 6
+        },
+        {
+          "shabadId": 1443,
+          "verseId": 16955,
+          "verse": {
+            "unicode": "ਸੁਨਿਬੋ ਸਖੀ ਕੰਤਿ ਹਮਾਰੋ ਕੀਅਲੋ ਖਸਮਾਨਾ ॥"
+          },
+          "transliteration": {
+            "english": "sunibo sakhee ka(n)t hamaaro keealo khasamaanaa ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 372
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 8,
+            "gurmukhi": "rwgu Awsw",
+            "unicode": "ਰਾਗੁ ਆਸਾ",
+            "english": "Raag Aasaa",
+            "raagWithPage": "Aasaa (347-488)"
+          },
+          "pageNo": 372,
+          "lineNo": 8
+        },
+        {
+          "shabadId": 1536,
+          "verseId": 18122,
+          "verse": {
+            "unicode": "ਸਾਚੇ ਸਾਹਿਬ ਕੈ ਮਨਿ ਭਾਵੈ ॥੨॥"
+          },
+          "transliteration": {
+            "english": "saache saahib kai man bhaavai ||2||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 396
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 8,
+            "gurmukhi": "rwgu Awsw",
+            "unicode": "ਰਾਗੁ ਆਸਾ",
+            "english": "Raag Aasaa",
+            "raagWithPage": "Aasaa (347-488)"
+          },
+          "pageNo": 396,
+          "lineNo": 5
+        },
+        {
+          "shabadId": 1599,
+          "verseId": 18787,
+          "verse": {
+            "unicode": "ਸਤਿਗੁਰ ਸਬਦਿ ਕਰੋਧੁ ਜਲਾਵੈ ॥"
+          },
+          "transliteration": {
+            "english": "satigur sabadh karodh jalaavai ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 411
+          },
+          "writer": {
+            "writerId": 1,
+            "gurmukhi": "mÚ 1",
+            "unicode": null,
+            "english": "Guru Nanak Dev Ji"
+          },
+          "raag": {
+            "raagId": 8,
+            "gurmukhi": "rwgu Awsw",
+            "unicode": "ਰਾਗੁ ਆਸਾ",
+            "english": "Raag Aasaa",
+            "raagWithPage": "Aasaa (347-488)"
+          },
+          "pageNo": 411,
+          "lineNo": 12
+        },
+        {
+          "shabadId": 1600,
+          "verseId": 18828,
+          "verse": {
+            "unicode": "ਸਤਿਗੁਰੁ ਸੇਵੇ ਕਰਣੀ ਸਾਰੀ ॥੩॥"
+          },
+          "transliteration": {
+            "english": "satigur seve karanee saaree ||3||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 412
+          },
+          "writer": {
+            "writerId": 1,
+            "gurmukhi": "mÚ 1",
+            "unicode": null,
+            "english": "Guru Nanak Dev Ji"
+          },
+          "raag": {
+            "raagId": 8,
+            "gurmukhi": "rwgu Awsw",
+            "unicode": "ਰਾਗੁ ਆਸਾ",
+            "english": "Raag Aasaa",
+            "raagWithPage": "Aasaa (347-488)"
+          },
+          "pageNo": 412,
+          "lineNo": 6
+        },
+        {
+          "shabadId": 1600,
+          "verseId": 18834,
+          "verse": {
+            "unicode": "ਸਿਖ ਸੰਗਤਿ ਕਰਮਿ ਮਿਲਾਏ ॥"
+          },
+          "transliteration": {
+            "english": "sikh sa(n)gat karam milaae ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 412
+          },
+          "writer": {
+            "writerId": 1,
+            "gurmukhi": "mÚ 1",
+            "unicode": null,
+            "english": "Guru Nanak Dev Ji"
+          },
+          "raag": {
+            "raagId": 8,
+            "gurmukhi": "rwgu Awsw",
+            "unicode": "ਰਾਗੁ ਆਸਾ",
+            "english": "Raag Aasaa",
+            "raagWithPage": "Aasaa (347-488)"
+          },
+          "pageNo": 412,
+          "lineNo": 8
+        },
+        {
+          "shabadId": 1609,
+          "verseId": 19102,
+          "verse": {
+            "unicode": "ਸੇ ਸਿਰ ਕਾਤੀ ਮੁੰਨੀਅਨਿੑ ਗਲ ਵਿਚਿ ਆਵੈ ਧੂੜਿ ॥"
+          },
+          "transliteration": {
+            "english": "se sir kaatee mu(n)neeani(h) gal vich aavai dhooR ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 417
+          },
+          "writer": {
+            "writerId": 1,
+            "gurmukhi": "mÚ 1",
+            "unicode": null,
+            "english": "Guru Nanak Dev Ji"
+          },
+          "raag": {
+            "raagId": 8,
+            "gurmukhi": "rwgu Awsw",
+            "unicode": "ਰਾਗੁ ਆਸਾ",
+            "english": "Raag Aasaa",
+            "raagWithPage": "Aasaa (347-488)"
+          },
+          "pageNo": 417,
+          "lineNo": 2
+        },
+        {
+          "shabadId": 1619,
+          "verseId": 19317,
+          "verse": {
+            "unicode": "ਸਤੁ ਸੰਤੋਖੁ ਕਰਿ ਭਾਉ ਤੋਸਾ ਹਰਿ ਨਾਮੁ ਸੇਇ ॥"
+          },
+          "transliteration": {
+            "english": "sat sa(n)tokh kar bhaau tosaa har naam sei ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 422
+          },
+          "writer": {
+            "writerId": 1,
+            "gurmukhi": "mÚ 1",
+            "unicode": null,
+            "english": "Guru Nanak Dev Ji"
+          },
+          "raag": {
+            "raagId": 8,
+            "gurmukhi": "rwgu Awsw",
+            "unicode": "ਰਾਗੁ ਆਸਾ",
+            "english": "Raag Aasaa",
+            "raagWithPage": "Aasaa (347-488)"
+          },
+          "pageNo": 422,
+          "lineNo": 4
+        },
+        {
+          "shabadId": 1643,
+          "verseId": 19871,
+          "verse": {
+            "unicode": "ਸਚੁ ਸਬਦੁ ਕਮਾਈਐ ਨਿਜ ਘਰਿ ਜਾਈਐ ਪਾਈਐ ਗੁਣੀ ਨਿਧਾਨਾ ॥"
+          },
+          "transliteration": {
+            "english": "sach sabadh kamaieeaai nij ghar jaieeaai paieeaai gunee nidhaanaa ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 436
+          },
+          "writer": {
+            "writerId": 1,
+            "gurmukhi": "mÚ 1",
+            "unicode": null,
+            "english": "Guru Nanak Dev Ji"
+          },
+          "raag": {
+            "raagId": 8,
+            "gurmukhi": "rwgu Awsw",
+            "unicode": "ਰਾਗੁ ਆਸਾ",
+            "english": "Raag Aasaa",
+            "raagWithPage": "Aasaa (347-488)"
+          },
+          "pageNo": 436,
+          "lineNo": 17
+        },
+        {
+          "shabadId": 1682,
+          "verseId": 20683,
+          "verse": {
+            "unicode": "ਸੰਗੇ ਸੋਹੰਤੀ ਕੰਤ ਸੁਆਮੀ ਦਿਨਸੁ ਰੈਣੀ ਰਾਵੀਐ ॥"
+          },
+          "transliteration": {
+            "english": "sa(n)ge soha(n)tee ka(n)t suaamee dhinas rainee raaveeaai ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 460
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 8,
+            "gurmukhi": "rwgu Awsw",
+            "unicode": "ਰਾਗੁ ਆਸਾ",
+            "english": "Raag Aasaa",
+            "raagWithPage": "Aasaa (347-488)"
+          },
+          "pageNo": 460,
+          "lineNo": 11
+        },
+        {
+          "shabadId": 1700,
+          "verseId": 20891,
+          "verse": {
+            "unicode": "ਸੇਵਕ ਸੇਵਹਿ ਕਰਮਿ ਚੜਾਉ ॥"
+          },
+          "transliteration": {
+            "english": "sevak seveh karam chaRaau ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 465
+          },
+          "writer": {
+            "writerId": 1,
+            "gurmukhi": "mÚ 1",
+            "unicode": null,
+            "english": "Guru Nanak Dev Ji"
+          },
+          "raag": {
+            "raagId": 8,
+            "gurmukhi": "rwgu Awsw",
+            "unicode": "ਰਾਗੁ ਆਸਾ",
+            "english": "Raag Aasaa",
+            "raagWithPage": "Aasaa (347-488)"
+          },
+          "pageNo": 465,
+          "lineNo": 10
+        },
+        {
+          "shabadId": 1775,
+          "verseId": 21480,
+          "verse": {
+            "unicode": "ਸਕਤਿ ਸਨੇਹੁ ਕਰਿ ਸੁੰਨਤਿ ਕਰੀਐ ਮੈ ਨ ਬਦਉਗਾ ਭਾਈ ॥"
+          },
+          "transliteration": {
+            "english": "sakat saneh kar su(n)nat kareeaai mai na badhaugaa bhaiee ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 477
+          },
+          "writer": {
+            "writerId": 12,
+            "gurmukhi": "Bgq kbIr jI",
+            "unicode": null,
+            "english": "Bhagat Kabeer Ji"
+          },
+          "raag": {
+            "raagId": 8,
+            "gurmukhi": "rwgu Awsw",
+            "unicode": "ਰਾਗੁ ਆਸਾ",
+            "english": "Raag Aasaa",
+            "raagWithPage": "Aasaa (347-488)"
+          },
+          "pageNo": 477,
+          "lineNo": 16
+        },
+        {
+          "shabadId": 1786,
+          "verseId": 21611,
+          "verse": {
+            "unicode": "ਸ੍ਰਪਨੀ ਸ੍ਰਪਨੀ ਕਿਆ ਕਹਹੁ ਭਾਈ ॥"
+          },
+          "transliteration": {
+            "english": "srapanee srapanee kiaa kahahu bhaiee ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 480
+          },
+          "writer": {
+            "writerId": 12,
+            "gurmukhi": "Bgq kbIr jI",
+            "unicode": null,
+            "english": "Bhagat Kabeer Ji"
+          },
+          "raag": {
+            "raagId": 8,
+            "gurmukhi": "rwgu Awsw",
+            "unicode": "ਰਾਗੁ ਆਸਾ",
+            "english": "Raag Aasaa",
+            "raagWithPage": "Aasaa (347-488)"
+          },
+          "pageNo": 480,
+          "lineNo": 18
+        },
+        {
+          "shabadId": 1821,
+          "verseId": 21982,
+          "verse": {
+            "unicode": "ਸਿਧ ਸਮਾਧਿ ਕਰਹਿ ਨਿਤ ਝਗਰਾ ਦੁਹੁ ਲੋਚਨ ਕਿਆ ਹੇਰੈ ॥"
+          },
+          "transliteration": {
+            "english": "sidh samaadh kareh nit jhagaraa dhuh lochan kiaa herai ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 489
+          },
+          "writer": {
+            "writerId": 1,
+            "gurmukhi": "mÚ 1",
+            "unicode": null,
+            "english": "Guru Nanak Dev Ji"
+          },
+          "raag": {
+            "raagId": 9,
+            "gurmukhi": "rwgu gUjrI",
+            "unicode": "ਰਾਗੁ ਗੂਜਰੀ",
+            "english": "Raag Gujri",
+            "raagWithPage": "Gujri (489-526)"
+          },
+          "pageNo": 489,
+          "lineNo": 12
+        },
+        {
+          "shabadId": 1845,
+          "verseId": 22257,
+          "verse": {
+            "unicode": "ਸਗਲ ਸ੍ਰਿਸਟਿ ਕੋ ਧਣੀ ਕਹੀਜੈ ਜਨ ਕੋ ਅੰਗੁ ਨਿਰਾਰੋ ॥੧॥ ਰਹਾਉ ॥"
+          },
+          "transliteration": {
+            "english": "sagal sirasaT ko dhanee kaheejai jan ko a(n)g niraaro ||1|| rahaau ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 498
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 9,
+            "gurmukhi": "rwgu gUjrI",
+            "unicode": "ਰਾਗੁ ਗੂਜਰੀ",
+            "english": "Raag Gujri",
+            "raagWithPage": "Gujri (489-526)"
+          },
+          "pageNo": 498,
+          "lineNo": 6
+        },
+        {
+          "shabadId": 1848,
+          "verseId": 22276,
+          "verse": {
+            "unicode": "ਸੰਤ ਸੇਵਾ ਕਰਿ ਭਾਵਨੀ ਲਾਈਐ ਤਿਆਗਿ ਮਾਨੁ ਹਾਠੀਲਾ ॥੧॥"
+          },
+          "transliteration": {
+            "english": "sa(n)t sevaa kar bhaavanee laieeaai tiaag maan haaTheelaa ||1||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 498
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 9,
+            "gurmukhi": "rwgu gUjrI",
+            "unicode": "ਰਾਗੁ ਗੂਜਰੀ",
+            "english": "Raag Gujri",
+            "raagWithPage": "Gujri (489-526)"
+          },
+          "pageNo": 498,
+          "lineNo": 15
+        },
+        {
+          "shabadId": 1862,
+          "verseId": 22377,
+          "verse": {
+            "unicode": "ਸਰਬ ਸੂਖ ਕਲਿਆਣ ਪਾਵਹਿ ਮਿਟੈ ਸਗਲ ਉਪਾਧਿ ॥੧॥ ਰਹਾਉ ॥"
+          },
+          "transliteration": {
+            "english": "sarab sookh kaliaan paaveh miTai sagal upaadh ||1|| rahaau ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 501
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 9,
+            "gurmukhi": "rwgu gUjrI",
+            "unicode": "ਰਾਗੁ ਗੂਜਰੀ",
+            "english": "Raag Gujri",
+            "raagWithPage": "Gujri (489-526)"
+          },
+          "pageNo": 501,
+          "lineNo": 10
+        },
+        {
+          "shabadId": 2058,
+          "verseId": 23740,
+          "verse": {
+            "unicode": "ਸਾਕਤ ਸਿਉ ਕਰਿ ਉਲਟੀ ਰੇ ॥"
+          },
+          "transliteration": {
+            "english": "saakat siau kar ulaTee re ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 535
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 10,
+            "gurmukhi": "rwgu dyvgMDwrI",
+            "unicode": "ਰਾਗੁ ਦੇਵਗੰਧਾਰੀ",
+            "english": "Raag Dayv Gandhaaree",
+            "raagWithPage": "Dayv Gandhaaree (527-536)"
+          },
+          "pageNo": 535,
+          "lineNo": 16
+        },
+        {
+          "shabadId": 2126,
+          "verseId": 24392,
+          "verse": {
+            "unicode": "ਸਦਾ ਸਾਹਿਬ ਕੈ ਰੰਗਿ ਰਹੈ ਮਹਲੀ ਪਾਵੈ ਥਾਉ ॥੧॥"
+          },
+          "transliteration": {
+            "english": "sadhaa saahib kai ra(n)g rahai mahalee paavai thaau ||1||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 554
+          },
+          "writer": {
+            "writerId": 3,
+            "gurmukhi": "mÚ 3",
+            "unicode": null,
+            "english": "Guru Amar Daas Ji"
+          },
+          "raag": {
+            "raagId": 11,
+            "gurmukhi": "rwgu ibhwgVw",
+            "unicode": "ਰਾਗੁ ਬਿਹਾਗੜਾ",
+            "english": "Raag Bihaagraa",
+            "raagWithPage": "Bihaagraa (537-556)</"
+          },
+          "pageNo": 554,
+          "lineNo": 16
+        },
+        {
+          "shabadId": 2212,
+          "verseId": 25597,
+          "verse": {
+            "unicode": "ਸੋ ਸਤਗੁਰੁ ਕਹਹੁ ਸਭਿ ਧੰਨੁ ਧੰਨੁ ਜਿਨਿ ਹਰਿ ਭਗਤਿ ਭੰਡਾਰ ਲਹਾਇਆ ॥੩॥"
+          },
+          "transliteration": {
+            "english": "so satagur kahahu sabh dha(n)n dha(n)n jin har bhagat bha(n)ddaar lahaiaa ||3||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 586
+          },
+          "writer": {
+            "writerId": 3,
+            "gurmukhi": "mÚ 3",
+            "unicode": null,
+            "english": "Guru Amar Daas Ji"
+          },
+          "raag": {
+            "raagId": 12,
+            "gurmukhi": "rwgu vfhMsu",
+            "unicode": "ਰਾਗੁ ਵਡਹੰਸੁ",
+            "english": "Raag Vadhans",
+            "raagWithPage": "Vadhans (557-594)"
+          },
+          "pageNo": 586,
+          "lineNo": 18
+        },
+        {
+          "shabadId": 2268,
+          "verseId": 25930,
+          "verse": {
+            "unicode": "ਸੁਰਤਿ ਸੋਚ ਕਰਿ ਭਾਂਡਸਾਲ ਤਿਸੁ ਵਿਚਿ ਤਿਸ ਨੋ ਰਖੁ ॥"
+          },
+          "transliteration": {
+            "english": "surat soch kar bhaa(n)ddasaal tis vich tis no rakh ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 595
+          },
+          "writer": {
+            "writerId": 1,
+            "gurmukhi": "mÚ 1",
+            "unicode": null,
+            "english": "Guru Nanak Dev Ji"
+          },
+          "raag": {
+            "raagId": 13,
+            "gurmukhi": "rwgu soriT",
+            "unicode": "ਰਾਗੁ ਸੋਰਠਿ",
+            "english": "Raag Sorath",
+            "raagWithPage": "Sorath (595-659)"
+          },
+          "pageNo": 595,
+          "lineNo": 13
+        },
+        {
+          "shabadId": 2279,
+          "verseId": 26072,
+          "verse": {
+            "unicode": "ਸੇਵਕ ਸੇਵ ਕਰਹਿ ਸਭਿ ਤੇਰੀ ਜਿਨ ਸਬਦੈ ਸਾਦੁ ਆਇਆ ॥"
+          },
+          "transliteration": {
+            "english": "sevak sev kareh sabh teree jin sabadhai saadh aaiaa ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 599
+          },
+          "writer": {
+            "writerId": 3,
+            "gurmukhi": "mÚ 3",
+            "unicode": null,
+            "english": "Guru Amar Daas Ji"
+          },
+          "raag": {
+            "raagId": 13,
+            "gurmukhi": "rwgu soriT",
+            "unicode": "ਰਾਗੁ ਸੋਰਠਿ",
+            "english": "Raag Sorath",
+            "raagWithPage": "Sorath (595-659)"
+          },
+          "pageNo": 599,
+          "lineNo": 15
+        },
+        {
+          "shabadId": 2307,
+          "verseId": 26454,
+          "verse": {
+            "unicode": "ਸੋ ਸੋ ਕਰਮ ਕਰਤ ਹੈ ਪ੍ਰਾਣੀ ਜੈਸੀ ਤੁਮ ਲਿਖਿ ਪਾਈ ॥"
+          },
+          "transliteration": {
+            "english": "so so karam karat hai praanee jaisee tum likh paiee ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 610
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 13,
+            "gurmukhi": "rwgu soriT",
+            "unicode": "ਰਾਗੁ ਸੋਰਠਿ",
+            "english": "Raag Sorath",
+            "raagWithPage": "Sorath (595-659)"
+          },
+          "pageNo": 610,
+          "lineNo": 15
+        },
+        {
+          "shabadId": 2351,
+          "verseId": 26873,
+          "verse": {
+            "unicode": "ਸਭ ਸ੍ਰਿਸਟਿ ਕਰੈ ਜੈਕਾਰਾ ॥"
+          },
+          "transliteration": {
+            "english": "sabh sirasaT karai jaikaaraa ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 621
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 13,
+            "gurmukhi": "rwgu soriT",
+            "unicode": "ਰਾਗੁ ਸੋਰਠਿ",
+            "english": "Raag Sorath",
+            "raagWithPage": "Sorath (595-659)"
+          },
+          "pageNo": 621,
+          "lineNo": 17
+        },
+        {
+          "shabadId": 2355,
+          "verseId": 26931,
+          "verse": {
+            "unicode": "ਸਰਣਿ ਸਚੇ ਕੀ ਤਾਕੀ ॥੧॥"
+          },
+          "transliteration": {
+            "english": "saran sache kee taakee ||1||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 622
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 13,
+            "gurmukhi": "rwgu soriT",
+            "unicode": "ਰਾਗੁ ਸੋਰਠਿ",
+            "english": "Raag Sorath",
+            "raagWithPage": "Sorath (595-659)"
+          },
+          "pageNo": 622,
+          "lineNo": 16
+        },
+        {
+          "shabadId": 2383,
+          "verseId": 27295,
+          "verse": {
+            "unicode": "ਸੰਤਹੁ ਸਾਚੇ ਕੀ ਵਡਿਆਈ ॥"
+          },
+          "transliteration": {
+            "english": "sa(n)tahu saache kee vaddiaaiee ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 629
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 13,
+            "gurmukhi": "rwgu soriT",
+            "unicode": "ਰਾਗੁ ਸੋਰਠਿ",
+            "english": "Raag Sorath",
+            "raagWithPage": "Sorath (595-659)"
+          },
+          "pageNo": 629,
+          "lineNo": 9
+        },
+        {
+          "shabadId": 2388,
+          "verseId": 27346,
+          "verse": {
+            "unicode": "ਸਰਬ ਸੁਖਾ ਕਾ ਦਾਤਾ ਸਤਿਗੁਰੁ ਤਾ ਕੀ ਸਰਨੀ ਪਾਈਐ ॥"
+          },
+          "transliteration": {
+            "english": "sarab sukhaa kaa dhaataa satigur taa kee saranee paieeaai ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 630
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 13,
+            "gurmukhi": "rwgu soriT",
+            "unicode": "ਰਾਗੁ ਸੋਰਠਿ",
+            "english": "Raag Sorath",
+            "raagWithPage": "Sorath (595-659)"
+          },
+          "pageNo": 630,
+          "lineNo": 5
+        },
+        {
+          "shabadId": 2468,
+          "verseId": 28077,
+          "verse": {
+            "unicode": "ਸਦਾ ਸਚੇ ਕਾ ਭਉ ਮਨਿ ਵਸੈ ਤਾ ਸਭਾ ਸੋਝੀ ਪਾਇ ॥"
+          },
+          "transliteration": {
+            "english": "sadhaa sache kaa bhau man vasai taa sabhaa sojhee pai ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 649
+          },
+          "writer": {
+            "writerId": 3,
+            "gurmukhi": "mÚ 3",
+            "unicode": null,
+            "english": "Guru Amar Daas Ji"
+          },
+          "raag": {
+            "raagId": 13,
+            "gurmukhi": "rwgu soriT",
+            "unicode": "ਰਾਗੁ ਸੋਰਠਿ",
+            "english": "Raag Sorath",
+            "raagWithPage": "Sorath (595-659)"
+          },
+          "pageNo": 649,
+          "lineNo": 10
+        },
+        {
+          "shabadId": 2528,
+          "verseId": 28608,
+          "verse": {
+            "unicode": "ਸਾਚਾ ਸਾਹਿਬੁ ਕਿਰਪਾ ਕਰੈ ॥"
+          },
+          "transliteration": {
+            "english": "saachaa saahib kirapaa karai ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 661
+          },
+          "writer": {
+            "writerId": 1,
+            "gurmukhi": "mÚ 1",
+            "unicode": null,
+            "english": "Guru Nanak Dev Ji"
+          },
+          "raag": {
+            "raagId": 14,
+            "gurmukhi": "rwgu DnwsrI",
+            "unicode": "ਰਾਗੁ ਧਨਾਸਰੀ",
+            "english": "Raag Dhanaasree",
+            "raagWithPage": "Dhanaasree (660-695)"
+          },
+          "pageNo": 661,
+          "lineNo": 15
+        },
+        {
+          "shabadId": 2578,
+          "verseId": 29224,
+          "verse": {
+            "unicode": "ਸੂਖੁ ਸੰਤਨ ਕੈ ਬਿਨਸੀ ਚਿੰਦ ॥੨॥"
+          },
+          "transliteration": {
+            "english": "sookh sa(n)tan kai binasee chi(n)dh ||2||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 676
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 14,
+            "gurmukhi": "rwgu DnwsrI",
+            "unicode": "ਰਾਗੁ ਧਨਾਸਰੀ",
+            "english": "Raag Dhanaasree",
+            "raagWithPage": "Dhanaasree (660-695)"
+          },
+          "pageNo": 676,
+          "lineNo": 16
+        },
+        {
+          "shabadId": 2631,
+          "verseId": 29831,
+          "verse": {
+            "unicode": "ਸਰਬ ਸੋੁਇਨ ਕੀ ਲੰਕਾ ਹੋਤੀ ਰਾਵਨ ਸੇ ਅਧਿਕਾਈ ॥"
+          },
+          "transliteration": {
+            "english": "sarab suoin kee la(n)kaa hotee raavan se adhikaiee ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 693
+          },
+          "writer": {
+            "writerId": 13,
+            "gurmukhi": "Bgq nwmdyv jI",
+            "unicode": null,
+            "english": "Bhagat Naam Dev Ji"
+          },
+          "raag": {
+            "raagId": 14,
+            "gurmukhi": "rwgu DnwsrI",
+            "unicode": "ਰਾਗੁ ਧਨਾਸਰੀ",
+            "english": "Raag Dhanaasree",
+            "raagWithPage": "Dhanaasree (660-695)"
+          },
+          "pageNo": 693,
+          "lineNo": 1
+        },
+        {
+          "shabadId": 2809,
+          "verseId": 31468,
+          "verse": {
+            "unicode": "ਸਖੀ ਸਹੇਲੀ ਕਉ ਸਮਝਾਵੈ ॥"
+          },
+          "transliteration": {
+            "english": "sakhee sahelee kau samajhaavai ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 737
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 19,
+            "gurmukhi": "rwgu sUhI",
+            "unicode": "ਰਾਗੁ ਸੂਹੀ",
+            "english": "Raag Soohee",
+            "raagWithPage": "Soohee (728-794)"
+          },
+          "pageNo": 737,
+          "lineNo": 6
+        },
+        {
+          "shabadId": 2828,
+          "verseId": 31702,
+          "verse": {
+            "unicode": "ਸਗਲ ਸ੍ਰਿਸਟਿ ਕਉ ਦੇ ਆਧਾਰੁ ॥੧॥"
+          },
+          "transliteration": {
+            "english": "sagal sirasaT kau dhe aadhaar ||1||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 741
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 19,
+            "gurmukhi": "rwgu sUhI",
+            "unicode": "ਰਾਗੁ ਸੂਹੀ",
+            "english": "Raag Soohee",
+            "raagWithPage": "Soohee (728-794)"
+          },
+          "pageNo": 741,
+          "lineNo": 13
+        },
+        {
+          "shabadId": 2838,
+          "verseId": 31812,
+          "verse": {
+            "unicode": "ਸੇ ਸੰਜੋਗ ਕਰਹੁ ਮੇਰੇ ਪਿਆਰੇ ॥"
+          },
+          "transliteration": {
+            "english": "se sa(n)jog karahu mere piaare ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 743
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 19,
+            "gurmukhi": "rwgu sUhI",
+            "unicode": "ਰਾਗੁ ਸੂਹੀ",
+            "english": "Raag Soohee",
+            "raagWithPage": "Soohee (728-794)"
+          },
+          "pageNo": 743,
+          "lineNo": 13
+        },
+        {
+          "shabadId": 2865,
+          "verseId": 32103,
+          "verse": {
+            "unicode": "ਸਹਜਿ ਸੀਗਾਰ ਕਾਮਣਿ ਕਰਿ ਆਵੈ ॥"
+          },
+          "transliteration": {
+            "english": "sahaj seegaar kaaman kar aavai ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 750
+          },
+          "writer": {
+            "writerId": 1,
+            "gurmukhi": "mÚ 1",
+            "unicode": null,
+            "english": "Guru Nanak Dev Ji"
+          },
+          "raag": {
+            "raagId": 19,
+            "gurmukhi": "rwgu sUhI",
+            "unicode": "ਰਾਗੁ ਸੂਹੀ",
+            "english": "Raag Soohee",
+            "raagWithPage": "Soohee (728-794)"
+          },
+          "pageNo": 750,
+          "lineNo": 14
+        },
+        {
+          "shabadId": 2879,
+          "verseId": 32505,
+          "verse": {
+            "unicode": "ਸ੍ਰਵਣੀ ਸੁਣੀ ਕਹਾਣੀਆ ਜੇ ਗੁਰੁ ਥੀਵੈ ਕਿਰਪਾਲਿ ॥੪॥"
+          },
+          "transliteration": {
+            "english": "sravanee sunee kahaaneeaa je gur theevai kirapaal ||4||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 761
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 19,
+            "gurmukhi": "rwgu sUhI",
+            "unicode": "ਰਾਗੁ ਸੂਹੀ",
+            "english": "Raag Soohee",
+            "raagWithPage": "Soohee (728-794)"
+          },
+          "pageNo": 761,
+          "lineNo": 11
+        },
+        {
+          "shabadId": 2892,
+          "verseId": 32826,
+          "verse": {
+            "unicode": "ਸਚਾ ਸੀਗਾਰੁ ਕਰੇ ਦਿਨੁ ਰਾਤੀ ਕਾਮਣਿ ਸਚਿ ਸਮਾਈ ॥"
+          },
+          "transliteration": {
+            "english": "sachaa seegaar kare dhin raatee kaaman sach samaiee ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 770
+          },
+          "writer": {
+            "writerId": 3,
+            "gurmukhi": "mÚ 3",
+            "unicode": null,
+            "english": "Guru Amar Daas Ji"
+          },
+          "raag": {
+            "raagId": 19,
+            "gurmukhi": "rwgu sUhI",
+            "unicode": "ਰਾਗੁ ਸੂਹੀ",
+            "english": "Raag Soohee",
+            "raagWithPage": "Soohee (728-794)"
+          },
+          "pageNo": 770,
+          "lineNo": 9
+        },
+        {
+          "shabadId": 2896,
+          "verseId": 32918,
+          "verse": {
+            "unicode": "ਸਤੁ ਸੰਤੋਖੁ ਕਰਿ ਭਾਉ ਕੁੜਮੁ ਕੁੜਮਾਈ ਆਇਆ ਬਲਿ ਰਾਮ ਜੀਉ ॥"
+          },
+          "transliteration": {
+            "english": "sat sa(n)tokh kar bhaau kuRam kuRamaiee aaiaa bal raam jeeau ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 773
+          },
+          "writer": {
+            "writerId": 4,
+            "gurmukhi": "mÚ 4",
+            "unicode": null,
+            "english": "Guru Raam Daas Ji"
+          },
+          "raag": {
+            "raagId": 19,
+            "gurmukhi": "rwgu sUhI",
+            "unicode": "ਰਾਗੁ ਸੂਹੀ",
+            "english": "Raag Soohee",
+            "raagWithPage": "Soohee (728-794)"
+          },
+          "pageNo": 773,
+          "lineNo": 5
+        },
+        {
+          "shabadId": 2999,
+          "verseId": 33938,
+          "verse": {
+            "unicode": "ਸਦਾ ਸੁਖਦਾਤਾ ਕੀਮਤਿ ਨਹੀ ਪਾਈ ॥੪॥"
+          },
+          "transliteration": {
+            "english": "sadhaa sukhadhaataa keemat nahee paiee ||4||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 798
+          },
+          "writer": {
+            "writerId": 3,
+            "gurmukhi": "mÚ 3",
+            "unicode": null,
+            "english": "Guru Amar Daas Ji"
+          },
+          "raag": {
+            "raagId": 20,
+            "gurmukhi": "rwgu iblwvl",
+            "unicode": "ਰਾਗੁ ਬਿਲਾਵਲ",
+            "english": "Raag Bilaaval",
+            "raagWithPage": "Bilaaval (795-858)"
+          },
+          "pageNo": 798,
+          "lineNo": 15
+        },
+        {
+          "shabadId": 3007,
+          "verseId": 34042,
+          "verse": {
+            "unicode": "ਸਗਲ ਸੀਗਾਰ ਕਰੇ ਨਹੀ ਪਾਵੈ ॥"
+          },
+          "transliteration": {
+            "english": "sagal seegaar kare nahee paavai ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 801
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 20,
+            "gurmukhi": "rwgu iblwvl",
+            "unicode": "ਰਾਗੁ ਬਿਲਾਵਲ",
+            "english": "Raag Bilaaval",
+            "raagWithPage": "Bilaaval (795-858)"
+          },
+          "pageNo": 801,
+          "lineNo": 11
+        },
+        {
+          "shabadId": 3023,
+          "verseId": 34250,
+          "verse": {
+            "unicode": "ਸਗਲ ਸਰੰਜਾਮ ਕਰੇ ਪ੍ਰਭੁ ਆਪੇ ॥"
+          },
+          "transliteration": {
+            "english": "sagal sara(n)jaam kare prabh aape ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 805
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 20,
+            "gurmukhi": "rwgu iblwvl",
+            "unicode": "ਰਾਗੁ ਬਿਲਾਵਲ",
+            "english": "Raag Bilaaval",
+            "raagWithPage": "Bilaaval (795-858)"
+          },
+          "pageNo": 805,
+          "lineNo": 19
+        },
+        {
+          "shabadId": 3078,
+          "verseId": 34774,
+          "verse": {
+            "unicode": "ਸੂਖ ਸਹਜ ਕਲਿਆਣ ਰਸ ਪੂਰੈ ਗੁਰਿ ਕੀਨੑ ॥"
+          },
+          "transliteration": {
+            "english": "sookh sahaj kaliaan ras poorai gur keen(h) ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 818
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 20,
+            "gurmukhi": "rwgu iblwvl",
+            "unicode": "ਰਾਗੁ ਬਿਲਾਵਲ",
+            "english": "Raag Bilaaval",
+            "raagWithPage": "Bilaaval (795-858)"
+          },
+          "pageNo": 818,
+          "lineNo": 13
+        },
+        {
+          "shabadId": 3151,
+          "verseId": 35710,
+          "verse": {
+            "unicode": "ਸਚੁ ਸੰਜਮੁ ਕਰਣੀ ਹੈ ਕਾਰ ॥"
+          },
+          "transliteration": {
+            "english": "sach sa(n)jam karanee hai kaar ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 841
+          },
+          "writer": {
+            "writerId": 3,
+            "gurmukhi": "mÚ 3",
+            "unicode": null,
+            "english": "Guru Amar Daas Ji"
+          },
+          "raag": {
+            "raagId": 20,
+            "gurmukhi": "rwgu iblwvl",
+            "unicode": "ਰਾਗੁ ਬਿਲਾਵਲ",
+            "english": "Raag Bilaaval",
+            "raagWithPage": "Bilaaval (795-858)"
+          },
+          "pageNo": 841,
+          "lineNo": 15
+        },
+        {
+          "shabadId": 3152,
+          "verseId": 35767,
+          "verse": {
+            "unicode": "ਸਤਿਗੁਰੁ ਸੇਵੇ ਕਰਣੀ ਸਾਰੀ ॥"
+          },
+          "transliteration": {
+            "english": "satigur seve karanee saaree ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 842
+          },
+          "writer": {
+            "writerId": 3,
+            "gurmukhi": "mÚ 3",
+            "unicode": null,
+            "english": "Guru Amar Daas Ji"
+          },
+          "raag": {
+            "raagId": 20,
+            "gurmukhi": "rwgu iblwvl",
+            "unicode": "ਰਾਗੁ ਬਿਲਾਵਲ",
+            "english": "Raag Bilaaval",
+            "raagWithPage": "Bilaaval (795-858)"
+          },
+          "pageNo": 842,
+          "lineNo": 14
+        },
+        {
+          "shabadId": 3207,
+          "verseId": 36285,
+          "verse": {
+            "unicode": "ਸਰਬ ਸੁਖਾ ਕਾ ਏਕੁ ਹਰਿ ਸੁਆਮੀ ਸੋ ਗੁਰਿ ਨਾਮੁ ਦਇਓ ॥"
+          },
+          "transliteration": {
+            "english": "sarab sukhaa kaa ek har suaamee so gur naam dhio ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 856
+          },
+          "writer": {
+            "writerId": 12,
+            "gurmukhi": "Bgq kbIr jI",
+            "unicode": null,
+            "english": "Bhagat Kabeer Ji"
+          },
+          "raag": {
+            "raagId": 20,
+            "gurmukhi": "rwgu iblwvl",
+            "unicode": "ਰਾਗੁ ਬਿਲਾਵਲ",
+            "english": "Raag Bilaaval",
+            "raagWithPage": "Bilaaval (795-858)"
+          },
+          "pageNo": 856,
+          "lineNo": 6
+        },
+        {
+          "shabadId": 3219,
+          "verseId": 36380,
+          "verse": {
+            "unicode": "ਸਿੰਘ ਸਰਨ ਕਤ ਜਾਈਐ ਜਉ ਜੰਬੁਕੁ ਗ੍ਰਾਸੈ ॥੧॥ ਰਹਾਉ ॥"
+          },
+          "transliteration": {
+            "english": "si(n)gh saran kat jaieeaai jau ja(n)buk graasai ||1|| rahaau ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 858
+          },
+          "writer": {
+            "writerId": 19,
+            "gurmukhi": "Bgq swDnw jI",
+            "unicode": null,
+            "english": "Bhagat Saadhnaa Ji"
+          },
+          "raag": {
+            "raagId": 20,
+            "gurmukhi": "rwgu iblwvl",
+            "unicode": "ਰਾਗੁ ਬਿਲਾਵਲ",
+            "english": "Raag Bilaaval",
+            "raagWithPage": "Bilaaval (795-858)"
+          },
+          "pageNo": 858,
+          "lineNo": 15
+        },
+        {
+          "shabadId": 3237,
+          "verseId": 36639,
+          "verse": {
+            "unicode": "ਸਗਲ ਸ੍ਰਿਸਟਿ ਕੇ ਪੰਚ ਸਿਕਦਾਰ ॥"
+          },
+          "transliteration": {
+            "english": "sagal sirasaT ke pa(n)ch sikadhaar ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 865
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 21,
+            "gurmukhi": "rwgu goNf",
+            "unicode": "ਰਾਗੁ ਗੋਂਡ",
+            "english": "Raag Gond",
+            "raagWithPage": "Gond (859-875)"
+          },
+          "pageNo": 865,
+          "lineNo": 9
+        },
+        {
+          "shabadId": 3267,
+          "verseId": 37157,
+          "verse": {
+            "unicode": "ਸਿਵ ਸਿਵ ਕਰਤੇ ਜੋ ਨਰੁ ਧਿਆਵੈ ॥"
+          },
+          "transliteration": {
+            "english": "siv siv karate jo nar dhiaavai ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 874
+          },
+          "writer": {
+            "writerId": 13,
+            "gurmukhi": "Bgq nwmdyv jI",
+            "unicode": null,
+            "english": "Bhagat Naam Dev Ji"
+          },
+          "raag": {
+            "raagId": 21,
+            "gurmukhi": "rwgu goNf",
+            "unicode": "ਰਾਗੁ ਗੋਂਡ",
+            "english": "Raag Gond",
+            "raagWithPage": "Gond (859-875)"
+          },
+          "pageNo": 874,
+          "lineNo": 14
+        },
+        {
+          "shabadId": 3282,
+          "verseId": 37383,
+          "verse": {
+            "unicode": "ਸਤਜੁਗਿ ਸਚੁ ਕਹੈ ਸਭੁ ਕੋਈ ॥"
+          },
+          "transliteration": {
+            "english": "satajug sach kahai sabh koiee ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 880
+          },
+          "writer": {
+            "writerId": 3,
+            "gurmukhi": "mÚ 3",
+            "unicode": null,
+            "english": "Guru Amar Daas Ji"
+          },
+          "raag": {
+            "raagId": 22,
+            "gurmukhi": "rwgu rwmklI",
+            "unicode": "ਰਾਗੁ ਰਾਮਕਲੀ",
+            "english": "Raag Raamkalee",
+            "raagWithPage": "Raamkalee (876-974)"
+          },
+          "pageNo": 880,
+          "lineNo": 1
+        },
+        {
+          "shabadId": 3342,
+          "verseId": 38430,
+          "verse": {
+            "unicode": "ਸਗਲੇ ਸਾਜਿ ਕਰਤ ਜਗਦੀਸੈ ॥"
+          },
+          "transliteration": {
+            "english": "sagale saaj karat jagadheesai ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 900
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 22,
+            "gurmukhi": "rwgu rwmklI",
+            "unicode": "ਰਾਗੁ ਰਾਮਕਲੀ",
+            "english": "Raag Raamkalee",
+            "raagWithPage": "Raamkalee (876-974)"
+          },
+          "pageNo": 900,
+          "lineNo": 4
+        },
+        {
+          "shabadId": 3357,
+          "verseId": 38711,
+          "verse": {
+            "unicode": "ਸਿਧ ਸਾਧਿਕ ਕੇਤੇ ਮੁਨਿ ਦੇਵਾ ॥"
+          },
+          "transliteration": {
+            "english": "sidh saadhik kete mun dhevaa ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 906
+          },
+          "writer": {
+            "writerId": 1,
+            "gurmukhi": "mÚ 1",
+            "unicode": null,
+            "english": "Guru Nanak Dev Ji"
+          },
+          "raag": {
+            "raagId": 22,
+            "gurmukhi": "rwgu rwmklI",
+            "unicode": "ਰਾਗੁ ਰਾਮਕਲੀ",
+            "english": "Raag Raamkalee",
+            "raagWithPage": "Raamkalee (876-974)"
+          },
+          "pageNo": 906,
+          "lineNo": 3
+        },
+        {
+          "shabadId": 3358,
+          "verseId": 38738,
+          "verse": {
+            "unicode": "ਸੁਖ ਸੰਪਤਿ ਕਉ ਆਵਤ ਦੇਖੈ ਸਾਕਤ ਮਨਿ ਅਭਿਮਾਨੁ ਭਇਆ ॥"
+          },
+          "transliteration": {
+            "english": "sukh sa(n)pat kau aavat dhekhai saakat man abhimaan bhiaa ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 906
+          },
+          "writer": {
+            "writerId": 1,
+            "gurmukhi": "mÚ 1",
+            "unicode": null,
+            "english": "Guru Nanak Dev Ji"
+          },
+          "raag": {
+            "raagId": 22,
+            "gurmukhi": "rwgu rwmklI",
+            "unicode": "ਰਾਗੁ ਰਾਮਕਲੀ",
+            "english": "Raag Raamkalee",
+            "raagWithPage": "Raamkalee (876-974)"
+          },
+          "pageNo": 906,
+          "lineNo": 16
+        },
+        {
+          "shabadId": 3379,
+          "verseId": 39449,
+          "verse": {
+            "unicode": "ਸਦਾ ਸੁਖੁ ਕਲਿਆਣ ਕੀਰਤਨੁ ਪ੍ਰਭ ਲਗਾ ਮੀਠਾ ਭਾਣਾ ॥"
+          },
+          "transliteration": {
+            "english": "sadhaa sukh kaliaan keeratan prabh lagaa meeThaa bhaanaa ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 926
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 22,
+            "gurmukhi": "rwgu rwmklI",
+            "unicode": "ਰਾਗੁ ਰਾਮਕਲੀ",
+            "english": "Raag Raamkalee",
+            "raagWithPage": "Raamkalee (876-974)"
+          },
+          "pageNo": 926,
+          "lineNo": 7
+        },
+        {
+          "shabadId": 3407,
+          "verseId": 39994,
+          "verse": {
+            "unicode": "ਸਿਧ ਸਭਾ ਕਰਿ ਆਸਣਿ ਬੈਠੇ ਸੰਤ ਸਭਾ ਜੈਕਾਰੋ ॥"
+          },
+          "transliteration": {
+            "english": "sidh sabhaa kar aasan baiThe sa(n)t sabhaa jaikaaro ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 938
+          },
+          "writer": {
+            "writerId": 1,
+            "gurmukhi": "mÚ 1",
+            "unicode": null,
+            "english": "Guru Nanak Dev Ji"
+          },
+          "raag": {
+            "raagId": 22,
+            "gurmukhi": "rwgu rwmklI",
+            "unicode": "ਰਾਗੁ ਰਾਮਕਲੀ",
+            "english": "Raag Raamkalee",
+            "raagWithPage": "Raamkalee (876-974)"
+          },
+          "pageNo": 938,
+          "lineNo": 6
+        },
+        {
+          "shabadId": 3417,
+          "verseId": 40083,
+          "verse": {
+            "unicode": "ਸਹਜ ਸੰਤੋਖ ਕਾ ਆਸਣੁ ਜਾਣੈ ਕਿਉ ਛੇਦੇ ਬੈਰਾਈਐ ॥"
+          },
+          "transliteration": {
+            "english": "sahaj sa(n)tokh kaa aasan jaanai kiau chhedhe bairaieeaai ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 940
+          },
+          "writer": {
+            "writerId": 1,
+            "gurmukhi": "mÚ 1",
+            "unicode": null,
+            "english": "Guru Nanak Dev Ji"
+          },
+          "raag": {
+            "raagId": 22,
+            "gurmukhi": "rwgu rwmklI",
+            "unicode": "ਰਾਗੁ ਰਾਮਕਲੀ",
+            "english": "Raag Raamkalee",
+            "raagWithPage": "Raamkalee (876-974)"
+          },
+          "pageNo": 940,
+          "lineNo": 6
+        },
+        {
+          "shabadId": 3432,
+          "verseId": 40265,
+          "verse": {
+            "unicode": "ਸੁੰਨੋ ਸੁੰਨੁ ਕਹੈ ਸਭੁ ਕੋਈ ॥"
+          },
+          "transliteration": {
+            "english": "su(n)no su(n)n kahai sabh koiee ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 943
+          },
+          "writer": {
+            "writerId": 1,
+            "gurmukhi": "mÚ 1",
+            "unicode": null,
+            "english": "Guru Nanak Dev Ji"
+          },
+          "raag": {
+            "raagId": 22,
+            "gurmukhi": "rwgu rwmklI",
+            "unicode": "ਰਾਗੁ ਰਾਮਕਲੀ",
+            "english": "Raag Raamkalee",
+            "raagWithPage": "Raamkalee (876-974)"
+          },
+          "pageNo": 943,
+          "lineNo": 17
+        },
+        {
+          "shabadId": 3435,
+          "verseId": 40301,
+          "verse": {
+            "unicode": "ਸੁ ਸਬਦ ਕਾ ਕਹਾ ਵਾਸੁ ਕਥੀਅਲੇ ਜਿਤੁ ਤਰੀਐ ਭਵਜਲੁ ਸੰਸਾਰੋ ॥"
+          },
+          "transliteration": {
+            "english": "s sabadh kaa kahaa vaas katheeale jit tareeaai bhavajal sa(n)saaro ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 944
+          },
+          "writer": {
+            "writerId": 1,
+            "gurmukhi": "mÚ 1",
+            "unicode": null,
+            "english": "Guru Nanak Dev Ji"
+          },
+          "raag": {
+            "raagId": 22,
+            "gurmukhi": "rwgu rwmklI",
+            "unicode": "ਰਾਗੁ ਰਾਮਕਲੀ",
+            "english": "Raag Raamkalee",
+            "raagWithPage": "Raamkalee (876-974)"
+          },
+          "pageNo": 944,
+          "lineNo": 9
+        },
+        {
+          "shabadId": 3436,
+          "verseId": 40307,
+          "verse": {
+            "unicode": "ਸੁ ਸਬਦ ਕਉ ਨਿਰੰਤਰਿ ਵਾਸੁ ਅਲਖੰ ਜਹ ਦੇਖਾ ਤਹ ਸੋਈ ॥"
+          },
+          "transliteration": {
+            "english": "s sabadh kau nira(n)tar vaas alakha(n) jeh dhekhaa teh soiee ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 944
+          },
+          "writer": {
+            "writerId": 1,
+            "gurmukhi": "mÚ 1",
+            "unicode": null,
+            "english": "Guru Nanak Dev Ji"
+          },
+          "raag": {
+            "raagId": 22,
+            "gurmukhi": "rwgu rwmklI",
+            "unicode": "ਰਾਗੁ ਰਾਮਕਲੀ",
+            "english": "Raag Raamkalee",
+            "raagWithPage": "Raamkalee (876-974)"
+          },
+          "pageNo": 944,
+          "lineNo": 12
+        },
+        {
+          "shabadId": 3600,
+          "verseId": 41529,
+          "verse": {
+            "unicode": "ਸੋ ਸਿਮਰਨੁ ਕਰਿ ਨਹੀ ਰਾਖੁ ਉਤਾਰਿ ॥"
+          },
+          "transliteration": {
+            "english": "so simaran kar nahee raakh utaar ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 971
+          },
+          "writer": {
+            "writerId": 12,
+            "gurmukhi": "Bgq kbIr jI",
+            "unicode": null,
+            "english": "Bhagat Kabeer Ji"
+          },
+          "raag": {
+            "raagId": 22,
+            "gurmukhi": "rwgu rwmklI",
+            "unicode": "ਰਾਗੁ ਰਾਮਕਲੀ",
+            "english": "Raag Raamkalee",
+            "raagWithPage": "Raamkalee (876-974)"
+          },
+          "pageNo": 971,
+          "lineNo": 12
+        },
+        {
+          "shabadId": 3624,
+          "verseId": 41809,
+          "verse": {
+            "unicode": "ਸੁਖ ਸਾਗਰ ਕਰਿ ਪਰਮ ਗਤਿ ਮੋਰੀ ॥੧॥ ਰਹਾਉ ॥"
+          },
+          "transliteration": {
+            "english": "sukh saagar kar param gat moree ||1|| rahaau ||"
+          },
+          "source": {
+            "sourceId": "G",
+            "gurmukhi": "sRI gurU gRMQ swihb jI",
+            "unicode": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+            "english": "Sri Guru Granth Sahib Ji",
+            "pageNo": 979
+          },
+          "writer": {
+            "writerId": 5,
+            "gurmukhi": "mÚ 5",
+            "unicode": null,
+            "english": "Guru Arjan Dev Ji"
+          },
+          "raag": {
+            "raagId": 23,
+            "gurmukhi": "rwgu nt nwrwien",
+            "unicode": "ਰਾਗੁ ਨਟ ਨਾਰਾਇਨ",
+            "english": "Raag Nat Naaraayan",
+            "raagWithPage": "Nat Naaraayan (975-983)"
+          },
+          "pageNo": 979,
+          "lineNo": 10
+        }
+      ]
+    },
+    {
+      "query": "ਸਸਕ",
+      "searchType": 7,
+      "totalResults": 0,
+      "verses": []
+    }
+  ]
+}

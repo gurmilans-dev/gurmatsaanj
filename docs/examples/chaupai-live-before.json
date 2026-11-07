@@ -1,0 +1,193 @@
+{
+  "kind": "live-banidb-search-probe",
+  "createdAt": "2026-11-07T21:29:13.746Z",
+  "transcript": "ਸੁਖੀ ਬਸ ਮੋਰੇ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ ਸਭੇ ਕਰਤਾਰਾ",
+  "limitations": "One live text-query reproduction of the screenshot, not microphone, browser, or representative recall verification.",
+  "matchingSourceSha256": "7af6d9c7c6bb2c10035d630215c829e7a40a2ff7cde7006f25d7850bc6cf8ea6",
+  "banidbSourceSha256": "274be7a9987fdaacc45fa23343434a0db914f6abe70d3587db37e45ab6b4b27e",
+  "targetRank": null,
+  "targetVerseId": null,
+  "targetScore": null,
+  "suggestions": [
+    {
+      "shabadId": 1644,
+      "verseId": 19909,
+      "gurmukhi": "ਸਾਧ ਸਭਾ ਸੰਤਾ ਕੀ ਸੰਗਤਿ ਨਦਰਿ ਪ੍ਰਭੂ ਸੁਖੁ ਪਾਇਆ ॥",
+      "sourceId": "G",
+      "confidence": 57
+    },
+    {
+      "shabadId": 1636,
+      "verseId": 19667,
+      "gurmukhi": "ਸਾਂਤਿ ਸਹਜ ਸੁਖ ਕੇ ਸਭਿ ਹਾਟ ॥",
+      "sourceId": "G",
+      "confidence": 55
+    },
+    {
+      "shabadId": 1157,
+      "verseId": 13959,
+      "gurmukhi": "ਸਚੁ ਸਾਹਿਬੁ ਸਤਿਗੁਰੂ ਕੈ ਵਲਿ ਹੈ ਤਾਂ ਝਖਿ ਝਖਿ ਮਰੈ ਸਭ ਲੋੁਕਾਈ ॥",
+      "sourceId": "G",
+      "confidence": 53
+    },
+    {
+      "shabadId": 1552,
+      "verseId": 18302,
+      "gurmukhi": "ਸਖੀ ਸਹੇਰੀ ਸੰਗ ਕੀ ਸੁਮਤਿ ਦ੍ਰਿੜਾਵਉ ॥",
+      "sourceId": "G",
+      "confidence": 53
+    },
+    {
+      "shabadId": 2230,
+      "verseId": 25713,
+      "gurmukhi": "ਸੋ ਸਤਿਗੁਰੁ ਸਭਨਾ ਕਾ ਮਿਤੁ ਹੈ ਸਭ ਤਿਸਹਿ ਪਿਆਰੀ ॥",
+      "sourceId": "G",
+      "confidence": 50
+    },
+    {
+      "shabadId": 1204,
+      "verseId": 14276,
+      "gurmukhi": "ਸੇਵਕ ਸਚੇ ਸਾਹ ਕੇ ਸੇਈ ਪਰਵਾਣੁ ॥",
+      "sourceId": "G",
+      "confidence": 48
+    },
+    {
+      "shabadId": 2075,
+      "verseId": 23997,
+      "gurmukhi": "ਸੁਖ ਸਹਜਿ ਸੋਵਹਿ ਕਿਲਬਿਖ ਖੋਵਹਿ ਨਾਮ ਰਸਿ ਰੰਗਿ ਜਾਗੀਆ ॥",
+      "sourceId": "G",
+      "confidence": 47
+    },
+    {
+      "shabadId": 652,
+      "verseId": 8927,
+      "gurmukhi": "ਸਹਜ ਸੂਖ ਸੋ ਕੀਨੀ ਭੁਗਤਾ ਜੋ ਠਾਕੁਰਿ ਮਸਤਕਿ ਲੇਖਿਆ ॥੩॥",
+      "sourceId": "G",
+      "confidence": 46
+    },
+    {
+      "shabadId": 1736,
+      "verseId": 21196,
+      "gurmukhi": "ਸੋ ਸੇਵਕੁ ਸੇਵਾ ਕਰੇ ਜਿਸ ਨੋ ਹੁਕਮੁ ਮਨਾਇਸੀ ॥",
+      "sourceId": "G",
+      "confidence": 44
+    },
+    {
+      "shabadId": 649,
+      "verseId": 8894,
+      "gurmukhi": "ਸਿਵ ਸਿਵ ਕਰਤ ਸਗਲ ਕਰ ਜੋਰਹਿ ਸਰਬ ਮਇਆ ਠਾਕੁਰ ਤੇਰੀ ਦੋਹੀ ॥੧॥",
+      "sourceId": "G",
+      "confidence": 42
+    }
+  ],
+  "requests": [
+    {
+      "query": "ਮੋਰੇ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ ਸਭੇ ਕਰਤਾਰਾ",
+      "searchType": 2,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਸੇਵਕ ਸਿਖ ਸਭੇ ਕਰਤਾਰਾ",
+      "searchType": 2,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਸਿਖ ਸਭੇ ਕਰਤਾਰਾ",
+      "searchType": 2,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਸਭੇ ਕਰਤਾਰਾ",
+      "searchType": 2,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਸੁਖੀ ਬਸ ਮੋਰੇ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ",
+      "searchType": 2,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਬਸ ਮੋਰੇ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ",
+      "searchType": 2,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਸੁਖੀ ਮੋਰੇ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ",
+      "searchType": 2,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਸੁਖੀ ਬਸ ਪਰਿਵਾਰਾ ਸੇਵਕ ਸਿਖ",
+      "searchType": 2,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਬਮਪਸਸਸਕ",
+      "searchType": 0,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਬਮਪਸਸਸਕ",
+      "searchType": 7,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਮਪਸਸਸਕ",
+      "searchType": 0,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਮਪਸਸਸਕ",
+      "searchType": 7,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਪਸਸਸਕ",
+      "searchType": 0,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਪਸਸਸਕ",
+      "searchType": 7,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਸਸਸਕ",
+      "searchType": 0,
+      "returned": 20,
+      "targetVerses": []
+    },
+    {
+      "query": "ਸਸਸਕ",
+      "searchType": 7,
+      "returned": 0,
+      "targetVerses": []
+    },
+    {
+      "query": "ਸਸਕ",
+      "searchType": 0,
+      "returned": 20,
+      "targetVerses": []
+    },
+    {
+      "query": "ਸਸਕ",
+      "searchType": 7,
+      "returned": 0,
+      "targetVerses": []
+    }
+  ]
+}
