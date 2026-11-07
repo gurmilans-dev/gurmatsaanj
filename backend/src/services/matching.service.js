@@ -5,7 +5,7 @@
  *
  * Spelling tolerance & "always show something" strategy:
  *   - Try BaniDB search with a tail of the transcript.
- *   - If zero hits, progressively shorten the tail (6 → 4 → 3 → 2 words).
+ *   - Prioritize recent suffixes (6 → 4 → 3 → 2 words), then recovery windows.
  *   - Also try a Roman first-letter projection of the transcript ("man jeetai
  *     jag jeet" → "mjjj") which BaniDB's first-letter search handles natively.
  *   - Re-rank everything we collected with dual-channel fuzzy matching
@@ -72,6 +72,12 @@ function searchWindows(toks) {
   const add = (phrase) => {
     if (phrase && !windows.includes(phrase)) windows.push(phrase);
   };
+  // Reserve the first slots for the newest words before older windows and
+  // omitted-word variants can consume the eight-query request budget.
+  for (const size of [6, 4, 3, 2]) {
+    add(toks.slice(-size).join(' '));
+  }
+  const suffixCount = windows.length;
   const sizes = [Math.min(6, toks.length), 5, 4, 3, 2, 1].filter((n) => n > 0 && n <= toks.length);
   for (const size of sizes) {
     for (let start = Math.max(0, toks.length - 8); start <= toks.length - size; start += 1) {
@@ -87,7 +93,8 @@ function searchWindows(toks) {
     }
   }
   return windows
-    .filter((w) => w.split(/\s+/).some((t) => t.length >= 3 || /[\u0A00-\u0A7F]/.test(t)))
+    // Keep required suffixes even for short Roman words such as "tu hi".
+    .filter((w, i) => i < suffixCount || w.split(/\s+/).some((t) => t.length >= 3 || /[\u0A00-\u0A7F]/.test(t)))
     .slice(0, 24);
 }
 

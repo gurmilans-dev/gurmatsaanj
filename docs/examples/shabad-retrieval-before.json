@@ -1,0 +1,2975 @@
+{
+  "version": 1,
+  "kind": "constructed-shabad-retrieval",
+  "createdAt": "2026-11-07T11:48:18.761Z",
+  "limitations": "Query-aware synthetic routes; measures constructed query coverage and retrieval, not real BaniDB recall, ASR accuracy, live switching safety, or latency.",
+  "revision": "b52a5371a5a38354d498286ede65de032631900c",
+  "runtime": "v24.17.0",
+  "fixturesSha256": "46eec84d92c5920f1ac9f026da57e4bfe5c5aa834a1360088bd1f0ba67d1fa3a",
+  "matchingSourceSha256": "3495e11723cba7a654744931a41ec99577d875f10fe936ddf1df2cb524c08518",
+  "summary": {
+    "cases": 22,
+    "contractCasesPassed": 3,
+    "positiveCases": 20,
+    "top1Correct": 6,
+    "bestVerseCorrect": 6,
+    "targetsRetrieved": 6,
+    "suffixesCovered": 9,
+    "requiredSuffixCount": 76
+  },
+  "observations": [
+    {
+      "id": "gurmukhi-suffix-6",
+      "checks": {
+        "expectedCount": false,
+        "uniqueShabads": true,
+        "top1Shabad": false,
+        "bestVerse": false,
+        "suffixCoverage": false,
+        "suffixPriority": false,
+        "wordBudget": true,
+        "requestBudget": true,
+        "uniqueRequests": true,
+        "noAngSearch": true,
+        "filtersForwarded": true,
+        "initialsPreserved": true
+      },
+      "passed": false,
+      "targetRank": null,
+      "targetScore": null,
+      "targetVerseId": null,
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਸਤਿਗੁਰ ਕੀ ਸੇਵਾ ਸਫਲ ਹੈ",
+          "transliteration": "satgur kee seva safal hai",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "confidence": 31
+        }
+      ],
+      "suffixesCovered": 0,
+      "requiredSuffixCount": 4,
+      "targetRetrieved": false,
+      "requests": [
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 1,
+          "resultShabadIds": [
+            "fixture-competitor"
+          ]
+        },
+        {
+          "query": "ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤਜਸਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤਜਸਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਜਸਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਜਸਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਸਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਸਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        }
+      ]
+    },
+    {
+      "id": "gurmukhi-suffix-4",
+      "checks": {
+        "expectedCount": false,
+        "uniqueShabads": true,
+        "top1Shabad": false,
+        "bestVerse": false,
+        "suffixCoverage": false,
+        "suffixPriority": false,
+        "wordBudget": true,
+        "requestBudget": true,
+        "uniqueRequests": true,
+        "noAngSearch": true,
+        "filtersForwarded": true,
+        "initialsPreserved": true
+      },
+      "passed": false,
+      "targetRank": null,
+      "targetScore": null,
+      "targetVerseId": null,
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਸਤਿਗੁਰ ਕੀ ਸੇਵਾ ਸਫਲ ਹੈ",
+          "transliteration": "satgur kee seva safal hai",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "confidence": 31
+        }
+      ],
+      "suffixesCovered": 0,
+      "requiredSuffixCount": 4,
+      "targetRetrieved": false,
+      "requests": [
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 1,
+          "resultShabadIds": [
+            "fixture-competitor"
+          ]
+        },
+        {
+          "query": "ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤਜਸਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤਜਸਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਜਸਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਜਸਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਸਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਸਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        }
+      ]
+    },
+    {
+      "id": "gurmukhi-suffix-3",
+      "checks": {
+        "expectedCount": false,
+        "uniqueShabads": true,
+        "top1Shabad": false,
+        "bestVerse": false,
+        "suffixCoverage": false,
+        "suffixPriority": false,
+        "wordBudget": true,
+        "requestBudget": true,
+        "uniqueRequests": true,
+        "noAngSearch": true,
+        "filtersForwarded": true,
+        "initialsPreserved": true
+      },
+      "passed": false,
+      "targetRank": null,
+      "targetScore": null,
+      "targetVerseId": null,
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਸਤਿਗੁਰ ਕੀ ਸੇਵਾ ਸਫਲ ਹੈ",
+          "transliteration": "satgur kee seva safal hai",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "confidence": 31
+        }
+      ],
+      "suffixesCovered": 0,
+      "requiredSuffixCount": 4,
+      "targetRetrieved": false,
+      "requests": [
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 1,
+          "resultShabadIds": [
+            "fixture-competitor"
+          ]
+        },
+        {
+          "query": "ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤਜਸਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤਜਸਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਜਸਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਜਸਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਸਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਸਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        }
+      ]
+    },
+    {
+      "id": "gurmukhi-suffix-2",
+      "checks": {
+        "expectedCount": false,
+        "uniqueShabads": true,
+        "top1Shabad": false,
+        "bestVerse": false,
+        "suffixCoverage": false,
+        "suffixPriority": false,
+        "wordBudget": true,
+        "requestBudget": true,
+        "uniqueRequests": true,
+        "noAngSearch": true,
+        "filtersForwarded": true,
+        "initialsPreserved": true
+      },
+      "passed": false,
+      "targetRank": null,
+      "targetScore": null,
+      "targetVerseId": null,
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਸਤਿਗੁਰ ਕੀ ਸੇਵਾ ਸਫਲ ਹੈ",
+          "transliteration": "satgur kee seva safal hai",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "confidence": 31
+        }
+      ],
+      "suffixesCovered": 0,
+      "requiredSuffixCount": 4,
+      "targetRetrieved": false,
+      "requests": [
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 1,
+          "resultShabadIds": [
+            "fixture-competitor"
+          ]
+        },
+        {
+          "query": "ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤਜਸਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤਜਸਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਜਸਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਜਸਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਸਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਸਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        }
+      ]
+    },
+    {
+      "id": "roman-suffix-6",
+      "checks": {
+        "expectedCount": false,
+        "uniqueShabads": true,
+        "top1Shabad": false,
+        "bestVerse": false,
+        "suffixCoverage": false,
+        "suffixPriority": false,
+        "wordBudget": true,
+        "requestBudget": true,
+        "uniqueRequests": true,
+        "noAngSearch": true,
+        "filtersForwarded": true,
+        "initialsPreserved": true
+      },
+      "passed": false,
+      "targetRank": null,
+      "targetScore": null,
+      "targetVerseId": null,
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਸਤਿਗੁਰ ਕੀ ਸੇਵਾ ਸਫਲ ਹੈ",
+          "transliteration": "satgur kee seva safal hai",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "confidence": 28
+        }
+      ],
+      "suffixesCovered": 0,
+      "requiredSuffixCount": 4,
+      "targetRetrieved": false,
+      "requests": [
+        {
+          "query": "man toon jot saroop hai apna",
+          "searchType": 4,
+          "resultCount": 1,
+          "resultShabadIds": [
+            "fixture-competitor"
+          ]
+        },
+        {
+          "query": "toon jot saroop hai apna",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "man jot saroop hai apna",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "man toon saroop hai apna",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "man toon jot hai apna",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "man toon jot saroop apna",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "man toon jot saroop hai",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "toon jot saroop hai apna mool",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "tjshamp",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "tjshamp",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "jshamp",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "jshamp",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "shamp",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "shamp",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "hamp",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "hamp",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "amp",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "amp",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        }
+      ]
+    },
+    {
+      "id": "roman-suffix-4",
+      "checks": {
+        "expectedCount": false,
+        "uniqueShabads": true,
+        "top1Shabad": false,
+        "bestVerse": false,
+        "suffixCoverage": false,
+        "suffixPriority": false,
+        "wordBudget": true,
+        "requestBudget": true,
+        "uniqueRequests": true,
+        "noAngSearch": true,
+        "filtersForwarded": true,
+        "initialsPreserved": true
+      },
+      "passed": false,
+      "targetRank": null,
+      "targetScore": null,
+      "targetVerseId": null,
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਸਤਿਗੁਰ ਕੀ ਸੇਵਾ ਸਫਲ ਹੈ",
+          "transliteration": "satgur kee seva safal hai",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "confidence": 28
+        }
+      ],
+      "suffixesCovered": 0,
+      "requiredSuffixCount": 4,
+      "targetRetrieved": false,
+      "requests": [
+        {
+          "query": "man toon jot saroop hai apna",
+          "searchType": 4,
+          "resultCount": 1,
+          "resultShabadIds": [
+            "fixture-competitor"
+          ]
+        },
+        {
+          "query": "toon jot saroop hai apna",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "man jot saroop hai apna",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "man toon saroop hai apna",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "man toon jot hai apna",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "man toon jot saroop apna",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "man toon jot saroop hai",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "toon jot saroop hai apna mool",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "tjshamp",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "tjshamp",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "jshamp",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "jshamp",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "shamp",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "shamp",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "hamp",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "hamp",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "amp",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "amp",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        }
+      ]
+    },
+    {
+      "id": "roman-suffix-3",
+      "checks": {
+        "expectedCount": false,
+        "uniqueShabads": true,
+        "top1Shabad": false,
+        "bestVerse": false,
+        "suffixCoverage": false,
+        "suffixPriority": false,
+        "wordBudget": true,
+        "requestBudget": true,
+        "uniqueRequests": true,
+        "noAngSearch": true,
+        "filtersForwarded": true,
+        "initialsPreserved": true
+      },
+      "passed": false,
+      "targetRank": null,
+      "targetScore": null,
+      "targetVerseId": null,
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਸਤਿਗੁਰ ਕੀ ਸੇਵਾ ਸਫਲ ਹੈ",
+          "transliteration": "satgur kee seva safal hai",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "confidence": 28
+        }
+      ],
+      "suffixesCovered": 0,
+      "requiredSuffixCount": 4,
+      "targetRetrieved": false,
+      "requests": [
+        {
+          "query": "man toon jot saroop hai apna",
+          "searchType": 4,
+          "resultCount": 1,
+          "resultShabadIds": [
+            "fixture-competitor"
+          ]
+        },
+        {
+          "query": "toon jot saroop hai apna",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "man jot saroop hai apna",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "man toon saroop hai apna",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "man toon jot hai apna",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "man toon jot saroop apna",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "man toon jot saroop hai",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "toon jot saroop hai apna mool",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "tjshamp",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "tjshamp",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "jshamp",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "jshamp",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "shamp",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "shamp",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "hamp",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "hamp",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "amp",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "amp",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        }
+      ]
+    },
+    {
+      "id": "roman-suffix-2",
+      "checks": {
+        "expectedCount": false,
+        "uniqueShabads": true,
+        "top1Shabad": false,
+        "bestVerse": false,
+        "suffixCoverage": false,
+        "suffixPriority": false,
+        "wordBudget": true,
+        "requestBudget": true,
+        "uniqueRequests": true,
+        "noAngSearch": true,
+        "filtersForwarded": true,
+        "initialsPreserved": true
+      },
+      "passed": false,
+      "targetRank": null,
+      "targetScore": null,
+      "targetVerseId": null,
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਸਤਿਗੁਰ ਕੀ ਸੇਵਾ ਸਫਲ ਹੈ",
+          "transliteration": "satgur kee seva safal hai",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "confidence": 28
+        }
+      ],
+      "suffixesCovered": 0,
+      "requiredSuffixCount": 4,
+      "targetRetrieved": false,
+      "requests": [
+        {
+          "query": "man toon jot saroop hai apna",
+          "searchType": 4,
+          "resultCount": 1,
+          "resultShabadIds": [
+            "fixture-competitor"
+          ]
+        },
+        {
+          "query": "toon jot saroop hai apna",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "man jot saroop hai apna",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "man toon saroop hai apna",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "man toon jot hai apna",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "man toon jot saroop apna",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "man toon jot saroop hai",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "toon jot saroop hai apna mool",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "tjshamp",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "tjshamp",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "jshamp",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "jshamp",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "shamp",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "shamp",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "hamp",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "hamp",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "amp",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "amp",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        }
+      ]
+    },
+    {
+      "id": "devanagari-normalization",
+      "checks": {
+        "expectedCount": false,
+        "uniqueShabads": true,
+        "top1Shabad": false,
+        "bestVerse": false,
+        "suffixCoverage": false,
+        "suffixPriority": false,
+        "wordBudget": true,
+        "requestBudget": true,
+        "uniqueRequests": true,
+        "noAngSearch": true,
+        "filtersForwarded": true
+      },
+      "passed": false,
+      "targetRank": null,
+      "targetScore": null,
+      "targetVerseId": null,
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਸਤਿਗੁਰ ਕੀ ਸੇਵਾ ਸਫਲ ਹੈ",
+          "transliteration": "satgur kee seva safal hai",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "confidence": 31
+        }
+      ],
+      "suffixesCovered": 0,
+      "requiredSuffixCount": 4,
+      "targetRetrieved": false,
+      "requests": [
+        {
+          "query": "ਮਨ ਤੂਂ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 1,
+          "resultShabadIds": [
+            "fixture-competitor"
+          ]
+        },
+        {
+          "query": "ਤੂਂ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂਂ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂਂ ਜੋਤਿ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂਂ ਜੋਤਿ ਸਰੂਪੁ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂਂ ਜੋਤਿ ਸਰੂਪੁ ਹੈ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤੂਂ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤਜਸਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤਜਸਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਜਸਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਜਸਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਸਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਸਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        }
+      ]
+    },
+    {
+      "id": "two-word-control",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "top1Shabad": true,
+        "bestVerse": true,
+        "suffixCoverage": true,
+        "suffixPriority": true,
+        "wordBudget": true,
+        "requestBudget": true,
+        "uniqueRequests": true,
+        "noAngSearch": true,
+        "filtersForwarded": true
+      },
+      "passed": true,
+      "targetRank": 1,
+      "targetScore": 100,
+      "targetVerseId": "target-best",
+      "requestCount": 3,
+      "results": [
+        {
+          "shabadId": "fixture-target",
+          "verseId": "target-best",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "transliteration": "man toon jot saroop hai apna mool pachhan",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "confidence": 100
+        },
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਸਤਿਗੁਰ ਕੀ ਸੇਵਾ ਸਫਲ ਹੈ",
+          "transliteration": "satgur kee seva safal hai",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "confidence": 12
+        }
+      ],
+      "suffixesCovered": 1,
+      "requiredSuffixCount": 1,
+      "targetRetrieved": true,
+      "requests": [
+        {
+          "query": "ਮਨ ਤੂੰ",
+          "searchType": 2,
+          "resultCount": 2,
+          "resultShabadIds": [
+            "fixture-target",
+            "fixture-competitor"
+          ]
+        },
+        {
+          "query": "ਮਨ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤੂੰ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        }
+      ]
+    },
+    {
+      "id": "roman-two-short-words",
+      "checks": {
+        "expectedCount": false,
+        "uniqueShabads": true,
+        "top1Shabad": false,
+        "bestVerse": false,
+        "suffixCoverage": false,
+        "suffixPriority": false,
+        "wordBudget": true,
+        "requestBudget": true,
+        "uniqueRequests": true,
+        "noAngSearch": true,
+        "filtersForwarded": true
+      },
+      "passed": false,
+      "targetRank": null,
+      "targetScore": null,
+      "targetVerseId": null,
+      "requestCount": 0,
+      "results": [],
+      "suffixesCovered": 0,
+      "requiredSuffixCount": 1,
+      "targetRetrieved": false,
+      "requests": []
+    },
+    {
+      "id": "three-word-control",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "top1Shabad": true,
+        "bestVerse": true,
+        "suffixCoverage": true,
+        "suffixPriority": true,
+        "wordBudget": true,
+        "requestBudget": true,
+        "uniqueRequests": true,
+        "noAngSearch": true,
+        "filtersForwarded": true
+      },
+      "passed": true,
+      "targetRank": 1,
+      "targetScore": 100,
+      "targetVerseId": "target-best",
+      "requestCount": 9,
+      "results": [
+        {
+          "shabadId": "fixture-target",
+          "verseId": "target-best",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "transliteration": "man toon jot saroop hai apna mool pachhan",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "confidence": 100
+        },
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਸਤਿਗੁਰ ਕੀ ਸੇਵਾ ਸਫਲ ਹੈ",
+          "transliteration": "satgur kee seva safal hai",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "confidence": 17
+        }
+      ],
+      "suffixesCovered": 2,
+      "requiredSuffixCount": 2,
+      "targetRetrieved": true,
+      "requests": [
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ",
+          "searchType": 2,
+          "resultCount": 1,
+          "resultShabadIds": [
+            "fixture-competitor"
+          ]
+        },
+        {
+          "query": "ਤੂੰ ਜੋਤਿ",
+          "searchType": 2,
+          "resultCount": 1,
+          "resultShabadIds": [
+            "fixture-target"
+          ]
+        },
+        {
+          "query": "ਮਨ ਜੋਤਿ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤੂੰ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਜੋਤਿ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਤਜ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਤਜ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        }
+      ]
+    },
+    {
+      "id": "five-word-input",
+      "checks": {
+        "expectedCount": false,
+        "uniqueShabads": true,
+        "top1Shabad": false,
+        "bestVerse": false,
+        "suffixCoverage": false,
+        "suffixPriority": false,
+        "wordBudget": true,
+        "requestBudget": true,
+        "uniqueRequests": true,
+        "noAngSearch": true,
+        "filtersForwarded": true
+      },
+      "passed": false,
+      "targetRank": null,
+      "targetScore": null,
+      "targetVerseId": null,
+      "requestCount": 14,
+      "results": [
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਸਤਿਗੁਰ ਕੀ ਸੇਵਾ ਸਫਲ ਹੈ",
+          "transliteration": "satgur kee seva safal hai",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "confidence": 38
+        }
+      ],
+      "suffixesCovered": 2,
+      "requiredSuffixCount": 4,
+      "targetRetrieved": false,
+      "requests": [
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ",
+          "searchType": 2,
+          "resultCount": 1,
+          "resultShabadIds": [
+            "fixture-competitor"
+          ]
+        },
+        {
+          "query": "ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਜੋਤਿ ਸਰੂਪੁ ਹੈ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਸਰੂਪੁ ਹੈ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਹੈ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਜੋਤਿ ਸਰੂਪੁ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਤਜਸਹ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਤਜਸਹ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤਜਸਹ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤਜਸਹ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਜਸਹ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਜਸਹ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        }
+      ]
+    },
+    {
+      "id": "long-transcript-tail",
+      "checks": {
+        "expectedCount": false,
+        "uniqueShabads": true,
+        "top1Shabad": false,
+        "bestVerse": false,
+        "suffixCoverage": false,
+        "suffixPriority": false,
+        "wordBudget": true,
+        "requestBudget": true,
+        "uniqueRequests": true,
+        "noAngSearch": true,
+        "filtersForwarded": true,
+        "oldContextExcluded": true
+      },
+      "passed": false,
+      "targetRank": null,
+      "targetScore": null,
+      "targetVerseId": null,
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਸਤਿਗੁਰ ਕੀ ਸੇਵਾ ਸਫਲ ਹੈ",
+          "transliteration": "satgur kee seva safal hai",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "confidence": 23
+        }
+      ],
+      "suffixesCovered": 0,
+      "requiredSuffixCount": 4,
+      "targetRetrieved": false,
+      "requests": [
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 1,
+          "resultShabadIds": [
+            "fixture-competitor"
+          ]
+        },
+        {
+          "query": "ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤਜਸਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤਜਸਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਜਸਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਜਸਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਸਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਸਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        }
+      ]
+    },
+    {
+      "id": "distinctive-newest-word",
+      "checks": {
+        "expectedCount": false,
+        "uniqueShabads": true,
+        "top1Shabad": false,
+        "bestVerse": false,
+        "suffixCoverage": false,
+        "suffixPriority": false,
+        "wordBudget": true,
+        "requestBudget": true,
+        "uniqueRequests": true,
+        "noAngSearch": true,
+        "filtersForwarded": true
+      },
+      "passed": false,
+      "targetRank": null,
+      "targetScore": null,
+      "targetVerseId": null,
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਸਤਿਗੁਰ ਕੀ ਸੇਵਾ ਸਫਲ ਹੈ",
+          "transliteration": "satgur kee seva safal hai",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "confidence": 31
+        }
+      ],
+      "suffixesCovered": 0,
+      "requiredSuffixCount": 4,
+      "targetRetrieved": false,
+      "requests": [
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 1,
+          "resultShabadIds": [
+            "fixture-competitor"
+          ]
+        },
+        {
+          "query": "ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤਜਸਹਆਮਬ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤਜਸਹਆਮਬ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਜਸਹਆਮਬ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਜਸਹਆਮਬ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਸਹਆਮਬ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਸਹਆਮਬ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਹਆਮਬ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਹਆਮਬ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਆਮਬ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਆਮਬ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        }
+      ]
+    },
+    {
+      "id": "repeated-words",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "top1Shabad": true,
+        "bestVerse": true,
+        "suffixCoverage": true,
+        "suffixPriority": false,
+        "wordBudget": true,
+        "requestBudget": true,
+        "uniqueRequests": true,
+        "noAngSearch": true,
+        "filtersForwarded": true
+      },
+      "passed": false,
+      "targetRank": 1,
+      "targetScore": 100,
+      "targetVerseId": "target-best",
+      "requestCount": 16,
+      "results": [
+        {
+          "shabadId": "fixture-target",
+          "verseId": "target-best",
+          "gurmukhi": "ਗੋਬਿੰਦ ਗੋਬਿੰਦ ਸੰਗਿ ਨਾਮਦੇਉ ਮਨੁ ਲੀਣਾ",
+          "transliteration": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "confidence": 100
+        },
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਸਤਿਗੁਰ ਕੀ ਸੇਵਾ ਸਫਲ ਹੈ",
+          "transliteration": "satgur kee seva safal hai",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "confidence": 16
+        }
+      ],
+      "suffixesCovered": 4,
+      "requiredSuffixCount": 4,
+      "targetRetrieved": true,
+      "requests": [
+        {
+          "query": "ਗੋਬਿੰਦ ਗੋਬਿੰਦ ਗੋਬਿੰਦ ਗੋਬਿੰਦ ਗੋਬਿੰਦ ਗੋਬਿੰਦ",
+          "searchType": 2,
+          "resultCount": 1,
+          "resultShabadIds": [
+            "fixture-competitor"
+          ]
+        },
+        {
+          "query": "ਗੋਬਿੰਦ ਗੋਬਿੰਦ ਗੋਬਿੰਦ ਗੋਬਿੰਦ ਗੋਬਿੰਦ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਗੋਬਿੰਦ ਗੋਬਿੰਦ ਗੋਬਿੰਦ ਗੋਬਿੰਦ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਗੋਬਿੰਦ ਗੋਬਿੰਦ ਗੋਬਿੰਦ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਗੋਬਿੰਦ ਗੋਬਿੰਦ",
+          "searchType": 2,
+          "resultCount": 1,
+          "resultShabadIds": [
+            "fixture-target"
+          ]
+        },
+        {
+          "query": "ਗੋਬਿੰਦ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਗਗਗਗਗਗਗ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਗਗਗਗਗਗਗ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਗਗਗਗਗਗ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਗਗਗਗਗਗ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਗਗਗਗਗ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਗਗਗਗਗ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਗਗਗਗ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਗਗਗਗ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਗਗਗ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਗਗਗ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        }
+      ]
+    },
+    {
+      "id": "omitted-word-fallback",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "top1Shabad": true,
+        "bestVerse": true,
+        "suffixCoverage": false,
+        "suffixPriority": false,
+        "wordBudget": true,
+        "requestBudget": true,
+        "uniqueRequests": true,
+        "noAngSearch": true,
+        "filtersForwarded": true
+      },
+      "passed": false,
+      "targetRank": 1,
+      "targetScore": 98,
+      "targetVerseId": "target-best",
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-target",
+          "verseId": "target-best",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "transliteration": "man toon jot saroop hai apna mool pachhan",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "confidence": 98
+        },
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਸਤਿਗੁਰ ਕੀ ਸੇਵਾ ਸਫਲ ਹੈ",
+          "transliteration": "satgur kee seva safal hai",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "confidence": 31
+        }
+      ],
+      "suffixesCovered": 0,
+      "requiredSuffixCount": 4,
+      "targetRetrieved": true,
+      "requests": [
+        {
+          "query": "ਮਨ ਗਲਤ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 1,
+          "resultShabadIds": [
+            "fixture-competitor"
+          ]
+        },
+        {
+          "query": "ਗਲਤ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 1,
+          "resultShabadIds": [
+            "fixture-target"
+          ]
+        },
+        {
+          "query": "ਮਨ ਗਲਤ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਗਲਤ ਜੋਤਿ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਗਲਤ ਜੋਤਿ ਸਰੂਪੁ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਗਲਤ ਜੋਤਿ ਸਰੂਪੁ ਹੈ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਗਲਤ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਗਜਸਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਗਜਸਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਜਸਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਜਸਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਸਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਸਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        }
+      ]
+    },
+    {
+      "id": "gurmukhi-initials-fallback",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "top1Shabad": true,
+        "bestVerse": true,
+        "suffixCoverage": false,
+        "suffixPriority": false,
+        "wordBudget": true,
+        "requestBudget": true,
+        "uniqueRequests": true,
+        "noAngSearch": true,
+        "filtersForwarded": true,
+        "initialsPreserved": true
+      },
+      "passed": false,
+      "targetRank": 1,
+      "targetScore": 100,
+      "targetVerseId": "target-best",
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-target",
+          "verseId": "target-best",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "transliteration": "man toon jot saroop hai apna mool pachhan",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "confidence": 100
+        },
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਸਤਿਗੁਰ ਕੀ ਸੇਵਾ ਸਫਲ ਹੈ",
+          "transliteration": "satgur kee seva safal hai",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "confidence": 31
+        }
+      ],
+      "suffixesCovered": 0,
+      "requiredSuffixCount": 4,
+      "targetRetrieved": true,
+      "requests": [
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 1,
+          "resultShabadIds": [
+            "fixture-competitor"
+          ]
+        },
+        {
+          "query": "ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤਜਸਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 1,
+          "resultShabadIds": [
+            "fixture-target"
+          ]
+        },
+        {
+          "query": "ਤਜਸਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਜਸਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਜਸਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਸਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਸਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        }
+      ]
+    },
+    {
+      "id": "roman-anywhere-initials-fallback",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "top1Shabad": true,
+        "bestVerse": true,
+        "suffixCoverage": false,
+        "suffixPriority": false,
+        "wordBudget": true,
+        "requestBudget": true,
+        "uniqueRequests": true,
+        "noAngSearch": true,
+        "filtersForwarded": true,
+        "initialsPreserved": true
+      },
+      "passed": false,
+      "targetRank": 1,
+      "targetScore": 100,
+      "targetVerseId": "target-best",
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-target",
+          "verseId": "target-best",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "transliteration": "man toon jot saroop hai apna mool pachhan",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "confidence": 100
+        },
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਸਤਿਗੁਰ ਕੀ ਸੇਵਾ ਸਫਲ ਹੈ",
+          "transliteration": "satgur kee seva safal hai",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "confidence": 28
+        }
+      ],
+      "suffixesCovered": 0,
+      "requiredSuffixCount": 4,
+      "targetRetrieved": true,
+      "requests": [
+        {
+          "query": "man toon jot saroop hai apna",
+          "searchType": 4,
+          "resultCount": 1,
+          "resultShabadIds": [
+            "fixture-competitor"
+          ]
+        },
+        {
+          "query": "toon jot saroop hai apna",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "man jot saroop hai apna",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "man toon saroop hai apna",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "man toon jot hai apna",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "man toon jot saroop apna",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "man toon jot saroop hai",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "toon jot saroop hai apna mool",
+          "searchType": 4,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "tjshamp",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "tjshamp",
+          "searchType": 7,
+          "resultCount": 1,
+          "resultShabadIds": [
+            "fixture-target"
+          ]
+        },
+        {
+          "query": "jshamp",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "jshamp",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "shamp",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "shamp",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "hamp",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "hamp",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "amp",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "amp",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        }
+      ]
+    },
+    {
+      "id": "all-filters-forwarded",
+      "checks": {
+        "expectedCount": false,
+        "uniqueShabads": true,
+        "top1Shabad": false,
+        "bestVerse": false,
+        "suffixCoverage": false,
+        "suffixPriority": false,
+        "wordBudget": true,
+        "requestBudget": true,
+        "uniqueRequests": true,
+        "noAngSearch": true,
+        "filtersForwarded": true,
+        "initialsPreserved": true
+      },
+      "passed": false,
+      "targetRank": null,
+      "targetScore": null,
+      "targetVerseId": null,
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਸਤਿਗੁਰ ਕੀ ਸੇਵਾ ਸਫਲ ਹੈ",
+          "transliteration": "satgur kee seva safal hai",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "confidence": 31
+        }
+      ],
+      "suffixesCovered": 0,
+      "requiredSuffixCount": 4,
+      "targetRetrieved": false,
+      "requests": [
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "source": "G",
+          "writer": "1",
+          "raag": "2",
+          "searchType": 2,
+          "resultCount": 1,
+          "resultShabadIds": [
+            "fixture-competitor"
+          ]
+        },
+        {
+          "query": "ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "source": "G",
+          "writer": "1",
+          "raag": "2",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "source": "G",
+          "writer": "1",
+          "raag": "2",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "source": "G",
+          "writer": "1",
+          "raag": "2",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਹੈ ਆਪਣਾ",
+          "source": "G",
+          "writer": "1",
+          "raag": "2",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਆਪਣਾ",
+          "source": "G",
+          "writer": "1",
+          "raag": "2",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ",
+          "source": "G",
+          "writer": "1",
+          "raag": "2",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ",
+          "source": "G",
+          "writer": "1",
+          "raag": "2",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤਜਸਹਆਮਪ",
+          "source": "G",
+          "writer": "1",
+          "raag": "2",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤਜਸਹਆਮਪ",
+          "source": "G",
+          "writer": "1",
+          "raag": "2",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਜਸਹਆਮਪ",
+          "source": "G",
+          "writer": "1",
+          "raag": "2",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਜਸਹਆਮਪ",
+          "source": "G",
+          "writer": "1",
+          "raag": "2",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਸਹਆਮਪ",
+          "source": "G",
+          "writer": "1",
+          "raag": "2",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਸਹਆਮਪ",
+          "source": "G",
+          "writer": "1",
+          "raag": "2",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਹਆਮਪ",
+          "source": "G",
+          "writer": "1",
+          "raag": "2",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਹਆਮਪ",
+          "source": "G",
+          "writer": "1",
+          "raag": "2",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਆਮਪ",
+          "source": "G",
+          "writer": "1",
+          "raag": "2",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਆਮਪ",
+          "source": "G",
+          "writer": "1",
+          "raag": "2",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        }
+      ]
+    },
+    {
+      "id": "empty-retrieval",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "suffixCoverage": false,
+        "suffixPriority": false,
+        "wordBudget": true,
+        "requestBudget": true,
+        "uniqueRequests": true,
+        "noAngSearch": true,
+        "filtersForwarded": true
+      },
+      "passed": false,
+      "targetRank": null,
+      "targetScore": null,
+      "targetVerseId": null,
+      "requestCount": 18,
+      "results": [],
+      "suffixesCovered": 0,
+      "requiredSuffixCount": 4,
+      "targetRetrieved": null,
+      "requests": [
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਸਰੂਪੁ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਹੈ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਆਪਣਾ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ",
+          "searchType": 2,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤਜਸਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਤਜਸਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਜਸਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਜਸਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਸਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਸਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਹਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਹਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਆਮਪ",
+          "searchType": 0,
+          "resultCount": 0,
+          "resultShabadIds": []
+        },
+        {
+          "query": "ਆਮਪ",
+          "searchType": 7,
+          "resultCount": 0,
+          "resultShabadIds": []
+        }
+      ]
+    },
+    {
+      "id": "one-word-no-search",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "requestCount": true,
+        "suffixCoverage": true,
+        "suffixPriority": true,
+        "wordBudget": true,
+        "requestBudget": true,
+        "uniqueRequests": true,
+        "noAngSearch": true,
+        "filtersForwarded": true
+      },
+      "passed": true,
+      "targetRank": null,
+      "targetScore": null,
+      "targetVerseId": null,
+      "requestCount": 0,
+      "results": [],
+      "suffixesCovered": 0,
+      "requiredSuffixCount": 0,
+      "targetRetrieved": null,
+      "requests": []
+    }
+  ]
+}

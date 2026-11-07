@@ -1,0 +1,1455 @@
+{
+  "version": 1,
+  "kind": "constructed-shabad-ranking",
+  "createdAt": "2026-11-07T11:50:28.929Z",
+  "limitations": "Fixed stubbed retrieval results; measures ranking contracts, not BaniDB recall, ASR accuracy, live switching safety, or latency.",
+  "revision": "b52a5371a5a38354d498286ede65de032631900c",
+  "runtime": "v24.17.0",
+  "fixturesSha256": "152bd3cfc391192270a7783e091addef89f4f4bae12788bd2f53e25cdc33fc86",
+  "matchingSourceSha256": "7af6d9c7c6bb2c10035d630215c829e7a40a2ff7cde7006f25d7850bc6cf8ea6",
+  "summary": {
+    "cases": 24,
+    "contractCasesPassed": 24,
+    "positiveCases": 20,
+    "top1Correct": 20,
+    "bestVerseCorrect": 20
+  },
+  "observations": [
+    {
+      "id": "audit-exact-verse-last",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "top1Shabad": true,
+        "bestVerse": true,
+        "targetScore": true
+      },
+      "passed": true,
+      "targetRank": 1,
+      "targetScore": 100,
+      "targetVerseId": "target-best",
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-target",
+          "verseId": "target-best",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        },
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 87
+        }
+      ]
+    },
+    {
+      "id": "exact-verse-first-control",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "top1Shabad": true,
+        "bestVerse": true,
+        "targetScore": true
+      },
+      "passed": true,
+      "targetRank": 1,
+      "targetScore": 100,
+      "targetVerseId": "target-best",
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-target",
+          "verseId": "target-best",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        },
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 87
+        }
+      ]
+    },
+    {
+      "id": "exact-verse-in-later-query",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "top1Shabad": true,
+        "bestVerse": true,
+        "targetScore": true
+      },
+      "passed": true,
+      "targetRank": 1,
+      "targetScore": 100,
+      "targetVerseId": "target-best",
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-target",
+          "verseId": "target-best",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        },
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 87
+        }
+      ]
+    },
+    {
+      "id": "gobind-phrase",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "top1Shabad": true,
+        "bestVerse": true,
+        "targetScore": true
+      },
+      "passed": true,
+      "targetRank": 1,
+      "targetScore": 100,
+      "targetVerseId": "target-best",
+      "requestCount": 16,
+      "results": [
+        {
+          "shabadId": "fixture-target",
+          "verseId": "target-best",
+          "gurmukhi": "ਗੋਬਿੰਦ ਗੋਬਿੰਦ ਸੰਗਿ ਨਾਮਦੇਉ ਮਨੁ ਲੀਣਾ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        },
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਗੋਬਿੰਦ ਗੋਬਿੰਦ ਜਪਿ ਮਨ ਪਿਆਰੇ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 60
+        }
+      ]
+    },
+    {
+      "id": "rahao-phrase",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "top1Shabad": true,
+        "bestVerse": true
+      },
+      "passed": true,
+      "targetRank": 1,
+      "targetScore": 100,
+      "targetVerseId": "target-best",
+      "requestCount": 16,
+      "results": [
+        {
+          "shabadId": "fixture-target",
+          "verseId": "target-best",
+          "gurmukhi": "ਹਰਿ ਜਨ ਬੋਲਤ ਸ੍ਰੀ ਰਾਮ ਨਾਮਾ ॥ ਰਹਾਉ ॥",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        },
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਹਰਿ ਜਨ ਬੋਲਤ ਰਾਮ ਨਾਮ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 94
+        }
+      ]
+    },
+    {
+      "id": "anand-phrase",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "top1Shabad": true,
+        "bestVerse": true,
+        "targetScore": true
+      },
+      "passed": true,
+      "targetRank": 1,
+      "targetScore": 100,
+      "targetVerseId": "target-best",
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-target",
+          "verseId": "target-best",
+          "gurmukhi": "ਅਨੰਦੁ ਭਇਆ ਮੇਰੀ ਮਾਏ ਸਤਿਗੁਰੂ ਮੈ ਪਾਇਆ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        },
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਅਨੰਦੁ ਭਇਆ ਸਤਿਗੁਰੂ ਪਾਇਆ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 85
+        }
+      ]
+    },
+    {
+      "id": "roman-transcript",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "top1Shabad": true,
+        "bestVerse": true,
+        "targetScore": true
+      },
+      "passed": true,
+      "targetRank": 1,
+      "targetScore": 100,
+      "targetVerseId": "target-best",
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-target",
+          "verseId": "target-best",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "man toon jot saroop hai apna mool pachhan",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        },
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "man toon jot saroop hai",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 87
+        }
+      ]
+    },
+    {
+      "id": "devanagari-transcript",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "top1Shabad": true,
+        "bestVerse": true
+      },
+      "passed": true,
+      "targetRank": 1,
+      "targetScore": 100,
+      "targetVerseId": "target-best",
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-target",
+          "verseId": "target-best",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        },
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 87
+        }
+      ]
+    },
+    {
+      "id": "matra-drift",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "top1Shabad": true,
+        "bestVerse": true
+      },
+      "passed": true,
+      "targetRank": 1,
+      "targetScore": 100,
+      "targetVerseId": "target-best",
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-target",
+          "verseId": "target-best",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        },
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 87
+        }
+      ]
+    },
+    {
+      "id": "duplicate-query-hits",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "top1Shabad": true,
+        "bestVerse": true,
+        "targetScore": true
+      },
+      "passed": true,
+      "targetRank": 1,
+      "targetScore": 100,
+      "targetVerseId": "target-best",
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-target",
+          "verseId": "target-best",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        },
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 87
+        }
+      ]
+    },
+    {
+      "id": "numeric-and-string-shabad-id",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "top1Shabad": true,
+        "bestVerse": true,
+        "targetScore": true
+      },
+      "passed": true,
+      "targetRank": 1,
+      "targetScore": 100,
+      "targetVerseId": "target-best",
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "81234",
+          "verseId": "target-best",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        }
+      ]
+    },
+    {
+      "id": "same-text-different-shabads",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "orderedIds": true
+      },
+      "passed": true,
+      "targetRank": null,
+      "targetScore": null,
+      "targetVerseId": null,
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-a",
+          "verseId": "a",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        },
+        {
+          "shabadId": "fixture-z",
+          "verseId": "z",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        }
+      ]
+    },
+    {
+      "id": "same-shabad-tied-verses",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "top1Shabad": true,
+        "bestVerse": true,
+        "targetScore": true
+      },
+      "passed": true,
+      "targetRank": 1,
+      "targetScore": 100,
+      "targetVerseId": "verse-a",
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-target",
+          "verseId": "verse-a",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        }
+      ]
+    },
+    {
+      "id": "source-filter",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "top1Shabad": true,
+        "bestVerse": true,
+        "targetScore": true
+      },
+      "passed": true,
+      "targetRank": 1,
+      "targetScore": 100,
+      "targetVerseId": "target-best",
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-target",
+          "verseId": "target-best",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        },
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 87
+        }
+      ]
+    },
+    {
+      "id": "writer-filter",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "top1Shabad": true,
+        "bestVerse": true,
+        "targetScore": true
+      },
+      "passed": true,
+      "targetRank": 1,
+      "targetScore": 100,
+      "targetVerseId": "target-best",
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-target",
+          "verseId": "target-best",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        },
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 87
+        }
+      ]
+    },
+    {
+      "id": "raag-filter",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "top1Shabad": true,
+        "bestVerse": true,
+        "targetScore": true
+      },
+      "passed": true,
+      "targetRank": 1,
+      "targetScore": 100,
+      "targetVerseId": "target-best",
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-target",
+          "verseId": "target-best",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        },
+        {
+          "shabadId": "fixture-competitor",
+          "verseId": "competitor",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 87
+        }
+      ]
+    },
+    {
+      "id": "filter-before-shabad-grouping",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "top1Shabad": true,
+        "bestVerse": true,
+        "targetScore": true
+      },
+      "passed": true,
+      "targetRank": 1,
+      "targetScore": 100,
+      "targetVerseId": "target-best",
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-target",
+          "verseId": "target-best",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        }
+      ]
+    },
+    {
+      "id": "unknown-filter-metadata-compatible",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "top1Shabad": true,
+        "bestVerse": true
+      },
+      "passed": true,
+      "targetRank": 1,
+      "targetScore": 100,
+      "targetVerseId": "target-best",
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-target",
+          "verseId": "target-best",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": null,
+          "writerId": null,
+          "raagId": null,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        }
+      ]
+    },
+    {
+      "id": "empty-results",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true
+      },
+      "passed": true,
+      "targetRank": null,
+      "targetScore": null,
+      "targetVerseId": null,
+      "requestCount": 18,
+      "results": []
+    },
+    {
+      "id": "one-word-no-search",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "requestCount": true
+      },
+      "passed": true,
+      "targetRank": null,
+      "targetScore": null,
+      "targetVerseId": null,
+      "requestCount": 0,
+      "results": []
+    },
+    {
+      "id": "missing-shabad-id",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "top1Shabad": true,
+        "bestVerse": true
+      },
+      "passed": true,
+      "targetRank": 1,
+      "targetScore": 100,
+      "targetVerseId": "target-best",
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-target",
+          "verseId": "target-best",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        }
+      ]
+    },
+    {
+      "id": "result-limit-and-tie-order",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "orderedIds": true
+      },
+      "passed": true,
+      "targetRank": null,
+      "targetScore": null,
+      "targetVerseId": null,
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-01",
+          "verseId": "same",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        },
+        {
+          "shabadId": "fixture-02",
+          "verseId": "same",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        },
+        {
+          "shabadId": "fixture-03",
+          "verseId": "same",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        },
+        {
+          "shabadId": "fixture-04",
+          "verseId": "same",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        },
+        {
+          "shabadId": "fixture-05",
+          "verseId": "same",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        },
+        {
+          "shabadId": "fixture-06",
+          "verseId": "same",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        },
+        {
+          "shabadId": "fixture-07",
+          "verseId": "same",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        },
+        {
+          "shabadId": "fixture-08",
+          "verseId": "same",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        },
+        {
+          "shabadId": "fixture-09",
+          "verseId": "same",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        },
+        {
+          "shabadId": "fixture-10",
+          "verseId": "same",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        }
+      ]
+    },
+    {
+      "id": "weak-suggestion-retained",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "top1Shabad": true,
+        "bestVerse": true
+      },
+      "passed": true,
+      "targetRank": 1,
+      "targetScore": 31,
+      "targetVerseId": "weak",
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-weak",
+          "verseId": "weak",
+          "gurmukhi": "ਸਤਿਗੁਰ ਕੀ ਸੇਵਾ ਸਫਲ ਹੈ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 31
+        }
+      ]
+    },
+    {
+      "id": "same-verse-better-transliteration",
+      "checks": {
+        "expectedCount": true,
+        "uniqueShabads": true,
+        "top1Shabad": true,
+        "bestVerse": true,
+        "targetScore": true
+      },
+      "passed": true,
+      "targetRank": 1,
+      "targetScore": 100,
+      "targetVerseId": "target-best",
+      "requestCount": 18,
+      "results": [
+        {
+          "shabadId": "fixture-target",
+          "verseId": "target-best",
+          "gurmukhi": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "lineNo": null,
+          "pageNo": null,
+          "transliteration": "man toon jot saroop hai apna mool pachhan",
+          "translationEn": "",
+          "translationPa": "",
+          "sourceId": "G",
+          "writerId": 1,
+          "raagId": 2,
+          "source": "Fixture source",
+          "writer": "Fixture writer",
+          "raag": "Fixture raag",
+          "vishraams": null,
+          "confidence": 100
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "beforeSourceSha256": "3495e11723cba7a654744931a41ec99577d875f10fe936ddf1df2cb524c08518",
+    "before": {
+      "cases": 24,
+      "contractCasesPassed": 24,
+      "positiveCases": 20,
+      "top1Correct": 20,
+      "bestVerseCorrect": 20
+    },
+    "after": {
+      "cases": 24,
+      "contractCasesPassed": 24,
+      "positiveCases": 20,
+      "top1Correct": 20,
+      "bestVerseCorrect": 20
+    },
+    "cases": [
+      {
+        "id": "audit-exact-verse-last",
+        "beforePassed": true,
+        "afterPassed": true,
+        "beforeTargetScore": 100,
+        "afterTargetScore": 100,
+        "beforeTargetRank": 1,
+        "afterTargetRank": 1
+      },
+      {
+        "id": "exact-verse-first-control",
+        "beforePassed": true,
+        "afterPassed": true,
+        "beforeTargetScore": 100,
+        "afterTargetScore": 100,
+        "beforeTargetRank": 1,
+        "afterTargetRank": 1
+      },
+      {
+        "id": "exact-verse-in-later-query",
+        "beforePassed": true,
+        "afterPassed": true,
+        "beforeTargetScore": 100,
+        "afterTargetScore": 100,
+        "beforeTargetRank": 1,
+        "afterTargetRank": 1
+      },
+      {
+        "id": "gobind-phrase",
+        "beforePassed": true,
+        "afterPassed": true,
+        "beforeTargetScore": 100,
+        "afterTargetScore": 100,
+        "beforeTargetRank": 1,
+        "afterTargetRank": 1
+      },
+      {
+        "id": "rahao-phrase",
+        "beforePassed": true,
+        "afterPassed": true,
+        "beforeTargetScore": 100,
+        "afterTargetScore": 100,
+        "beforeTargetRank": 1,
+        "afterTargetRank": 1
+      },
+      {
+        "id": "anand-phrase",
+        "beforePassed": true,
+        "afterPassed": true,
+        "beforeTargetScore": 100,
+        "afterTargetScore": 100,
+        "beforeTargetRank": 1,
+        "afterTargetRank": 1
+      },
+      {
+        "id": "roman-transcript",
+        "beforePassed": true,
+        "afterPassed": true,
+        "beforeTargetScore": 100,
+        "afterTargetScore": 100,
+        "beforeTargetRank": 1,
+        "afterTargetRank": 1
+      },
+      {
+        "id": "devanagari-transcript",
+        "beforePassed": true,
+        "afterPassed": true,
+        "beforeTargetScore": 100,
+        "afterTargetScore": 100,
+        "beforeTargetRank": 1,
+        "afterTargetRank": 1
+      },
+      {
+        "id": "matra-drift",
+        "beforePassed": true,
+        "afterPassed": true,
+        "beforeTargetScore": 100,
+        "afterTargetScore": 100,
+        "beforeTargetRank": 1,
+        "afterTargetRank": 1
+      },
+      {
+        "id": "duplicate-query-hits",
+        "beforePassed": true,
+        "afterPassed": true,
+        "beforeTargetScore": 100,
+        "afterTargetScore": 100,
+        "beforeTargetRank": 1,
+        "afterTargetRank": 1
+      },
+      {
+        "id": "numeric-and-string-shabad-id",
+        "beforePassed": true,
+        "afterPassed": true,
+        "beforeTargetScore": 100,
+        "afterTargetScore": 100,
+        "beforeTargetRank": 1,
+        "afterTargetRank": 1
+      },
+      {
+        "id": "same-text-different-shabads",
+        "beforePassed": true,
+        "afterPassed": true,
+        "beforeTargetScore": null,
+        "afterTargetScore": null,
+        "beforeTargetRank": null,
+        "afterTargetRank": null
+      },
+      {
+        "id": "same-shabad-tied-verses",
+        "beforePassed": true,
+        "afterPassed": true,
+        "beforeTargetScore": 100,
+        "afterTargetScore": 100,
+        "beforeTargetRank": 1,
+        "afterTargetRank": 1
+      },
+      {
+        "id": "source-filter",
+        "beforePassed": true,
+        "afterPassed": true,
+        "beforeTargetScore": 100,
+        "afterTargetScore": 100,
+        "beforeTargetRank": 1,
+        "afterTargetRank": 1
+      },
+      {
+        "id": "writer-filter",
+        "beforePassed": true,
+        "afterPassed": true,
+        "beforeTargetScore": 100,
+        "afterTargetScore": 100,
+        "beforeTargetRank": 1,
+        "afterTargetRank": 1
+      },
+      {
+        "id": "raag-filter",
+        "beforePassed": true,
+        "afterPassed": true,
+        "beforeTargetScore": 100,
+        "afterTargetScore": 100,
+        "beforeTargetRank": 1,
+        "afterTargetRank": 1
+      },
+      {
+        "id": "filter-before-shabad-grouping",
+        "beforePassed": true,
+        "afterPassed": true,
+        "beforeTargetScore": 100,
+        "afterTargetScore": 100,
+        "beforeTargetRank": 1,
+        "afterTargetRank": 1
+      },
+      {
+        "id": "unknown-filter-metadata-compatible",
+        "beforePassed": true,
+        "afterPassed": true,
+        "beforeTargetScore": 100,
+        "afterTargetScore": 100,
+        "beforeTargetRank": 1,
+        "afterTargetRank": 1
+      },
+      {
+        "id": "empty-results",
+        "beforePassed": true,
+        "afterPassed": true,
+        "beforeTargetScore": null,
+        "afterTargetScore": null,
+        "beforeTargetRank": null,
+        "afterTargetRank": null
+      },
+      {
+        "id": "one-word-no-search",
+        "beforePassed": true,
+        "afterPassed": true,
+        "beforeTargetScore": null,
+        "afterTargetScore": null,
+        "beforeTargetRank": null,
+        "afterTargetRank": null
+      },
+      {
+        "id": "missing-shabad-id",
+        "beforePassed": true,
+        "afterPassed": true,
+        "beforeTargetScore": 100,
+        "afterTargetScore": 100,
+        "beforeTargetRank": 1,
+        "afterTargetRank": 1
+      },
+      {
+        "id": "result-limit-and-tie-order",
+        "beforePassed": true,
+        "afterPassed": true,
+        "beforeTargetScore": null,
+        "afterTargetScore": null,
+        "beforeTargetRank": null,
+        "afterTargetRank": null
+      },
+      {
+        "id": "weak-suggestion-retained",
+        "beforePassed": true,
+        "afterPassed": true,
+        "beforeTargetScore": 31,
+        "afterTargetScore": 31,
+        "beforeTargetRank": 1,
+        "afterTargetRank": 1
+      },
+      {
+        "id": "same-verse-better-transliteration",
+        "beforePassed": true,
+        "afterPassed": true,
+        "beforeTargetScore": 100,
+        "afterTargetScore": 100,
+        "beforeTargetRank": 1,
+        "afterTargetRank": 1
+      }
+    ]
+  }
+}

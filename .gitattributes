@@ -1,0 +1,4 @@
+# Keep byte hashes in the saved search benchmarks stable across checkouts.
+backend/src/services/matching.service.js text eol=lf
+backend/tests/fixtures/shabad-search.cases.js text eol=lf
+backend/tests/fixtures/shabad-retrieval.cases.js text eol=lf

@@ -8,8 +8,17 @@ async function withSearchFixture(fixture, callback) {
   const original = banidb.rawSearch;
   const requests = [];
   banidb.rawSearch = async (query, options) => {
-    const batch = fixture.batches[requests.length] || [];
-    requests.push({ query, ...options });
+    const request = { query, ...options };
+    const batch = fixture.responses
+      ? fixture.responses.filter(route => route.query === query && route.searchType === options.searchType &&
+        Object.entries(route.filters || {}).every(([key, value]) => String(options[key]) === String(value)))
+        .flatMap(route => route.results)
+      : fixture.batches[requests.length] || [];
+    requests.push(request);
+    if (fixture.responses) {
+      request.resultCount = batch.length;
+      request.resultShabadIds = batch.map(row => String(row.shabadId));
+    }
     return structuredClone(batch);
   };
   try {
@@ -17,6 +26,39 @@ async function withSearchFixture(fixture, callback) {
   } finally {
     banidb.rawSearch = original;
   }
+}
+
+function inspectRetrievalResult(fixture, results, requests) {
+  const observation = inspectResult(fixture, results, requests);
+  const identity = ({ query, searchType }) => JSON.stringify([query, searchType]);
+  const sent = new Set(requests.map(identity));
+  const required = fixture.requiredSuffixes || [];
+  const wordRequests = requests.filter(request => [2, 4].includes(request.searchType));
+  const prefix = fixture.expectedWordPrefix || [];
+  const covered = required.filter(request => sent.has(identity(request))).length;
+  Object.assign(observation.checks, {
+    suffixCoverage: covered === required.length,
+    suffixPriority: JSON.stringify(wordRequests.slice(0, prefix.length).map(identity)) === JSON.stringify(prefix.map(identity)),
+    wordBudget: wordRequests.length <= 8,
+    requestBudget: requests.length <= 18,
+    uniqueRequests: sent.size === requests.length,
+    noAngSearch: requests.every(request => request.searchType !== 5),
+    filtersForwarded: requests.every(request => Object.entries(fixture.filters || {}).every(([key, value]) => String(request[key]) === String(value))),
+  });
+  if (fixture.expectedInitials) {
+    observation.checks.initialsPreserved = JSON.stringify(requests.filter(request => [0, 7].includes(request.searchType)).map(identity)) ===
+      JSON.stringify(fixture.expectedInitials.map(identity));
+  }
+  if (fixture.forbiddenQueryFragment) {
+    observation.checks.oldContextExcluded = requests.every(request => !request.query.includes(fixture.forbiddenQueryFragment));
+  }
+  return {
+    ...observation,
+    passed: Object.values(observation.checks).every(Boolean),
+    suffixesCovered: covered, requiredSuffixCount: required.length,
+    targetRetrieved: fixture.expectedTarget ? observation.targetRank != null : null,
+    requests,
+  };
 }
 
 function inspectResult(fixture, results, requests) {
@@ -51,4 +93,4 @@ function assertResult(fixture, observation) {
   }
 }
 
-module.exports = { withSearchFixture, inspectResult, assertResult };
+module.exports = { withSearchFixture, inspectResult, inspectRetrievalResult, assertResult };
