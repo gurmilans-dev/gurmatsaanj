@@ -31,6 +31,42 @@ describe('suggestion phrase provenance', () => {
     expect(text()).not.toContain('Previous phrase');
   });
 
+  it('keeps Katha mode and the canonical matched verse when opening a voice result', () => {
+    act(() => { renderer = create(createElement(ShabadSuggestions, {
+      suggestions: [{ ...suggestion, shabadId: '12794', verseId: '140042' }], transcript: 'alpha beta', sessionId: 'katha',
+    })); });
+    expect(renderer.root.findByType('a').props.href).toBe('/shabad/12794?katha=1&verse=140042');
+  });
+
+  it('opens the matched Ang with its source, seed Shabad and verse identity in Katha', () => {
+    act(() => { renderer = create(createElement(ShabadSuggestions, {
+      suggestions: [{ ...suggestion, shabadId: '12794', verseId: '140042', pageNo: 1386, sourceId: 'D' }],
+      transcript: 'alpha beta', sessionId: 'katha', openAs: 'ang',
+    })); });
+    expect(renderer.root.findByType('a').props.href).toBe('/ang/1386?katha=1&source=D&seed=12794&verse=140042');
+  });
+
+  it('keeps ordinary Kirtan voice-result links unchanged', () => {
+    mount([{ ...suggestion, verseId: '140042', pageNo: 1386, sourceId: 'D' }]);
+    expect(renderer.root.findByType('a').props.href).toBe('/shabad/first');
+  });
+
+  it('forwards an explicit Katha source filter to the Ang reader', () => {
+    act(() => { renderer = create(createElement(ShabadSuggestions, {
+      suggestions: [{ ...suggestion, pageNo: 100, sourceId: 'D' }],
+      transcript: 'alpha beta', sessionId: 'katha', openAs: 'ang', source: 'G',
+    })); });
+    expect(renderer.root.findByType('a').props.href).toBe('/ang/100?katha=1&source=G&seed=first');
+  });
+
+  it('falls back to the Katha Shabad when an Ang number is unavailable', () => {
+    act(() => { renderer = create(createElement(ShabadSuggestions, {
+      suggestions: [{ ...suggestion, verseId: '140042' }],
+      transcript: 'alpha beta', sessionId: 'katha', openAs: 'ang',
+    })); });
+    expect(renderer.root.findByType('a').props.href).toBe('/shabad/first?katha=1&verse=140042');
+  });
+
   it('hides the entire confidence badge for a retained result and shows its earlier phrase', () => {
     mount([{ ...suggestion, stale: true }], 'gamma delta');
     expect(renderer.root.findAllByType(ConfidenceBadge)).toHaveLength(0);

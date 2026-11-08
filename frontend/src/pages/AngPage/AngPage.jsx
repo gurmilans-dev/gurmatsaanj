@@ -77,6 +77,7 @@ export default function AngPage() {
 
   const source = searchParams.get('source') || '';
   const isKatha = searchParams.get('katha') === '1';
+  const routeVerseId = isKatha ? (searchParams.get('verse') || '') : '';
   const seedShabadId = String(searchParams.get('seed') || '').replace(/[^0-9A-Za-z_-]/g, '');
   const angNo = clampAng(ang);
   const routeLineIndex = Math.max(0, Number(searchParams.get('line') || 0) || 0);
@@ -144,20 +145,27 @@ export default function AngPage() {
     setLineHint(routeLineIndex);
     pageVoice.reset?.();
 
+    const nearbyPages = new Map();
+    const publishNearby = () => {
+      if (cancelled || !nearbyPages.has(angNo)) return;
+      setNearby([angNo - 1, angNo, angNo + 1].filter(n => nearbyPages.has(n)).map(n => ({
+        id: `ang-${n}`, type: 'ang', ang: n, verses: nearbyPages.get(n).verses || [],
+      })));
+    };
     const loadOne = (n) => api.getAng(n, {
       source: source || undefined,
       seedShabadId: n === angNo && seedShabadId ? seedShabadId : undefined,
     })
       .then((data) => ({ ...data, meta: { ...data.meta, pageNo: n } }));
 
-    Promise.all([
-      isKatha && angNo > ANG_MIN ? loadOne(angNo - 1).catch(() => null) : Promise.resolve(null),
-      loadOne(angNo),
-      isKatha && angNo < ANG_MAX ? loadOne(angNo + 1).catch(() => null) : Promise.resolve(null),
-    ])
-      .then(([prev, current, next]) => {
+    loadOne(angNo)
+      .then((current) => {
         if (cancelled) return;
         setPage(current);
+        const matchedVerseIndex = routeVerseId
+          ? (current?.verses || []).findIndex(verse => String(verse.verseId) === routeVerseId)
+          : -1;
+        if (matchedVerseIndex >= 0) setLineHint(matchedVerseIndex);
         if (current?.__offline) {
           pushToast({
             kind: 'info',
@@ -187,15 +195,8 @@ export default function AngPage() {
             mode: 'katha',
           });
         }
-        const groups = [prev, current, next]
-          .filter(Boolean)
-          .map((item) => ({
-            id: `ang-${item.meta.pageNo}`,
-            type: 'ang',
-            ang: item.meta.pageNo,
-            verses: item.verses || [],
-          }));
-        setNearby(groups);
+        nearbyPages.set(angNo, current);
+        publishNearby();
         setSelectedShabad({
           ...current,
           meta: {
@@ -219,9 +220,21 @@ export default function AngPage() {
         if (!cancelled) setLoading(false);
       });
 
+    // Start neighbors in parallel, but publish them only with a valid current
+    // Ang. A slow/failed neighbor never delays the reader or its mic tracker.
+    if (isKatha) {
+      for (const n of [angNo - 1, angNo + 1]) {
+        if (n < ANG_MIN || n > ANG_MAX) continue;
+        loadOne(n).then(data => {
+          if (cancelled) return;
+          nearbyPages.set(n, data);
+          publishNearby();
+        }).catch(() => { /* optional neighbor preload */ });
+      }
+    }
     return () => { cancelled = true; };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [angNo, source, seedShabadId, isKatha, routeLineIndex, setSelectedShabad, pushToast, pushShabadHistory, openProjector]);
+  }, [angNo, source, seedShabadId, isKatha, routeLineIndex, routeVerseId, setSelectedShabad, pushToast, pushShabadHistory, openProjector]);
 
   const verses = page?.verses || [];
   const verseCount = verses.length;
@@ -248,6 +261,7 @@ export default function AngPage() {
     currentGroupId: `ang-${angNo}`,
     currentLineIndex: currentLineForTracking,
     onNavigate: handleNearbyNavigate,
+    recognitionObservation: pageVoice.observation,
     stayInCurrentGroup: kathaStayInCurrent,
     anchorLineIndex: manualLine,
     anchorVersion: manualAnchorVersion,

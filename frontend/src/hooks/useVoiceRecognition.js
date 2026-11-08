@@ -36,6 +36,8 @@ export default function useVoiceRecognition({ lang = 'pa-IN', wordLimit = 7, sou
   traceMetadataRef.current = { streamId, language: lang, source: testAudioTrackRef.current ? `${source}/capture-track` : source };
   const epochRef = useRef(0);
   const inputEventIdRef = useRef(null);
+  const observationSequenceRef = useRef(0);
+  const resetSequenceRef = useRef(0);
   const finalRef = useRef('');
   const interimRef = useRef('');
   const wantsListeningRef = useRef(false);
@@ -51,6 +53,10 @@ export default function useVoiceRecognition({ lang = 'pa-IN', wordLimit = 7, sou
   const [lastFinal, setLastFinal] = useState('');
   const [error, setError] = useState(null);
   const [autoStopped, setAutoStopped] = useState(false);
+  // Production evidence identity is independent of opt-in trace recording.
+  // Result-list indexes identify segments; interim/final revisions of one
+  // segment share an utteranceId, even when their words change.
+  const [observation, setObservation] = useState(null);
 
   const updateTranscript = useCallback(() => {
     setTranscript((finalRef.current + ' ' + interimRef.current).trim());
@@ -106,6 +112,15 @@ export default function useVoiceRecognition({ lang = 'pa-IN', wordLimit = 7, sou
         append: fragments.join(' '), interim, final: gotFinal, resultIndex: ev.resultIndex,
       })?.id || null;
       updateTranscript();
+      const segmentIndex = ev.results.length - 1;
+      const scope = `${streamId}:${epochRef.current}:${resetSequenceRef.current}`;
+      setObservation({
+        id: `${scope}:revision-${++observationSequenceRef.current}`,
+        scope, utteranceId: `${scope}:segment-${segmentIndex}`, segmentIndex,
+        hasChangedResult: segmentIndex >= ev.resultIndex && Boolean(ev.results[segmentIndex]?.[0]?.transcript?.trim()),
+        final: Boolean(ev.results[segmentIndex]?.isFinal),
+        at: typeof performance !== 'undefined' ? performance.now() : Date.now(),
+      });
 
       // Auto-stop strategy (only when wordLimitRef.current > 0):
       //   - Only consider stopping when a *final* result just landed.
@@ -174,7 +189,7 @@ export default function useVoiceRecognition({ lang = 'pa-IN', wordLimit = 7, sou
       try { rec.stop(); } catch { /* noop */ }
       recognitionRef.current = null;
     };
-  }, [Ctor, isSupported, lang, updateTranscript]);
+  }, [Ctor, isSupported, lang, streamId, updateTranscript]);
 
   const start = useCallback((testAudioTrack = null) => {
     if (!recognitionRef.current) return;
@@ -218,6 +233,7 @@ export default function useVoiceRecognition({ lang = 'pa-IN', wordLimit = 7, sou
     try { recognitionRef.current?.stop(); } catch { /* noop */ }
     setIsListening(false);
     setAutoStopped(false);
+    setObservation(null);
   }, []);
 
   const reset = useCallback(() => {
@@ -225,6 +241,8 @@ export default function useVoiceRecognition({ lang = 'pa-IN', wordLimit = 7, sou
     ignoreResultsBeforeRef.current = typeof performance !== 'undefined' ? performance.now() : 0;
     finalRef.current = '';
     interimRef.current = '';
+    resetSequenceRef.current += 1;
+    setObservation(null);
     setTranscript('');
     setLastFinal('');
     setAutoStopped(false);
@@ -243,7 +261,7 @@ export default function useVoiceRecognition({ lang = 'pa-IN', wordLimit = 7, sou
   const isUsingTestTrack = useCallback(() => Boolean(testAudioTrackRef.current), []);
 
   return {
-    isSupported, isListening, transcript, lastFinal, error, autoStopped,
+    isSupported, isListening, transcript, lastFinal, error, autoStopped, observation,
     inputEventId: inputEventIdRef.current,
     start, stop, reset, clearAutoStopped, setWordLimit, isUsingTestTrack,
   };

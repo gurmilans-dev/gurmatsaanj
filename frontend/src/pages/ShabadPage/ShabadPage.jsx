@@ -148,6 +148,7 @@ export default function ShabadPage() {
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
   const isKatha = searchParams.get('katha') === '1';
+  const routeVerseId = isKatha ? (searchParams.get('verse') || '') : '';
   const bundle = searchParams.get('bundle') || '';
   const isAnandSahibBundle = bundle === 'anand-sahib';
   const hasRouteLine = searchParams.has('line');
@@ -255,9 +256,12 @@ export default function ShabadPage() {
     loadCurrentShabad()
       .then((data) => {
         if (cancelled) return;
-        const smartInitialLine = hasRouteLine
-          ? routeLineIndex
-          : Math.max(0, getMainVerseIndex(data?.verses, data?.meta));
+        const matchedVerseIndex = routeVerseId
+          ? (data?.verses || []).findIndex(verse => String(verse.verseId) === routeVerseId)
+          : -1;
+        const smartInitialLine = matchedVerseIndex >= 0
+          ? matchedVerseIndex
+          : hasRouteLine ? routeLineIndex : Math.max(0, getMainVerseIndex(data?.verses, data?.meta));
         setShabad(data);
         setLineHint(smartInitialLine);
         if (data?.__offline) {
@@ -307,7 +311,7 @@ export default function ShabadPage() {
       cancelled = true;
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [id, isKatha, isAnandSahibBundle, hasRouteLine, routeLineIndex, setSelectedShabad, pushToast, pushShabadHistory, getCachedShabad]);
+  }, [id, isKatha, isAnandSahibBundle, hasRouteLine, routeLineIndex, routeVerseId, setSelectedShabad, pushToast, pushShabadHistory, getCachedShabad]);
 
   useEffect(() => {
     if (!isKatha || !shabad) {
@@ -317,8 +321,24 @@ export default function ShabadPage() {
 
     let cancelled = false;
 
-    const loadDirection = async (start, direction, count) => {
-      const out = [];
+    const previous = [];
+    const next = [];
+    const publish = () => {
+      if (cancelled) return;
+      const currentId = shabad?.meta?.shabadId || id;
+      const groups = [
+        ...previous.slice().reverse().map(item => buildKathaGroup(item, item?.meta?.shabadId)),
+        buildKathaGroup(shabad, currentId),
+        ...next.map(item => buildKathaGroup(item, item?.meta?.shabadId)),
+      ].filter((group, index, all) => group.id && group.verses.length > 0 &&
+        all.findIndex(item => String(item.id) === String(group.id)) === index);
+      setNearbyGroups(groups);
+    };
+
+    // The current passage is already loaded. Start tracking it immediately;
+    // each neighboring Shabad joins the reading-order window when ready.
+    publish();
+    const loadDirection = async (start, direction, count, out) => {
       let current = start;
       for (let i = 0; i < count; i += 1) {
         const nextId = current?.navigation?.[direction];
@@ -326,32 +346,18 @@ export default function ShabadPage() {
         try {
           const loadShabad = getCachedShabad || api.getShabad;
           const next = await loadShabad(nextId);
+          if (cancelled) return;
           out.push(next);
           current = next;
+          publish();
         } catch {
           break;
         }
       }
-      return out;
     };
 
-    Promise.all([
-      loadDirection(shabad, 'previous', 2),
-      loadDirection(shabad, 'next', 2),
-    ]).then(([previous, next]) => {
-      if (cancelled) return;
-      const currentId = shabad?.meta?.shabadId || id;
-      const groups = [
-        ...previous.reverse().map((item) => buildKathaGroup(item, item?.meta?.shabadId)),
-        buildKathaGroup(shabad, currentId),
-        ...next.map((item) => buildKathaGroup(item, item?.meta?.shabadId)),
-      ].filter((group, index, all) =>
-        group.id &&
-        group.verses.length > 0 &&
-        all.findIndex((item) => String(item.id) === String(group.id)) === index
-      );
-      setNearbyGroups(groups);
-    });
+    loadDirection(shabad, 'previous', 2, previous);
+    loadDirection(shabad, 'next', 2, next);
 
     return () => {
       cancelled = true;
@@ -402,6 +408,7 @@ export default function ShabadPage() {
     currentGroupId: currentShabadId,
     currentLineIndex: currentLineForTracking,
     onNavigate: handleNearbyNavigate,
+    recognitionObservation: pageVoice.observation,
     stayInCurrentGroup: kathaStayInCurrent,
     anchorLineIndex: manualLine,
     anchorVersion: manualAnchorVersion,

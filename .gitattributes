@@ -4,3 +4,8 @@ backend/src/services/banidb.service.js text eol=lf
 backend/tests/fixtures/shabad-search.cases.js text eol=lf
 backend/tests/fixtures/shabad-retrieval.cases.js text eol=lf
 backend/tests/fixtures/chaupai-recorded-search.json text eol=lf
+# Keep the Katha regression report's source and fixture hashes reproducible.
+frontend/src/hooks/useKathaLineTracking.js text eol=lf
+frontend/src/hooks/useVoiceRecognition.js text eol=lf
+frontend/src/utils/transliterateDevanagari.js text eol=lf
+frontend/test/fixtures/katha-tracking.cases.js text eol=lf

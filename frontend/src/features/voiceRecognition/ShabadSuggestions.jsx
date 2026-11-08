@@ -24,6 +24,22 @@ function isPreviousPhrase(suggestion, transcript) {
     voiceSearchText(suggestion.matchedTranscript) !== voiceSearchText(transcript);
 }
 
+function suggestionTarget(suggestion, sessionId, openAs, source) {
+  const shabadPath = `/shabad/${encodeURIComponent(suggestion.shabadId)}`;
+  if (sessionId !== 'katha') return shabadPath;
+
+  const params = new URLSearchParams({ katha: '1' });
+  const page = Number(suggestion.pageNo);
+  const openAng = openAs === 'ang' && Number.isInteger(page) && page > 0;
+  if (openAng) {
+    const angSource = source && source !== 'all' ? source : suggestion.sourceId;
+    if (angSource) params.set('source', angSource);
+    params.set('seed', suggestion.shabadId);
+  }
+  if (suggestion.verseId != null) params.set('verse', suggestion.verseId);
+  return `${openAng ? `/ang/${page}` : shabadPath}?${params}`;
+}
+
 const QueueIcon = () => (
   <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true">
     <path d="M3 4h7M3 8h7M3 12h5" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
@@ -84,6 +100,7 @@ function HighlightedText({ text, query, alignAgainst }) {
 
 const SuggestionItem = memo(function SuggestionItem({
   s,
+  target,
   previousPhrase,
   showTransliteration,
   showEnglish,
@@ -100,7 +117,7 @@ const SuggestionItem = memo(function SuggestionItem({
   return (
     <li className="suggestion-item card fade-up">
       <Link
-        to={`/shabad/${encodeURIComponent(s.shabadId)}`}
+        to={target}
         className="suggestion-link"
         onClick={onSelect}
       >
@@ -157,11 +174,10 @@ const SuggestionItem = memo(function SuggestionItem({
   );
 });
 
-export default function ShabadSuggestions({ suggestions, loading, error, transcript, sessionId = 'kirtan' }) {
+export default function ShabadSuggestions({ suggestions, loading, error, transcript, sessionId = 'kirtan', openAs = 'shabad', source }) {
   const { display, isShabadFavourite, toggleShabadFavourite, addToQueue, pushToast, openProjector, voice } = useApp();
-  // Selecting a suggestion is a user gesture — open the projector window
-  // synchronously so the popup blocker accepts it. The Link continues to
-  // navigate after this returns.
+  // End search recognition before the reader takes over. The shared projector
+  // helper keeps an already-open output ready while the Link navigates.
   const handleSelect = () => {
     voice.stop?.();
     voice.reset?.();
@@ -231,6 +247,7 @@ export default function ShabadSuggestions({ suggestions, loading, error, transcr
           <SuggestionItem
             key={`${s.shabadId}-${s.verseId ?? s.lineNo ?? index}`}
             s={s}
+            target={suggestionTarget(s, sessionId, openAs, source)}
             previousPhrase={isPreviousPhrase(s, transcript)}
             showTransliteration={display.showTransliteration}
             showEnglish={display.showEnglish}

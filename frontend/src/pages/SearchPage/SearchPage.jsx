@@ -837,6 +837,8 @@ export default function SearchPage({ experience = 'kirtan' }) {
               error={voice.isListening ? liveMatching.error : null}
               transcript={voice.isListening ? voice.transcript : lastVoiceTranscript}
               sessionId={isKatha ? 'katha' : 'kirtan'}
+              openAs={isKatha ? openAs : 'shabad'}
+              source={filters.source || undefined}
             />
 
           ) : isMeaning && semanticPhase !== 'ready' ? (

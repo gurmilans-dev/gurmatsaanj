@@ -1,0 +1,562 @@
+{
+  "kind": "constructed-katha-tracking",
+  "createdAt": "2026-11-08T21:58:46.625Z",
+  "limitations": "Constructed text/verse and React-timer contracts. No audio, ASR accuracy, real-time latency, or production false-switch rate measured.",
+  "fixturesSha256": "c117afb9d5a0db6952bdff27a9ad06d3eda7c6e084842d4cd8875a1bfe12fbe2",
+  "trackingSourceSha256": "beb228778b387f04e87b288df4667aeb9c992a7ed5ac65eec130e9157a0c1bc9",
+  "normalizationSourceSha256": "0160385b7b01a5e4ae527522204f5a116ddcb57337ff931ebbfd972f62fb147f",
+  "recognitionSourceSha256": "ea4dcf3d38517c0366a878a3bdb4d890200b01a91c7973a9e05a09a02eac3140",
+  "summary": {
+    "cases": 20,
+    "casesPassed": 20,
+    "steps": 23,
+    "stepsPassed": 23
+  },
+  "observations": [
+    {
+      "id": "gurmukhi-next",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+          "expected": {
+            "displayedLine": 1,
+            "tracked": true,
+            "navigation": null
+          },
+          "actual": {
+            "displayedLine": 1,
+            "tracked": true,
+            "confidence": 100,
+            "status": "tracked",
+            "reason": "accepted",
+            "navigation": null
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "devanagari-next",
+      "passed": true,
+      "steps": [
+        {
+          "text": "सतिगुर की बाणी सति सरूपु है",
+          "expected": {
+            "displayedLine": 1,
+            "tracked": true,
+            "navigation": null
+          },
+          "actual": {
+            "displayedLine": 1,
+            "tracked": true,
+            "confidence": 100,
+            "status": "tracked",
+            "reason": "accepted",
+            "navigation": null
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "mixed-script-next",
+      "passed": true,
+      "steps": [
+        {
+          "text": "सतिगुर की ਬਾਣੀ सति सरूपु है",
+          "expected": {
+            "displayedLine": 1,
+            "tracked": true,
+            "navigation": null
+          },
+          "actual": {
+            "displayedLine": 1,
+            "tracked": true,
+            "confidence": 100,
+            "status": "tracked",
+            "reason": "accepted",
+            "navigation": null
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "roman-next",
+      "passed": true,
+      "steps": [
+        {
+          "text": "satgur kee banee sat saroop hai",
+          "expected": {
+            "displayedLine": 1,
+            "tracked": true,
+            "navigation": null
+          },
+          "actual": {
+            "displayedLine": 1,
+            "tracked": true,
+            "confidence": 100,
+            "status": "tracked",
+            "reason": "accepted",
+            "navigation": null
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "matra-drift-next",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਸਤਗੁਰ ਕੀ ਬਾਣੀ ਸਤ ਸਰੂਪ ਹੈ",
+          "expected": {
+            "displayedLine": 1,
+            "tracked": true,
+            "navigation": null
+          },
+          "actual": {
+            "displayedLine": 1,
+            "tracked": true,
+            "confidence": 100,
+            "status": "tracked",
+            "reason": "accepted",
+            "navigation": null
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "current-verse",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "displayedLine": 0,
+            "tracked": true,
+            "navigation": null
+          },
+          "actual": {
+            "displayedLine": 0,
+            "tracked": true,
+            "confidence": 100,
+            "status": "tracked",
+            "reason": "accepted",
+            "navigation": null
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "return-to-opening",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "displayedLine": 0,
+            "tracked": true,
+            "navigation": null
+          },
+          "actual": {
+            "displayedLine": 0,
+            "tracked": true,
+            "confidence": 100,
+            "status": "tracked",
+            "reason": "accepted",
+            "navigation": null
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "rahao-line",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਹਰਿ ਕਾ ਨਾਮੁ ਸਦਾ ਸੁਖਦਾਈ ॥ ਰਹਾਉ ॥",
+          "expected": {
+            "displayedLine": 2,
+            "tracked": true,
+            "navigation": null
+          },
+          "actual": {
+            "displayedLine": 2,
+            "tracked": true,
+            "confidence": 100,
+            "status": "tracked",
+            "reason": "accepted",
+            "navigation": null
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "single-word-hold",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਸਤਿਗੁਰ",
+          "expected": {
+            "displayedLine": 0,
+            "tracked": false,
+            "navigation": null
+          },
+          "actual": {
+            "displayedLine": 0,
+            "tracked": false,
+            "confidence": 100,
+            "status": "no-match",
+            "reason": "transcript-too-short",
+            "navigation": null
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "silence-hold",
+      "passed": true,
+      "steps": [
+        {
+          "text": "",
+          "expected": {
+            "displayedLine": 0,
+            "tracked": false,
+            "navigation": null
+          },
+          "actual": {
+            "displayedLine": 0,
+            "tracked": false,
+            "confidence": 0,
+            "status": "listening",
+            "reason": null,
+            "navigation": null
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "jaap-and-fillers-hold",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਜੀ ਹਾਂ ਵਾਹਿਗੁਰੂ",
+          "expected": {
+            "displayedLine": 0,
+            "tracked": false,
+            "navigation": null
+          },
+          "actual": {
+            "displayedLine": 0,
+            "tracked": false,
+            "confidence": 20,
+            "status": "no-match",
+            "reason": "low-information-transcript",
+            "navigation": null
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "commentary-hold",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਅੱਜ ਅਸੀਂ ਆਪਣੇ ਘਰ ਦੀਆਂ ਗੱਲਾਂ ਬਾਰੇ ਸਮਝ ਰਹੇ ਹਾਂ",
+          "expected": {
+            "displayedLine": 0,
+            "tracked": false,
+            "navigation": null
+          },
+          "actual": {
+            "displayedLine": 0,
+            "tracked": false,
+            "confidence": 20,
+            "status": "no-match",
+            "reason": "low-information-transcript",
+            "navigation": null
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "old-quote-before-new-commentary",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ ਫਿਰ ਅਸੀਂ ਆਪਣੇ ਘਰ ਦੀਆਂ ਗੱਲਾਂ ਬਾਰੇ ਸਮਝ ਰਹੇ ਹਾਂ",
+          "expected": {
+            "displayedLine": 0,
+            "tracked": false,
+            "navigation": null
+          },
+          "actual": {
+            "displayedLine": 0,
+            "tracked": false,
+            "confidence": 20,
+            "status": "no-match",
+            "reason": "low-information-transcript",
+            "navigation": null
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "next-ang-boundary",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+          "expected": {
+            "displayedLine": 0,
+            "tracked": true,
+            "navigation": {
+              "groupId": "ang-11",
+              "lineIndex": 0
+            }
+          },
+          "actual": {
+            "displayedLine": 0,
+            "tracked": true,
+            "confidence": 100,
+            "status": "tracked",
+            "reason": "accepted",
+            "navigation": {
+              "groupId": "ang-11",
+              "lineIndex": 0
+            }
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "previous-ang-boundary",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "displayedLine": 0,
+            "tracked": true,
+            "navigation": {
+              "groupId": "ang-10",
+              "lineIndex": 0
+            }
+          },
+          "actual": {
+            "displayedLine": 0,
+            "tracked": true,
+            "confidence": 100,
+            "status": "tracked",
+            "reason": "accepted",
+            "navigation": {
+              "groupId": "ang-10",
+              "lineIndex": 0
+            }
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "stay-in-current-ang",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+          "expected": {
+            "displayedLine": 0,
+            "navigation": null
+          },
+          "actual": {
+            "displayedLine": 0,
+            "tracked": true,
+            "confidence": 49,
+            "status": "tracked",
+            "reason": "accepted",
+            "navigation": null
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "one-observation-cannot-confirm-itself",
+      "passed": true,
+      "steps": [
+        {
+          "text": "random strange another blue clever dark",
+          "expected": {
+            "displayedLine": 2,
+            "tracked": false,
+            "navigation": null
+          },
+          "actual": {
+            "displayedLine": 2,
+            "tracked": false,
+            "confidence": 91,
+            "status": "listening",
+            "reason": "far-match-needs-confirmation",
+            "navigation": null
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "same-text-rerender-is-not-confirmation",
+      "passed": true,
+      "steps": [
+        {
+          "text": "random strange another blue clever dark",
+          "expected": {
+            "displayedLine": 2,
+            "tracked": false,
+            "navigation": null
+          },
+          "actual": {
+            "displayedLine": 2,
+            "tracked": false,
+            "confidence": 91,
+            "status": "listening",
+            "reason": "far-match-needs-confirmation",
+            "navigation": null
+          },
+          "passed": true
+        },
+        {
+          "text": "random strange another blue clever dark",
+          "expected": {
+            "displayedLine": 2,
+            "tracked": false,
+            "navigation": null
+          },
+          "actual": {
+            "displayedLine": 2,
+            "tracked": false,
+            "confidence": 91,
+            "status": "listening",
+            "reason": "far-match-needs-confirmation",
+            "navigation": null
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "punctuation-revision-is-not-confirmation",
+      "passed": true,
+      "steps": [
+        {
+          "text": "random strange another blue clever dark",
+          "expected": {
+            "displayedLine": 2,
+            "tracked": false,
+            "navigation": null
+          },
+          "actual": {
+            "displayedLine": 2,
+            "tracked": false,
+            "confidence": 91,
+            "status": "listening",
+            "reason": "far-match-needs-confirmation",
+            "navigation": null
+          },
+          "passed": true
+        },
+        {
+          "text": "random strange another blue clever dark.",
+          "expected": {
+            "displayedLine": 2,
+            "tracked": false,
+            "navigation": null
+          },
+          "actual": {
+            "displayedLine": 2,
+            "tracked": false,
+            "confidence": 91,
+            "status": "listening",
+            "reason": "far-match-needs-confirmation",
+            "navigation": null
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "distinct-recognized-text-can-confirm",
+      "passed": true,
+      "steps": [
+        {
+          "text": "random strange another blue clever dark",
+          "expected": {
+            "displayedLine": 2,
+            "tracked": false,
+            "navigation": null
+          },
+          "actual": {
+            "displayedLine": 2,
+            "tracked": false,
+            "confidence": 91,
+            "status": "listening",
+            "reason": "far-match-needs-confirmation",
+            "navigation": null
+          },
+          "passed": true
+        },
+        {
+          "text": "regular strange another blue clever dark",
+          "expected": {
+            "displayedLine": 6,
+            "tracked": true,
+            "navigation": null
+          },
+          "actual": {
+            "displayedLine": 6,
+            "tracked": true,
+            "confidence": 96,
+            "status": "tracked",
+            "reason": "far-confirmed",
+            "navigation": null
+          },
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "baselineTrackingSourceSha256": "81e56a5e7a3addff79a60ac1f2e0d539c2393683af82fe8462fb785ee4b757c4",
+    "before": {
+      "cases": 20,
+      "casesPassed": 14,
+      "steps": 23,
+      "stepsPassed": 15
+    },
+    "after": {
+      "cases": 20,
+      "casesPassed": 20,
+      "steps": 23,
+      "stepsPassed": 23
+    },
+    "changedCases": [
+      "devanagari-next",
+      "mixed-script-next",
+      "one-observation-cannot-confirm-itself",
+      "same-text-rerender-is-not-confirmation",
+      "punctuation-revision-is-not-confirmation",
+      "distinct-recognized-text-can-confirm"
+    ]
+  }
+}

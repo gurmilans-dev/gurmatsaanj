@@ -7,6 +7,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { isRecording, recordDecision, recordEvent, recordVerses } from '../utils/sessionRecorder';
 import { positionFor } from '../utils/recognitionTrace';
+import { transliterateDevanagari } from '../utils/transliterateDevanagari';
 
 const NAV_COOLDOWN_MS = 80;
 const NO_MATCH_DISPLAY_MS = 2200;
@@ -58,7 +59,7 @@ function debugKatha(...args) {
 }
 
 function cleanText(text) {
-  return String(text || '')
+  return transliterateDevanagari(text)
     .toLowerCase()
     .replace(/[^\u0A00-\u0A7Fa-z0-9\s]/gi, ' ')
     .replace(/\s+/g, ' ')
@@ -96,7 +97,7 @@ function initialsFromWords(list) {
 }
 
 function queryInfo(text) {
-  const isGurmukhi = GURMUKHI_RE.test(text);
+  const isGurmukhi = GURMUKHI_RE.test(cleanText(text));
   const rawWords = isGurmukhi ? looseWords(text) : words(text);
   const usefulWords = meaningfulWords(rawWords);
   return {
@@ -598,6 +599,7 @@ export default function useKathaLineTracking({
   anchorLineIndex = null,
   anchorVersion = 0,
   inputEventId = null,
+  recognitionObservation = null,
   // Speech recognition updates only a few times a second, so polling the
   // matcher every 25ms was mostly redundant work. ~55ms stays well below
   // perceptible lag while roughly halving the matching CPU. The unchanged-tail
@@ -623,6 +625,8 @@ export default function useKathaLineTracking({
   const statusRef = useRef(status);
   const pendingCommitRef = useRef(null);
   const farConfirmRef = useRef(null);
+  const evidenceKeyRef = useRef('');
+  const evidenceScopeRef = useRef('text');
   const commitTimerRef = useRef(null);
   const committedRef = useRef({
     key: `${currentGroupId ?? ''}:${currentLineIndex >= 0 ? currentLineIndex : -1}`,
@@ -666,6 +670,7 @@ export default function useKathaLineTracking({
     const key = targetKey(meta);
     const previous = committedRef.current || {};
     const sameTarget = previous.key === key;
+    clearFarConfirmation();
 
     if (noMatchTimerRef.current) {
       clearTimeout(noMatchTimerRef.current);
@@ -880,13 +885,20 @@ export default function useKathaLineTracking({
       const now = Date.now();
       if (
         previous?.key === key &&
+        previous.evidenceScope === evidenceScopeRef.current &&
+        previous.evidenceKey !== evidenceKeyRef.current &&
         now - Number(previous.ts || 0) <= FAR_CONFIRM_WINDOW_MS &&
         gateScore >= FAR_CONFIRM_SCORE
       ) {
         clearFarConfirmation();
         return { ok: true, reason: 'far-confirmed', detail };
       }
-      farConfirmRef.current = { key, score: gateScore, ts: now };
+      // Native segment identity keeps interim/final revisions as one piece of
+      // evidence. Text-only callers use normalized words. Neither rerenders
+      // nor another candidate window can confirm itself or renew its TTL.
+      if (previous?.key !== key || previous.evidenceScope !== evidenceScopeRef.current || previous.evidenceKey !== evidenceKeyRef.current) {
+        farConfirmRef.current = { key, evidenceScope: evidenceScopeRef.current, evidenceKey: evidenceKeyRef.current, score: gateScore, ts: now };
+      }
       return { ok: false, reason: 'far-match-needs-confirmation', detail };
     }
 
@@ -1033,6 +1045,15 @@ export default function useKathaLineTracking({
       return undefined;
     }
     const text = String(transcript || '').trim();
+    if (recognitionObservation?.hasChangedResult === false) {
+      // Removing/emptying an interim hypothesis does not make finalized words
+      // a new observation, and withdraws pending evidence from that hypothesis.
+      clearPendingCommit();
+      clearFarConfirmation();
+      setTracked(false);
+      setStatus('listening');
+      return undefined;
+    }
     if (text.length < 2) {
       setStatus('listening');
       setSearchingWide(false);
@@ -1052,13 +1073,16 @@ export default function useKathaLineTracking({
       const longTail = tailWords(latest, 6);
       const tailKey = `${fastTail}|${shortTail}|${longTail}`;
       if (!fastTail && !shortTail && !longTail) return;
+      evidenceScopeRef.current = recognitionObservation?.scope || 'text';
+      evidenceKeyRef.current = recognitionObservation?.utteranceId || queryInfo(longTail).normalized;
+      const inputKey = `${recognitionObservation?.id || ''}|${tailKey}`;
       // Re-evaluate repeated tails often enough for adjacent-line movement
       // while avoiding churn when recognition keeps sending the same words.
-      if (tailKey === lastTailRef.current && Date.now() - lastTailAtRef.current < 90) {
+      if (inputKey === lastTailRef.current && Date.now() - lastTailAtRef.current < 90) {
         if (statusRef.current === 'matching' || statusRef.current === 'searching') setStatus('listening');
         return;
       }
-      lastTailRef.current = tailKey;
+      lastTailRef.current = inputKey;
       lastTailAtRef.current = Date.now();
 
       const myId = ++reqIdRef.current;
@@ -1199,6 +1223,7 @@ export default function useKathaLineTracking({
   }, [
     active,
     transcript,
+    recognitionObservation,
     flat,
     matchContext,
     groups,
