@@ -126,12 +126,13 @@ describe('Katha independent navigation watcher and lifecycle', () => {
     hook = renderHook(useKathaLineTracking, { active: true, transcript: 'ਇਸ ਦਾ ਅਰਥ ਸਮਝੋ',
       recognitionObservation: observation('ਇਸ ਦਾ ਅਰਥ ਸਮਝੋ', 'explain'), groups, currentGroupId: 'current', currentLineIndex: 0 });
     await flushPromises();
-    hook.rerender({ transcript: 'ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ', recognitionObservation: observation('ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ', 'part-1') });
+    hook.rerender({ transcript: 'ਸਤਿਗੁਰ ਕੀ', recognitionObservation: observation('ਸਤਿਗੁਰ ਕੀ', 'part-1') });
     await flushPromises();
+    await act(async () => { await vi.advanceTimersByTimeAsync(60); });
     expect(hook.result.speechActivity.pending).toBeTruthy();
     hook.rerender({ recognitionObservation: observation('', 'withdrawal', { hasChangedResult: false }) });
     expect(hook.result.speechActivity.pending).toBeNull();
-    hook.rerender({ transcript: 'ਸਤਿ ਸਰੂਪੁ ਹੈ', recognitionObservation: observation('ਸਤਿ ਸਰੂਪੁ ਹੈ', 'part-2') });
+    hook.rerender({ transcript: 'ਬਾਣੀ ਸਤਿ', recognitionObservation: observation('ਬਾਣੀ ਸਤਿ', 'part-2') });
     await act(async () => { await vi.advanceTimersByTimeAsync(100); });
     expect(hook.result.speechActivity.allowMatch).toBe(false);
     expect(hook.result.lineIndex).toBe(-1);

@@ -80,10 +80,10 @@ function alignment(query, index, current) {
 }
 
 export function createKathaSpeechContext() {
-  return { mode: 'listening', reason: 'waiting-for-speech', allowMatch: false, revisionId: null, matchText: '' };
+  return { mode: 'listening', reason: 'waiting-for-speech', allowMatch: false, revisionId: null, matchText: '', holdForExplanation: false };
 }
 
-export function assessKathaSpeech(previous, observation, index, current) {
+export function assessKathaSpeech(previous, observation, index, current, evidence = null) {
   // Older text-only callers retain the established tracker. Production Katha
   // receives native segment text, rather than the accumulated session transcript.
   if (typeof observation?.text !== 'string') return null;
@@ -95,9 +95,21 @@ export function assessKathaSpeech(previous, observation, index, current) {
   const now = observation.at ?? Date.now();
   const base = { ...previous, revisionId, segmentKey, matchText: '', allowMatch: false, pending: null };
   if (observation.hasChangedResult === false || !query.length) return { ...base, explanationAnchor: null, reason: 'no-new-speech' };
-  let quote = alignment(query, index, current);
   const explanationCue = lastCue(text, EXPLANATION);
   const readingCue = lastCue(text, READING);
+  // Let the original fuzzy matcher follow fresh speech before demanding a
+  // second, nearly exact alignment. ASR errors and short native segments are
+  // normal. This path never lowers the matcher's existing movement gates.
+  if (evidence?.accepted && explanationCue < 0 && evidence.overlap >= 60) {
+    const freshEnough = evidence.nativeWords >= 2 || (evidence.nativeWords >= 1 && evidence.exact >= 82 && evidence.matchWords >= 2);
+    const resumeEnough = !previous.holdForExplanation || (query.length >= 3 && evidence.nativeWords >= 2 && evidence.overlap >= 75);
+    const script = query.some(token => /[\u0A00-\u0A7F]/.test(token.key)) ? 'g' : 'r';
+    const vocabularyCoverage = query.filter(token => index.some(row => row[script].some(key => similar(token.key, key)))).length / query.length;
+    if (freshEnough && resumeEnough && vocabularyCoverage >= 0.6) {
+      return { ...base, mode: 'reciting', reason: 'matcher-recitation', allowMatch: true, holdForExplanation: false, explanationAnchor: null };
+    }
+  }
+  let quote = alignment(query, index, current);
   // Browsers may finalize one Pangti in several short result segments. Join
   // only canonical fragments from distinct segments in the same recent scope.
   const pending = previous.pending;
@@ -117,14 +129,14 @@ export function assessKathaSpeech(previous, observation, index, current) {
   // One browser result can contain the reading followed immediately by its
   // explanation. Recover a complete leading quotation before holding it.
   // Explanatory framing BEFORE a quotation never takes this path.
-  if (coverage < 0.8 && query.length >= 7) {
+  if (coverage < 0.8 && query.length >= 7 && alignment(query.slice(0, 3), index, current).matchedWords === 3) {
     for (let size = Math.min(24, query.length - 3); size >= 4; size--) {
       const prefix = query.slice(0, size);
       const leading = alignment(prefix, index, current);
       const prefixLength = prefix.map(token => token.key).join(' ').length;
       if (leading.matchedWords === size && leading.targetWords / leading.lineWords >= 0.8 &&
         (explanationCue > prefixLength || (explanationCue < 0 && query.length - size >= 4))) {
-        return { ...result, mode: 'explaining', reason: 'recitation-then-explanation', allowMatch: true,
+        return { ...result, mode: 'explaining', reason: 'recitation-then-explanation', allowMatch: true, holdForExplanation: true,
           matchText: prefix.map(token => token.raw).join(' '), pending: null, explanationAnchor: null };
       }
     }
@@ -136,7 +148,7 @@ export function assessKathaSpeech(previous, observation, index, current) {
     quote.targetWords / quote.lineWords >= 0.8;
   // A cue within a canonical-only quotation is not explanatory framing.
   if (explanationCue >= 0 && explanationCue >= readingCue && coverage < 1 && !newWholeQuote) {
-    return { ...result, mode: 'explaining', reason: 'explanation-cue', explanationAnchor: quote.matchedWords === 0
+    return { ...result, mode: 'explaining', reason: 'explanation-cue', holdForExplanation: true, explanationAnchor: quote.matchedWords === 0
       ? { segmentKey, keys: query.map(token => token.key) } : anchor };
   }
   const minWords = previous.mode === 'explaining' ? 4 : 3;
@@ -146,9 +158,9 @@ export function assessKathaSpeech(previous, observation, index, current) {
     quote.groupId === String(current.groupId) && Math.abs(quote.lineIndex - current.lineIndex) <= 1;
   if (clearQuote || adjacentFragment) {
     return { ...result, mode: 'reciting', reason: previous.mode === 'explaining' ? 'recitation-resumed' : 'canonical-recitation',
-      explanationAnchor: null, allowMatch: true, matchText: query.slice(-quote.matchedWords).map(token => token.raw).join(' ') };
+      explanationAnchor: null, holdForExplanation: false, allowMatch: true, matchText: query.slice(-quote.matchedWords).map(token => token.raw).join(' ') };
   }
-  if (query.length - quote.matchedWords >= 4) return { ...result, mode: 'explaining', reason: 'speech-outside-canonical-text',
+  if (query.length - quote.matchedWords >= 4) return { ...result, mode: 'explaining', reason: 'speech-outside-canonical-text', holdForExplanation: false,
     explanationAnchor: quote.matchedWords === 0 ? { segmentKey, keys: query.map(token => token.key) } : anchor };
   return { ...result, pending: pure && quote.matchedWords >= 2 && observation.final ? {
     segmentKey, scope: observation.scope, at: now, tokens: query,

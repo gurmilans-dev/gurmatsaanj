@@ -1,5 +1,7 @@
 # Katha: recitazione e spiegazione automatiche — 9 novembre 2026
 
+Questo report fotografa il commit `f8c78aa`. Il filtro descritto qui ha poi mostrato una regressione sui frammenti rapidi e sulle trascrizioni imperfette: vedere la [correzione successiva](katha-responsiveness-fix-2026-11-09.md). I risultati costruiti qui riportati non dimostravano la reattività nell'uso reale.
+
 Il seguito di Katha ora considera il contesto del discorso prima di autorizzare un cambio di Pangti. Il comportamento si attiva con il normale microfono delle pagine Katha Shabad e Ang, senza scegliere modalità o premere un pulsante a ogni spiegazione.
 
 All'inizio del lavoro il repository era pulito: le modifiche precedenti erano già salvate nel commit `a79ba01`. Questa implementazione è salvata separatamente.

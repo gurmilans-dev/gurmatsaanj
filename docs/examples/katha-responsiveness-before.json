@@ -1,0 +1,487 @@
+{
+  "kind": "constructed-katha-responsiveness",
+  "limitations": "Constructed native interim events and virtual timers. Not microphone latency or real audio accuracy.",
+  "deadlineAfterEventMs": 60,
+  "observations": [
+    {
+      "id": "start-with-two-words",
+      "runs": [
+        {
+          "contextual": false,
+          "passed": true,
+          "steps": [
+            {
+              "text": "ਸਤਿਗੁਰ ਬਾਣੀ",
+              "expectedLine": 1,
+              "actualLine": 1,
+              "passed": true,
+              "reason": "accepted",
+              "speech": "waiting-for-speech"
+            }
+          ]
+        },
+        {
+          "contextual": true,
+          "passed": false,
+          "steps": [
+            {
+              "text": "ਸਤਿਗੁਰ ਬਾਣੀ",
+              "expectedLine": 1,
+              "actualLine": 0,
+              "passed": false,
+              "reason": "speech-insufficient-recitation-evidence",
+              "speech": "insufficient-recitation-evidence"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "back-two-lines-with-two-words",
+      "runs": [
+        {
+          "contextual": false,
+          "passed": true,
+          "steps": [
+            {
+              "text": "ਮੂਲੁ ਪਛਾਣੁ",
+              "expectedLine": 0,
+              "actualLine": 0,
+              "passed": true,
+              "reason": "accepted",
+              "speech": "waiting-for-speech"
+            }
+          ]
+        },
+        {
+          "contextual": true,
+          "passed": false,
+          "steps": [
+            {
+              "text": "ਮੂਲੁ ਪਛਾਣੁ",
+              "expectedLine": 0,
+              "actualLine": 2,
+              "passed": false,
+              "reason": "speech-insufficient-recitation-evidence",
+              "speech": "insufficient-recitation-evidence"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-two-words",
+      "runs": [
+        {
+          "contextual": false,
+          "passed": true,
+          "steps": [
+            {
+              "text": "ਨਾਮੁ ਸਦਾ",
+              "expectedLine": 2,
+              "actualLine": 2,
+              "passed": true,
+              "reason": "accepted",
+              "speech": "waiting-for-speech"
+            }
+          ]
+        },
+        {
+          "contextual": true,
+          "passed": false,
+          "steps": [
+            {
+              "text": "ਨਾਮੁ ਸਦਾ",
+              "expectedLine": 2,
+              "actualLine": 1,
+              "passed": false,
+              "reason": "speech-insufficient-recitation-evidence",
+              "speech": "insufficient-recitation-evidence"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rapid-forward-and-back",
+      "runs": [
+        {
+          "contextual": false,
+          "passed": true,
+          "steps": [
+            {
+              "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ",
+              "expectedLine": 1,
+              "actualLine": 1,
+              "passed": true,
+              "reason": "accepted",
+              "speech": "waiting-for-speech"
+            },
+            {
+              "text": "ਹਰਿ ਕਾ ਨਾਮੁ",
+              "expectedLine": 2,
+              "actualLine": 2,
+              "passed": true,
+              "reason": "accepted",
+              "speech": "waiting-for-speech"
+            },
+            {
+              "text": "ਸਤਿਗੁਰ ਬਾਣੀ",
+              "expectedLine": 1,
+              "actualLine": 1,
+              "passed": true,
+              "reason": "accepted",
+              "speech": "waiting-for-speech"
+            },
+            {
+              "text": "ਮੂਲੁ ਪਛਾਣੁ",
+              "expectedLine": 0,
+              "actualLine": 0,
+              "passed": true,
+              "reason": "accepted",
+              "speech": "waiting-for-speech"
+            }
+          ]
+        },
+        {
+          "contextual": true,
+          "passed": false,
+          "steps": [
+            {
+              "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ",
+              "expectedLine": 1,
+              "actualLine": 1,
+              "passed": true,
+              "reason": "accepted",
+              "speech": "canonical-recitation"
+            },
+            {
+              "text": "ਹਰਿ ਕਾ ਨਾਮੁ",
+              "expectedLine": 2,
+              "actualLine": 2,
+              "passed": true,
+              "reason": "accepted",
+              "speech": "canonical-recitation"
+            },
+            {
+              "text": "ਸਤਿਗੁਰ ਬਾਣੀ",
+              "expectedLine": 1,
+              "actualLine": 2,
+              "passed": false,
+              "reason": "speech-insufficient-recitation-evidence",
+              "speech": "insufficient-recitation-evidence"
+            },
+            {
+              "text": "ਮੂਲੁ ਪਛਾਣੁ",
+              "expectedLine": 0,
+              "actualLine": 2,
+              "passed": false,
+              "reason": "speech-insufficient-recitation-evidence",
+              "speech": "insufficient-recitation-evidence"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asr-error-at-end",
+      "runs": [
+        {
+          "contextual": false,
+          "passed": true,
+          "steps": [
+            {
+              "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਏ",
+              "expectedLine": 1,
+              "actualLine": 1,
+              "passed": true,
+              "reason": "accepted",
+              "speech": "waiting-for-speech"
+            }
+          ]
+        },
+        {
+          "contextual": true,
+          "passed": false,
+          "steps": [
+            {
+              "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਏ",
+              "expectedLine": 1,
+              "actualLine": 0,
+              "passed": false,
+              "reason": "speech-speech-outside-canonical-text",
+              "speech": "speech-outside-canonical-text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asr-error-in-middle",
+      "runs": [
+        {
+          "contextual": false,
+          "passed": true,
+          "steps": [
+            {
+              "text": "ਸਤਿਗੁਰ ਕੀ ਗੱਲ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+              "expectedLine": 1,
+              "actualLine": 1,
+              "passed": true,
+              "reason": "accepted",
+              "speech": "waiting-for-speech"
+            }
+          ]
+        },
+        {
+          "contextual": true,
+          "passed": false,
+          "steps": [
+            {
+              "text": "ਸਤਿਗੁਰ ਕੀ ਗੱਲ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+              "expectedLine": 1,
+              "actualLine": 0,
+              "passed": false,
+              "reason": "speech-insufficient-recitation-evidence",
+              "speech": "insufficient-recitation-evidence"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "old-opening-must-not-replace-new-tail",
+      "runs": [
+        {
+          "contextual": false,
+          "passed": true,
+          "steps": [
+            {
+              "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ ਸਤਿਗੁਰ ਕੀ ਗੱਲ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+              "expectedLine": 1,
+              "actualLine": 1,
+              "passed": true,
+              "reason": "accepted",
+              "speech": "waiting-for-speech"
+            }
+          ]
+        },
+        {
+          "contextual": true,
+          "passed": false,
+          "steps": [
+            {
+              "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ ਸਤਿਗੁਰ ਕੀ ਗੱਲ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+              "expectedLine": 1,
+              "actualLine": 0,
+              "passed": false,
+              "reason": "accepted",
+              "speech": "recitation-then-explanation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "single-word-native-segments",
+      "runs": [
+        {
+          "contextual": false,
+          "passed": true,
+          "steps": [
+            {
+              "text": "ਮਨ",
+              "expectedLine": null,
+              "actualLine": 1,
+              "passed": true,
+              "reason": "transcript-too-short",
+              "speech": "waiting-for-speech"
+            },
+            {
+              "text": "ਤੂੰ",
+              "expectedLine": null,
+              "actualLine": 1,
+              "passed": true,
+              "reason": "transcript-too-short",
+              "speech": "waiting-for-speech"
+            },
+            {
+              "text": "ਜੋਤਿ",
+              "expectedLine": 0,
+              "actualLine": 0,
+              "passed": true,
+              "reason": "accepted",
+              "speech": "waiting-for-speech"
+            }
+          ]
+        },
+        {
+          "contextual": true,
+          "passed": false,
+          "steps": [
+            {
+              "text": "ਮਨ",
+              "expectedLine": null,
+              "actualLine": 1,
+              "passed": true,
+              "reason": "speech-insufficient-recitation-evidence",
+              "speech": "insufficient-recitation-evidence"
+            },
+            {
+              "text": "ਤੂੰ",
+              "expectedLine": null,
+              "actualLine": 1,
+              "passed": true,
+              "reason": "speech-insufficient-recitation-evidence",
+              "speech": "insufficient-recitation-evidence"
+            },
+            {
+              "text": "ਜੋਤਿ",
+              "expectedLine": 0,
+              "actualLine": 1,
+              "passed": false,
+              "reason": "speech-insufficient-recitation-evidence",
+              "speech": "insufficient-recitation-evidence"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "interim-to-final-does-not-wait-for-final",
+      "runs": [
+        {
+          "contextual": false,
+          "passed": true,
+          "steps": [
+            {
+              "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ",
+              "expectedLine": 1,
+              "actualLine": 1,
+              "passed": true,
+              "reason": "accepted",
+              "speech": "waiting-for-speech"
+            },
+            {
+              "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ",
+              "expectedLine": 1,
+              "actualLine": 1,
+              "passed": true,
+              "reason": "accepted",
+              "speech": "waiting-for-speech"
+            }
+          ]
+        },
+        {
+          "contextual": true,
+          "passed": true,
+          "steps": [
+            {
+              "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ",
+              "expectedLine": 1,
+              "actualLine": 1,
+              "passed": true,
+              "reason": "accepted",
+              "speech": "canonical-recitation"
+            },
+            {
+              "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ",
+              "expectedLine": 1,
+              "actualLine": 1,
+              "passed": true,
+              "reason": "accepted",
+              "speech": "canonical-recitation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resume-three-clear-words-after-explanation",
+      "runs": [
+        {
+          "contextual": false,
+          "passed": true,
+          "steps": [
+            {
+              "text": "ਇਸ ਦਾ ਅਰਥ ਸਮਝੋ",
+              "expectedLine": 0,
+              "actualLine": 0,
+              "passed": true,
+              "reason": "low-information-transcript",
+              "speech": "waiting-for-speech"
+            },
+            {
+              "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ",
+              "expectedLine": 1,
+              "actualLine": 1,
+              "passed": true,
+              "reason": "accepted",
+              "speech": "waiting-for-speech"
+            }
+          ]
+        },
+        {
+          "contextual": true,
+          "passed": false,
+          "steps": [
+            {
+              "text": "ਇਸ ਦਾ ਅਰਥ ਸਮਝੋ",
+              "expectedLine": 0,
+              "actualLine": 0,
+              "passed": true,
+              "reason": "speech-explanation-cue",
+              "speech": "explanation-cue"
+            },
+            {
+              "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ",
+              "expectedLine": 1,
+              "actualLine": 0,
+              "passed": false,
+              "reason": "speech-waiting-for-clear-recitation",
+              "speech": "waiting-for-clear-recitation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "backward-with-recognition-drift",
+      "runs": [
+        {
+          "contextual": false,
+          "passed": true,
+          "steps": [
+            {
+              "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪ ਹੈ ਆਪਣਾ ਮੂਲ ਪਛਾਨ",
+              "expectedLine": 0,
+              "actualLine": 0,
+              "passed": true,
+              "reason": "accepted",
+              "speech": "waiting-for-speech"
+            }
+          ]
+        },
+        {
+          "contextual": true,
+          "passed": false,
+          "steps": [
+            {
+              "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪ ਹੈ ਆਪਣਾ ਮੂਲ ਪਛਾਨ",
+              "expectedLine": 0,
+              "actualLine": 2,
+              "passed": false,
+              "reason": "speech-speech-outside-canonical-text",
+              "speech": "speech-outside-canonical-text"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "cases": 11,
+    "compatibilityPassed": 11,
+    "contextualPassed": 1
+  }
+}

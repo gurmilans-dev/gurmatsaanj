@@ -589,6 +589,30 @@ function isAcceptedNearbyMatch(result) {
   );
 }
 
+function matchRecentTails(latest, effectiveContext, flat, currentGroupId, evaluateMatchQuality) {
+  const fastTail = tailWords(latest, 3);
+  const shortTail = tailWords(latest, 4);
+  const longTail = tailWords(latest, 6);
+  const primaryTail = shortTail || longTail || fastTail;
+  const core = coreNearbyContext(effectiveContext);
+  const nearby = expectedNearbyContext(effectiveContext);
+  let result = analyzeLocalMatch(fastTail || primaryTail, fastTail ? core : nearby, flat, currentGroupId, evaluateMatchQuality);
+  for (const tail of [primaryTail !== fastTail ? primaryTail : '', longTail !== shortTail ? longTail : '']) {
+    if (isAcceptedNearbyMatch(result) || !tail) continue;
+    const next = analyzeLocalMatch(tail, nearby, flat, currentGroupId, evaluateMatchQuality);
+    if (isAcceptedNearbyMatch(next) || Number(next.best?.score || 0) > Number(result.best?.score || 0)) result = next;
+  }
+  if (!isAcceptedNearbyMatch(result)) {
+    let wider = analyzeLocalMatch(primaryTail, effectiveContext, flat, currentGroupId, evaluateMatchQuality);
+    if (longTail && longTail !== shortTail) {
+      const longer = analyzeLocalMatch(longTail, effectiveContext, flat, currentGroupId, evaluateMatchQuality);
+      if (longer.nextTracked || Number(longer.best?.score || 0) > Number(wider.best?.score || 0)) wider = longer;
+    }
+    if (wider.nextTracked || Number(wider.best?.score || 0) > Number(result.best?.score || 0)) result = wider;
+  }
+  return result;
+}
+
 export default function useKathaLineTracking({
   active,
   transcript,
@@ -1079,27 +1103,7 @@ export default function useKathaLineTracking({
       if (inFlightRef.current) return;
       if (Date.now() < navCooldownUntilRef.current) return;
 
-      const speech = assessKathaSpeech(speechRef.current, recognitionObservation, speechIndex, {
-        groupId: currentGroupId, lineIndex: currentLineIndex,
-      });
-      if (speech && speech !== speechRef.current) {
-        speechRef.current = speech;
-        setSpeechActivity(speech);
-        recordEvent('tracker', () => ({ engine: 'katha', accepted: false, reason: `speech-${speech.reason}`, inputEventId }));
-      }
-      if (speech && !speech.allowMatch) {
-        reqIdRef.current += 1;
-        clearPendingCommit();
-        clearFarConfirmation();
-        if (noMatchTimerRef.current) { clearTimeout(noMatchTimerRef.current); noMatchTimerRef.current = null; }
-        setTracked(false);
-        setConfidence(0);
-        setSearchingWide(false);
-        setStatus(speech.mode === 'explaining' ? 'explaining' : 'listening');
-        setDebug({ state: 'held', reason: `speech-${speech.reason}`, transcript: recognitionObservation.text, speech });
-        return;
-      }
-      const latest = String(speech?.matchText || transcript || '').trim();
+      const latest = String(transcript || '').trim();
       if (latest.length < 2) return;
       // Try a tiny core-nearby tail first for fast current/next/previous
       // movement, then use richer tails when we need more context.
@@ -1126,57 +1130,40 @@ export default function useKathaLineTracking({
       setStatus('matching');
 
       try {
-        const primaryTail = shortTail || longTail || fastTail;
         const effectiveContext = stayInCurrentGroup
           ? currentGroupContext(matchContext, flat, currentGroupId)
           : matchContext;
-        const coreContext = coreNearbyContext(effectiveContext);
-        const nearbyContext = expectedNearbyContext(effectiveContext);
-        let result = fastTail
-          ? analyzeLocalMatch(fastTail, coreContext, flat, currentGroupId, evaluateMatchQuality)
-          : analyzeLocalMatch(primaryTail, nearbyContext, flat, currentGroupId, evaluateMatchQuality);
-
-        if (!isAcceptedNearbyMatch(result) && primaryTail && primaryTail !== fastTail) {
-          const nearbyResult = analyzeLocalMatch(primaryTail, nearbyContext, flat, currentGroupId, evaluateMatchQuality);
-          if (
-            isAcceptedNearbyMatch(nearbyResult) ||
-            Number(nearbyResult.best?.score || 0) > Number(result.best?.score || 0)
-          ) {
-            result = nearbyResult;
-          }
+        // Retrieve/score newest words first, using the original fast path.
+        // Context may reject explanation, but cannot require exact spelling
+        // before the fuzzy matcher has had a chance to recognize a Pangti.
+        let result = matchRecentTails(latest, effectiveContext, flat, currentGroupId, evaluateMatchQuality);
+        const candidate = result.best?.candidate;
+        const native = candidate ? scoreCandidate(tailWords(recognitionObservation?.text, 6), candidate) : null;
+        const speech = assessKathaSpeech(speechRef.current, recognitionObservation, speechIndex, {
+          groupId: currentGroupId, lineIndex: currentLineIndex,
+        }, { accepted: result.nextTracked, overlap: native?.overlap || 0,
+          nativeWords: native?.queryWordCount || 0, exact: result.best?.exact || 0, matchWords: result.best?.queryWordCount || 0 });
+        if (speech && speech !== speechRef.current) {
+          speechRef.current = speech;
+          setSpeechActivity(speech);
+          recordEvent('tracker', () => ({ engine: 'katha', accepted: false, reason: `speech-${speech.reason}` }));
         }
-
-        if (!isAcceptedNearbyMatch(result) && longTail && longTail !== shortTail) {
-          const nearbyLongResult = analyzeLocalMatch(longTail, nearbyContext, flat, currentGroupId, evaluateMatchQuality);
-          if (
-            isAcceptedNearbyMatch(nearbyLongResult) ||
-            Number(nearbyLongResult.best?.score || 0) > Number(result.best?.score || 0)
-          ) {
-            result = nearbyLongResult;
-          }
+        if (speech && !speech.allowMatch) {
+          clearPendingCommit();
+          clearFarConfirmation();
+          if (noMatchTimerRef.current) { clearTimeout(noMatchTimerRef.current); noMatchTimerRef.current = null; }
+          setTracked(false);
+          setConfidence(0);
+          setStatus(speech.mode === 'explaining' ? 'explaining' : 'listening');
+          setDebug({ state: 'held', reason: `speech-${speech.reason}`, transcript: recognitionObservation.text, speech });
+          return;
         }
-
-        if (!isAcceptedNearbyMatch(result)) {
-          let widerResult = analyzeLocalMatch(primaryTail, effectiveContext, flat, currentGroupId, evaluateMatchQuality);
-          if (longTail && longTail !== shortTail) {
-            const longerResult = analyzeLocalMatch(longTail, effectiveContext, flat, currentGroupId, evaluateMatchQuality);
-            if (
-              longerResult.nextTracked ||
-              Number(longerResult.best?.score || 0) > Number(widerResult.best?.score || 0)
-            ) {
-              widerResult = longerResult;
-            }
-          }
-
-          if (
-            widerResult.nextTracked ||
-            Number(widerResult.best?.score || 0) > Number(result.best?.score || 0)
-          ) {
-            result = widerResult;
-          }
+        if (speech?.matchText && (!result.nextTracked || speech.reason === 'recitation-then-explanation')) {
+          result = matchRecentTails(speech.matchText, effectiveContext, flat, currentGroupId, evaluateMatchQuality);
         }
         if (myId !== reqIdRef.current) return;
 
+        const primaryTail = result.input;
         const { best, quality, nextTracked, target } = result;
         if (isRecording()) {
           for (const group of groups || []) recordVerses(group.id, group.verses);
