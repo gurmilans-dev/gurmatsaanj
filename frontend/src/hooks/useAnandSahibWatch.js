@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { matchLine } from '../utils/matchLine';
+import { assessKathaSpeech, buildKathaSpeechIndex, createKathaSpeechContext } from '../utils/kathaSpeechContext';
 
 /**
  * useAnandSahibWatch — an always-on listener for the 6-pauri Anand Sahib.
@@ -31,24 +32,33 @@ const ANAND_SIGNATURE = [
   { gurmukhi: 'ਅਨੰਦੁ ਭਇਆ ਮੇਰੀ ਮਾਏ ਸਤਿਗੁਰੂ ਮੈ ਪਾਇਆ' },
   { gurmukhi: 'anand bhaia meri maae satiguru mai paiaa' },
 ];
+const SPEECH_INDEX = buildKathaSpeechIndex([{ id: 'anand-watch', verses: [{
+  gurmukhi: ANAND_SIGNATURE[0].gurmukhi, transliteration: ANAND_SIGNATURE[1].gurmukhi,
+}] }]);
 
 const MIN_CONFIDENCE = 72;   // high bar — this is a navigation trigger
 const COOLDOWN_MS = 15000;   // don't re-fire for a while after a detection
 const TAIL_WORDS = 7;
 
-export default function useAnandSahibWatch({ active, transcript, currentShabadId, onDetect }) {
+export default function useAnandSahibWatch({ active, transcript, currentShabadId, onDetect, contextual = false, recognitionObservation = null }) {
   const cooldownUntilRef = useRef(0);
   const lastTailRef = useRef('');
   const onDetectRef = useRef(onDetect);
+  const speechRef = useRef(createKathaSpeechContext());
   useEffect(() => { onDetectRef.current = onDetect; }, [onDetect]);
 
   useEffect(() => {
-    if (!active) return;
+    if (!active) { speechRef.current = createKathaSpeechContext(); return; }
     // Already on the Anand Sahib bundle — nothing to do.
     if (String(currentShabadId || '') === ANAND_SAHIB_BUNDLE_ID) return;
     if (Date.now() < cooldownUntilRef.current) return;
 
-    const text = String(transcript || '').trim();
+    const speech = contextual ? assessKathaSpeech(speechRef.current, recognitionObservation, SPEECH_INDEX, { groupId: 'anand-watch', lineIndex: 0 }) : null;
+    if (speech) {
+      speechRef.current = speech;
+      if (!speech.allowMatch) return;
+    }
+    const text = String(speech?.matchText || transcript || '').trim();
     if (text.length < 4) return;
     const tail = text.split(/\s+/).slice(-TAIL_WORDS).join(' ');
     if (tail === lastTailRef.current) return;
@@ -59,5 +69,5 @@ export default function useAnandSahibWatch({ active, transcript, currentShabadId
       cooldownUntilRef.current = Date.now() + COOLDOWN_MS;
       onDetectRef.current?.();
     }
-  }, [active, transcript, currentShabadId]);
+  }, [active, transcript, currentShabadId, contextual, recognitionObservation]);
 }

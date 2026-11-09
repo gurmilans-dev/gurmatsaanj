@@ -112,6 +112,8 @@ export default function AngPage() {
   // Sahib starts while a full Ang is open.
   useAnandSahibWatch({
     active: pageVoice.isListening && !loading && !error,
+    contextual: isKatha,
+    recognitionObservation: pageVoice.observation,
     transcript: pageVoice.transcript,
     currentShabadId: '',
     onDetect: () => {
@@ -408,12 +410,13 @@ export default function AngPage() {
 
   const trackingStatusText = useMemo(() => {
     if (isManual) return pageVoice.isListening ? 'Line corrected - listening' : 'Line selected manually';
+    if (pageVoice.isListening && kathaTracking.speechActivity?.mode === 'explaining') return `Explaining - holding line ${activeIndex + 1}`;
     if (kathaTracking.tracked && activeIndex >= 0) return `Following mic - line ${activeIndex + 1}`;
     if (!pageVoice.isListening) return 'Mic off';
     if (kathaTracking.status === 'matching') return 'Listening - finding nearby line';
     if (kathaTracking.status === 'no-match') return 'Listening - no confident nearby match';
     return 'Listening';
-  }, [isManual, kathaTracking.status, kathaTracking.tracked, activeIndex, pageVoice.isListening]);
+  }, [isManual, kathaTracking.status, kathaTracking.tracked, kathaTracking.speechActivity?.mode, activeIndex, pageVoice.isListening]);
   const boundaryPreview = useMemo(() => {
     if (!isKatha || activeIndex < 0 || verseCount < 1 || nearby.length === 0) return null;
     const currentIndex = nearby.findIndex((group) => Number(group.ang) === angNo);
@@ -463,7 +466,7 @@ export default function AngPage() {
               <div className="shabad-meta-pills shabad-page-title-meta">
                 <span className="meta-pill meta-pill-muted">Full Ang</span>
                 {page.meta?.source && <span className="meta-pill meta-pill-muted">{page.meta.source}</span>}
-                <span className="meta-pill meta-pill-status meta-pill-status-on" aria-live="polite">
+                <span className={`meta-pill meta-pill-status ${kathaTracking.speechActivity?.mode === 'explaining' ? 'meta-pill-status-held' : 'meta-pill-status-on'}`} aria-live="polite">
                   <span className="meta-pill-dot" aria-hidden="true" />
                   <span>{trackingStatusText}</span>
                   {kathaTracking.tracked && !isManual && <ConfidenceBadge value={kathaTracking.confidence} compact />}

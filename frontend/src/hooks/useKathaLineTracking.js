@@ -8,6 +8,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { isRecording, recordDecision, recordEvent, recordVerses } from '../utils/sessionRecorder';
 import { positionFor } from '../utils/recognitionTrace';
 import { transliterateDevanagari } from '../utils/transliterateDevanagari';
+import { assessKathaSpeech, buildKathaSpeechIndex, createKathaSpeechContext } from '../utils/kathaSpeechContext';
 
 const NAV_COOLDOWN_MS = 80;
 const NO_MATCH_DISPLAY_MS = 2200;
@@ -612,6 +613,8 @@ export default function useKathaLineTracking({
   const [searchingWide, setSearchingWide] = useState(false);
   const [status, setStatus] = useState('idle');
   const [debug, setDebug] = useState(null);
+  const [speechActivity, setSpeechActivity] = useState(createKathaSpeechContext);
+  const speechRef = useRef(speechActivity);
 
   const reqIdRef = useRef(0);
   const lastRunRef = useRef(0);
@@ -638,6 +641,7 @@ export default function useKathaLineTracking({
   const prevAnchorVersionRef = useRef(anchorVersion);
 
   const flat = useMemo(() => makeFlat(groups), [groups]);
+  const speechIndex = useMemo(() => buildKathaSpeechIndex(groups), [groups]);
   const currentFlatIndex = useMemo(() => (
     findFlatIndex(flat, currentGroupId, currentLineIndex >= 0 ? currentLineIndex : 0)
   ), [flat, currentGroupId, currentLineIndex]);
@@ -655,6 +659,12 @@ export default function useKathaLineTracking({
 
   const clearFarConfirmation = () => {
     farConfirmRef.current = null;
+  };
+
+  const resetSpeechContext = () => {
+    if (speechRef.current.revisionId === null) return;
+    speechRef.current = createKathaSpeechContext();
+    setSpeechActivity(speechRef.current);
   };
 
   const targetKey = (meta) => `${meta?.groupId ?? ''}:${Number(meta?.localIndex ?? -1)}`;
@@ -960,6 +970,7 @@ export default function useKathaLineTracking({
       reqIdRef.current += 1;
       clearPendingCommit();
       clearFarConfirmation();
+      resetSpeechContext();
       if (noMatchTimerRef.current) {
         clearTimeout(noMatchTimerRef.current);
         noMatchTimerRef.current = null;
@@ -999,6 +1010,7 @@ export default function useKathaLineTracking({
     reqIdRef.current += 1;
     clearPendingCommit();
     clearFarConfirmation();
+    resetSpeechContext();
     lastTailRef.current = '';
     navCooldownUntilRef.current = Date.now() + 450;
     committedRef.current = {
@@ -1035,6 +1047,7 @@ export default function useKathaLineTracking({
       reqIdRef.current += 1;
       clearPendingCommit();
       clearFarConfirmation();
+      resetSpeechContext();
       if (noMatchTimerRef.current) {
         clearTimeout(noMatchTimerRef.current);
         noMatchTimerRef.current = null;
@@ -1050,8 +1063,10 @@ export default function useKathaLineTracking({
       // a new observation, and withdraws pending evidence from that hypothesis.
       clearPendingCommit();
       clearFarConfirmation();
+      const speech = assessKathaSpeech(speechRef.current, recognitionObservation, speechIndex, { groupId: currentGroupId, lineIndex: currentLineIndex });
+      if (speech && speech !== speechRef.current) { speechRef.current = speech; setSpeechActivity(speech); }
       setTracked(false);
-      setStatus('listening');
+      setStatus(speech?.mode === 'explaining' ? 'explaining' : 'listening');
       return undefined;
     }
     if (text.length < 2) {
@@ -1064,7 +1079,27 @@ export default function useKathaLineTracking({
       if (inFlightRef.current) return;
       if (Date.now() < navCooldownUntilRef.current) return;
 
-      const latest = String(transcript || '').trim();
+      const speech = assessKathaSpeech(speechRef.current, recognitionObservation, speechIndex, {
+        groupId: currentGroupId, lineIndex: currentLineIndex,
+      });
+      if (speech && speech !== speechRef.current) {
+        speechRef.current = speech;
+        setSpeechActivity(speech);
+        recordEvent('tracker', () => ({ engine: 'katha', accepted: false, reason: `speech-${speech.reason}`, inputEventId }));
+      }
+      if (speech && !speech.allowMatch) {
+        reqIdRef.current += 1;
+        clearPendingCommit();
+        clearFarConfirmation();
+        if (noMatchTimerRef.current) { clearTimeout(noMatchTimerRef.current); noMatchTimerRef.current = null; }
+        setTracked(false);
+        setConfidence(0);
+        setSearchingWide(false);
+        setStatus(speech.mode === 'explaining' ? 'explaining' : 'listening');
+        setDebug({ state: 'held', reason: `speech-${speech.reason}`, transcript: recognitionObservation.text, speech });
+        return;
+      }
+      const latest = String(speech?.matchText || transcript || '').trim();
       if (latest.length < 2) return;
       // Try a tiny core-nearby tail first for fast current/next/previous
       // movement, then use richer tails when we need more context.
@@ -1164,6 +1199,7 @@ export default function useKathaLineTracking({
           debugKatha('accepted', quality.detail);
           setDebug({
             state: 'accepted',
+            speech,
             reason: quality.reason,
             transcript: primaryTail,
             ...(quality.detail || {}),
@@ -1180,6 +1216,7 @@ export default function useKathaLineTracking({
         if (best?.candidate?.meta) {
           setDebug({
             state: 'rejected',
+            speech,
             reason: quality.reason,
             transcript: primaryTail,
             ...(quality.detail || {}),
@@ -1191,6 +1228,7 @@ export default function useKathaLineTracking({
         } else {
           setDebug({
             state: 'rejected',
+            speech,
             reason: quality.reason || 'no-candidate',
             transcript: primaryTail,
           });
@@ -1224,6 +1262,7 @@ export default function useKathaLineTracking({
     active,
     transcript,
     recognitionObservation,
+    speechIndex,
     flat,
     matchContext,
     groups,
@@ -1233,5 +1272,5 @@ export default function useKathaLineTracking({
     stayInCurrentGroup,
   ]);
 
-  return { lineIndex, confidence, tracked, searchingWide, status, debug };
+  return { lineIndex, confidence, tracked, searchingWide, status, debug, speechActivity };
 }

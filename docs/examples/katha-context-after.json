@@ -1,0 +1,1545 @@
+{
+  "kind": "constructed-katha-context",
+  "createdAt": "2026-11-09T19:36:32.490Z",
+  "limitations": "Constructed transcript segments with synthetic verse IDs. No audio, ASR accuracy, real latency or real-world intent accuracy measured.",
+  "fixturesSha256": "c4e4ee45253905895cdbb220812f19ced171363603720e2dfceb7439115fb4c4",
+  "trackingSourceSha256": "6094f173271f9ebbf671b8845c45ee1c1294d6aa6baa78080829c79bf809bb8f",
+  "recognitionSourceSha256": "3ac08b26360c2385e20521d1494138820cfd194b961a4cde9e0544bf01f89441",
+  "contextSourceSha256": "496b3efd72db19d2b6aaad2f68d39a8e99c90c8f3d2948a99099460b7608792c",
+  "watcherSourceSha256": "b6c3871d8f966937013b6c7f597bd85412ccfa252b0c486c24c44fee6ba95092",
+  "summary": {
+    "cases": 25,
+    "casesPassed": 25,
+    "steps": 85,
+    "stepsPassed": 85,
+    "phaseStepsPassed": 85
+  },
+  "observations": [
+    {
+      "id": "punjabi-explanation-with-full-quote",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਇਸ ਦਾ ਅਰਥ ਹੈ ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-explanation-cue"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+          "expected": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        }
+      ]
+    },
+    {
+      "id": "hindi-explanation-with-full-quote",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "इसका मतलब है सतिगुर की बाणी सति सरूपु है",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-explanation-cue"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "सतिगुर की बाणी सति सरूपु है",
+          "expected": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        }
+      ]
+    },
+    {
+      "id": "roman-explanation-with-full-quote",
+      "passed": true,
+      "steps": [
+        {
+          "text": "man toon jot saroop hai aapanaa mool pachhaan",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "is da matlab hai satgur kee banee sat saroop hai",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-explanation-cue"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "satgur kee banee sat saroop hai",
+          "expected": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        }
+      ]
+    },
+    {
+      "id": "english-explanation-with-full-quote",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "this means ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-explanation-cue"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+          "expected": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        }
+      ]
+    },
+    {
+      "id": "explanation-ends-in-short-quote",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਇਸ ਦਾ ਭਾਵ ਹੈ ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-explanation-cue"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+          "expected": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        }
+      ]
+    },
+    {
+      "id": "implicit-explanation-with-short-quote",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਅਸੀਂ ਆਪਣੇ ਘਰ ਪਰਿਵਾਰ ਵਿੱਚ ਇਹ ਗੱਲ ਯਾਦ ਰੱਖੀਏ ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-speech-outside-canonical-text"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+          "expected": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        }
+      ]
+    },
+    {
+      "id": "same-segment-citation-revisions",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਇਸ ਦਾ ਅਰਥ ਹੈ ਸਤਿਗੁਰ ਕੀ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-explanation-cue"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਇਸ ਦਾ ਅਰਥ ਹੈ ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-explanation-cue"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+          "expected": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        }
+      ]
+    },
+    {
+      "id": "read-and-explain-in-same-segment",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ ਇਸ ਦਾ ਅਰਥ ਹੈ ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+          "expected": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        }
+      ]
+    },
+    {
+      "id": "brief-quote-does-not-resume-explanation",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਇਸ ਦਾ ਮਤਲਬ ਸਾਡੇ ਜੀਵਨ ਨਾਲ ਜੁੜਿਆ ਹੋਇਆ ਹੈ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-explanation-cue"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਸਤਿਗੁਰ ਕੀ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-waiting-for-clear-recitation"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਸਤਿਗੁਰ ਕੀ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-waiting-for-clear-recitation"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+          "expected": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        }
+      ]
+    },
+    {
+      "id": "partial-then-clear-resumption",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਇਸ ਦਾ ਅਰਥ ਸਮਝੋ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-explanation-cue"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਸਤਿਗੁਰ ਕੀ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-waiting-for-clear-recitation"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+          "expected": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        }
+      ]
+    },
+    {
+      "id": "read-whole-shabad-then-explain",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+          "expected": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਹਰਿ ਕਾ ਨਾਮੁ ਸਦਾ ਸੁਖਦਾਈ ॥ ਰਹਾਉ ॥",
+          "expected": {
+            "line": 2,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 2,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਇਸ ਦਾ ਅਰਥ ਹੈ ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "line": 2,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 2,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-explanation-cue"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        }
+      ]
+    },
+    {
+      "id": "whole-shabad-in-one-result",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ ਹਰਿ ਕਾ ਨਾਮੁ ਸਦਾ ਸੁਖਦਾਈ ॥ ਰਹਾਉ ॥",
+          "expected": {
+            "line": 2,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 2,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਇਸ ਦਾ ਭਾਵ ਆਪਣੇ ਜੀਵਨ ਵਿੱਚ ਸਮਝਣਾ ਹੈ",
+          "expected": {
+            "line": 2,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 2,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-explanation-cue"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+          "expected": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        }
+      ]
+    },
+    {
+      "id": "whole-reading-growing-in-one-segment",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+          "expected": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ ਹਰਿ ਕਾ ਨਾਮੁ ਸਦਾ ਸੁਖਦਾਈ ॥ ਰਹਾਉ ॥",
+          "expected": {
+            "line": 2,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 2,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        }
+      ]
+    },
+    {
+      "id": "repeat-and-return-without-buttons",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਇਸ ਦਾ ਅਰਥ ਸਮਝੋ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-explanation-cue"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+          "expected": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        }
+      ]
+    },
+    {
+      "id": "rahao-after-commentary",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਇਸ ਦਾ ਅਰਥ ਸਮਝੋ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-explanation-cue"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਹਰਿ ਕਾ ਨਾਮੁ ਸਦਾ ਸੁਖਦਾਈ ॥ ਰਹਾਉ ॥",
+          "expected": {
+            "line": 2,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 2,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        }
+      ]
+    },
+    {
+      "id": "ordinary-commentary-without-cue",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਅੱਜ ਅਸੀਂ ਆਪਣੇ ਘਰ ਪਰਿਵਾਰ ਦੇ ਜੀਵਨ ਬਾਰੇ ਗੱਲ ਕਰ ਰਹੇ ਹਾਂ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-speech-outside-canonical-text"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+          "expected": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        }
+      ]
+    },
+    {
+      "id": "english-commentary-without-cue",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "we should remember our family and help each other every day",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-speech-outside-canonical-text"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+          "expected": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        }
+      ]
+    },
+    {
+      "id": "filler-does-not-end-explanation",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਇਸ ਦਾ ਅਰਥ ਸਮਝੋ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-explanation-cue"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਜੀ ਹਾਂ ਵਾਹਿਗੁਰੂ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-no-new-speech"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+          "expected": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        }
+      ]
+    },
+    {
+      "id": "explicit-reading-cue-with-quote",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਇਸ ਦਾ ਅਰਥ ਸਮਝੋ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-explanation-cue"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਅੱਗੇ ਪੜ੍ਹਦੇ ਹਾਂ ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+          "expected": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        }
+      ]
+    },
+    {
+      "id": "commentary-can-span-recognizer-restart",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਇਸ ਦਾ ਅਰਥ ਸਮਝੋ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-explanation-cue"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਸਤਿਗੁਰ ਕੀ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-waiting-for-clear-recitation"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+          "expected": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        }
+      ]
+    },
+    {
+      "id": "recent-finalized-quote-is-not-new-speech",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਇਸ ਦਾ ਅਰਥ ਸਮਝੋ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-explanation-cue"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-explanation-cue"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+          "expected": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        }
+      ]
+    },
+    {
+      "id": "matra-drift-resumes-reading",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਇਸ ਦਾ ਅਰਥ ਸਮਝੋ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-explanation-cue"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਸਤਗੁਰ ਕੀ ਬਾਣੀ ਸਤ ਸਰੂਪ ਹੈ",
+          "expected": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        }
+      ]
+    },
+    {
+      "id": "full-short-pangti-can-resume",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਇਸ ਦਾ ਅਰਥ ਸਮਝੋ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-explanation-cue"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਸਤਿ ਨਾਮੁ",
+          "expected": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 1,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        }
+      ]
+    },
+    {
+      "id": "commentary-near-ang-boundary",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਇਸ ਦਾ ਅਰਥ ਹੈ ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-explanation-cue"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+          "expected": {
+            "line": 0,
+            "navigation": "ang-11",
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": "ang-11",
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        }
+      ]
+    },
+    {
+      "id": "stay-on-current-ang-still-applies",
+      "passed": true,
+      "steps": [
+        {
+          "text": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਇਸ ਦਾ ਅਰਥ ਸਮਝੋ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "explaining",
+            "reason": "speech-explanation-cue"
+          },
+          "passed": true,
+          "phasePassed": true
+        },
+        {
+          "text": "ਸਤਿਗੁਰ ਕੀ ਬਾਣੀ ਸਤਿ ਸਰੂਪੁ ਹੈ",
+          "expected": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting"
+          },
+          "actual": {
+            "line": 0,
+            "navigation": null,
+            "mode": "reciting",
+            "reason": "accepted"
+          },
+          "passed": true,
+          "phasePassed": true
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "before": {
+      "cases": 25,
+      "casesPassed": 12,
+      "steps": 85,
+      "stepsPassed": 62,
+      "phaseStepsPassed": null
+    },
+    "after": {
+      "cases": 25,
+      "casesPassed": 25,
+      "steps": 85,
+      "stepsPassed": 85,
+      "phaseStepsPassed": 85
+    }
+  }
+}

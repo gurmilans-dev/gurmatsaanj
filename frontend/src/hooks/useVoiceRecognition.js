@@ -117,6 +117,7 @@ export default function useVoiceRecognition({ lang = 'pa-IN', wordLimit = 7, sou
       setObservation({
         id: `${scope}:revision-${++observationSequenceRef.current}`,
         scope, utteranceId: `${scope}:segment-${segmentIndex}`, segmentIndex,
+        text: String(ev.results[segmentIndex]?.[0]?.transcript || ''),
         hasChangedResult: segmentIndex >= ev.resultIndex && Boolean(ev.results[segmentIndex]?.[0]?.transcript?.trim()),
         final: Boolean(ev.results[segmentIndex]?.isFinal),
         at: typeof performance !== 'undefined' ? performance.now() : Date.now(),

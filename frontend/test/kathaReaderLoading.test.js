@@ -6,15 +6,15 @@ import AngPage from '../src/pages/AngPage/AngPage';
 import { api } from '../src/services/api';
 import { deferred, flushPromises } from './helpers/renderHook';
 
-const fixture = vi.hoisted(() => ({ params: { id: 'current', ang: '10' }, search: 'katha=1', app: null, voice: null, options: null }));
+const fixture = vi.hoisted(() => ({ params: { id: 'current', ang: '10' }, search: 'katha=1', app: null, voice: null, options: null, trackingState: null, anandOptions: null }));
 vi.mock('react-router-dom', () => ({ useNavigate: () => vi.fn(), useParams: () => fixture.params, useSearchParams: () => [new URLSearchParams(fixture.search)] }));
 vi.mock('../src/context/AppContext', () => ({ useApp: () => fixture.app }));
 vi.mock('../src/services/api', () => ({ api: { getShabad: vi.fn(), getAng: vi.fn() } }));
 vi.mock('../src/hooks/useVoiceRecognition', () => ({ default: () => fixture.voice }));
 vi.mock('../src/hooks/useWakeLock', () => ({ default: () => {} }));
-vi.mock('../src/hooks/useAnandSahibWatch', () => ({ default: () => {} }));
+vi.mock('../src/hooks/useAnandSahibWatch', () => ({ default: options => { fixture.anandOptions = options; } }));
 vi.mock('../src/hooks/useLineTracking', () => ({ default: () => ({ lineIndex: -1, confidence: 0, tracked: false }) }));
-vi.mock('../src/hooks/useKathaLineTracking', () => ({ default: options => { fixture.options = options; return { lineIndex: -1, confidence: 0, tracked: false, status: 'listening' }; } }));
+vi.mock('../src/hooks/useKathaLineTracking', () => ({ default: options => { fixture.options = options; return { lineIndex: -1, confidence: 0, tracked: false, status: 'listening', ...fixture.trackingState }; } }));
 vi.mock('../src/features/shabadView/ShabadView', () => ({ default: () => null, renderGurmukhiLine: text => text }));
 vi.mock('../src/features/hukam/ShabadProse', () => ({ default: () => null }));
 vi.mock('../src/features/hukam/ShabadViewToggle', () => ({ default: () => null }));
@@ -34,6 +34,8 @@ describe('Katha current passage readiness', () => {
     fixture.params = { id: 'current', ang: '10' };
     fixture.search = 'katha=1';
     fixture.options = null;
+    fixture.trackingState = null;
+    fixture.anandOptions = null;
     fixture.voice = { transcript: '', isListening: true, isSupported: true, reset: vi.fn(), stop: vi.fn(), setWordLimit: vi.fn() };
     fixture.app = { voice: { stop: vi.fn(), reset: vi.fn(), setWordLimit: vi.fn() },
       display: {}, projectorDisplay: {}, shabadQueue: [], lang: 'en', tLang: english => english,
@@ -127,6 +129,17 @@ describe('Katha current passage readiness', () => {
     await act(async () => { renderer = create(createElement(Page)); });
     await flushPromises();
     expect(fixture.app.setActiveLine.mock.lastCall[0].index).toBe(1);
+  });
+
+  it.each([ShabadPage, AngPage])('shows automatic explanation hold and contextualizes independent navigation', async Page => {
+    fixture.trackingState = { status: 'explaining', speechActivity: { mode: 'explaining' } };
+    fixture.voice.observation = { text: 'ਇਸ ਦਾ ਅਰਥ ਸਮਝੋ', id: 'example' };
+    await act(async () => { renderer = create(createElement(Page)); });
+    await flushPromises();
+    expect(JSON.stringify(renderer.toJSON())).toContain('Explaining - holding line 1');
+    expect(fixture.options.recognitionObservation).toBe(fixture.voice.observation);
+    expect(fixture.anandOptions.contextual).toBe(true);
+    expect(fixture.anandOptions.recognitionObservation).toBe(fixture.voice.observation);
   });
 
   it.each([ShabadPage, AngPage])('falls back to the explicit line if a verse id is missing from the passage', async Page => {

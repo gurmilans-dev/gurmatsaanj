@@ -9,3 +9,6 @@ frontend/src/hooks/useKathaLineTracking.js text eol=lf
 frontend/src/hooks/useVoiceRecognition.js text eol=lf
 frontend/src/utils/transliterateDevanagari.js text eol=lf
 frontend/test/fixtures/katha-tracking.cases.js text eol=lf
+frontend/src/utils/kathaSpeechContext.js text eol=lf
+frontend/src/hooks/useAnandSahibWatch.js text eol=lf
+frontend/test/fixtures/katha-context.cases.js text eol=lf

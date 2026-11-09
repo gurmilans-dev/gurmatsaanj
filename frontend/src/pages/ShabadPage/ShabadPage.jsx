@@ -503,6 +503,8 @@ export default function ShabadPage() {
   // Bhog can start while any other shabad is open.
   useAnandSahibWatch({
     active: pageVoice.isListening && !loading && !error,
+    contextual: isKatha,
+    recognitionObservation: pageVoice.observation,
     transcript: pageVoice.transcript,
     currentShabadId,
     onDetect: () => {
@@ -744,6 +746,8 @@ export default function ShabadPage() {
   const showHoldStatus = !isKatha && pageVoice.isListening && !isManual;
   const trackingStatusText = isManual
     ? (pageVoice.isListening ? 'Line corrected - listening' : 'Line selected manually')
+    : isKatha && pageVoice.isListening && kathaTracking.speechActivity?.mode === 'explaining'
+      ? `Explaining - holding line ${activeIndex + 1}`
     : showHoldStatus && follow.locked
       ? 'Locked - manual hold'
       : showHoldStatus && follow.autoHeld
@@ -767,6 +771,7 @@ export default function ShabadPage() {
     tracked && !isManual && !(showHoldStatus && follow.held) ? 'meta-pill-status-on' : '',
     isManual ? 'meta-pill-status-manual' : '',
     showHoldStatus && follow.held ? 'meta-pill-status-held' : '',
+    isKatha && pageVoice.isListening && kathaTracking.speechActivity?.mode === 'explaining' ? 'meta-pill-status-held' : '',
   ].filter(Boolean).join(' ');
   const voiceDebugTracking = isKatha ? kathaTracking : kirtanTracking;
   const boundaryPreview = useMemo(() => {

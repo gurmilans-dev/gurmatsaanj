@@ -292,6 +292,11 @@ export default function VoiceDebugPanel({
           {valueOrDash(debug.state || debug.reason || status)}
         </strong>
 
+        {tracking?.speechActivity && <>
+          <span>Speech context</span>
+          <strong>{tracking.speechActivity.mode} - {tracking.speechActivity.reason}</strong>
+        </>}
+
         <span>Best target</span>
         <strong>
           {valueOrDash(target.type || debug.targetType)}

@@ -21,11 +21,13 @@ describe('production recognition observation identity', () => {
     observe(0, [segment('ਮਨ')]);
     const first = hook.result.observation;
     expect(first.id).toBeTruthy();
+    expect(first.text).toBe('ਮਨ');
     expect(hook.result.inputEventId).toBeNull();
     observe(0, [segment('ਮਨ ਤੂੰ')]);
     const revised = hook.result.observation;
     expect(revised.id).not.toBe(first.id);
     expect(revised.utteranceId).toBe(first.utteranceId);
+    expect(revised.text).toBe('ਮਨ ਤੂੰ');
     observe(0, [segment('ਮਨ ਤੂੰ', true)]);
     expect(hook.result.observation.utteranceId).toBe(first.utteranceId);
     expect(hook.result.observation.final).toBe(true);
@@ -33,6 +35,7 @@ describe('production recognition observation identity', () => {
     expect(hook.result.observation.utteranceId).not.toBe(first.utteranceId);
     expect(hook.result.observation.scope).toBe(first.scope);
     expect(hook.result.transcript).toBe('ਮਨ ਤੂੰ ਮਨ ਤੂੰ');
+    expect(hook.result.observation.text).toBe('ਮਨ ਤੂੰ');
   });
 
   it('changes scope on recognizer restart and reset, and clears identity on stop', () => {
