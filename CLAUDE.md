@@ -29,7 +29,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 **Frontend:**
 - React 18.3.1
 - React Router 6.26.2
-- Vite 5.4.6 for bundling
+- Vite 6.4.6 for bundling
 - Axios for API client
 - CSS custom properties for theming (no CSS-in-JS)
 
